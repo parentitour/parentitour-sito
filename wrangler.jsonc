@@ -1,0 +1,9 @@
+// Configurazione per Cloudflare: pubblica i file della cartella "public"
+{
+  "name": "parentitour",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  }
+}
