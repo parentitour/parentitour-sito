@@ -1,0 +1,7904 @@
+Abano Terme|PD|19|19349
+Abbadia Cerreto|LO|8|297
+Abbadia Lariana|LC|8|3249
+Abbadia San Salvatore|SI|15|6557
+Abbasanta|OR|13|2828
+Abbateggio|PE|0|441
+Abbiategrasso|MI|8|30994
+Abetone Cutigliano|PT|15|2248
+Abriola|PZ|1|1571
+Acate|RG|14|9574
+Accadia|FG|12|2418
+Acceglio|CN|11|174
+Accettura|MT|1|1980
+Acciano|AQ|0|351
+Accumoli|RI|6|653
+Acerenza|PZ|1|2553
+Acerno|SA|3|2872
+Acerra|NA|3|56465
+Aci Bonaccorsi|CT|14|3200
+Aci Castello|CT|14|18122
+Aci Catena|CT|14|28749
+Aci Sant'Antonio|CT|14|17270
+Acireale|CT|14|51456
+Acquafondata|FR|6|282
+Acquaformosa|CS|2|1161
+Acquafredda|BS|8|1579
+Acqualagna|PU|9|4496
+Acquanegra Cremonese|CR|8|1302
+Acquanegra sul Chiese|MN|8|2996
+Acquapendente|VT|6|5655
+Acquappesa|CS|2|1910
+Acquaro|VV|2|2448
+Acquasanta Terme|AP|9|3050
+Acquasparta|TR|17|4929
+Acquaviva Collecroce|CB|10|674
+Acquaviva Picena|AP|9|3848
+Acquaviva Platani|CL|14|1041
+Acquaviva d'Isernia|IS|10|455
+Acquaviva delle Fonti|BA|12|21038
+Acquedolci|ME|14|5744
+Acqui Terme|AL|11|20054
+Acri|CS|2|21458
+Acuto|FR|6|1910
+Adelfia|BA|12|17101
+Adrano|CT|14|35549
+Adrara San Martino|BG|8|2161
+Adrara San Rocco|BG|8|836
+Adria|RO|19|20233
+Adro|BS|8|7114
+Affile|RM|6|1552
+Affi|VR|19|2297
+Afragola|NA|3|63820
+Africo|RC|2|3210
+Agazzano|PC|4|2070
+Agerola|NA|3|7373
+Aggius|SS|13|1602
+Agira|EN|14|8484
+Agliana|PT|15|16792
+Agliano Terme|AT|11|1673
+Aglientu|SS|13|1171
+Agliè|TO|11|2644
+Agnadello|CR|8|3757
+Agnana Calabra|RC|2|569
+Agna|PD|19|3400
+Agnone|IS|10|5240
+Agnosine|BS|8|1833
+Agordo|BL|19|4249
+Agosta|RM|6|1760
+Agrate Brianza|MB|8|14770
+Agrate Conturbia|NO|11|1554
+Agra|VA|8|379
+Agrigento|AG|14|58323
+Agropoli|SA|3|20610
+Agugliano|AN|9|4870
+Agugliaro|VI|19|1422
+Aicurzio|MB|8|2067
+Aidomaggiore|OR|13|472
+Aidone|EN|14|4929
+Aielli|AQ|0|1458
+Aiello Calabro|CS|2|1907
+Aiello del Friuli|UD|5|2272
+Aiello del Sabato|AV|3|3971
+Aieta|CS|2|839
+Ailano|CE|3|1380
+Ailoche|BI|11|330
+Airasca|TO|11|3819
+Airola|BN|3|8062
+Airole|IM|7|461
+Airuno|LC|8|2979
+Aisone|CN|11|254
+Ala di Stura|TO|11|462
+Alagna Valsesia|VC|11|671
+Alagna|PV|8|882
+Alanno|PE|0|3608
+Alano di Piave|BL|19|2926
+Alassio|SV|7|11026
+Alatri|FR|6|28609
+Ala|TN|16|8887
+Alba Adriatica|TE|0|11565
+Albagiara|OR|13|277
+Albairate|MI|8|4621
+Albanella|SA|3|6503
+Albano Laziale|RM|6|38433
+Albano Sant'Alessandro|BG|8|8029
+Albano Vercellese|VC|11|334
+Albano di Lucania|PZ|1|1474
+Albaredo Arnaboldi|PV|8|225
+Albaredo d'Adige|VR|19|5232
+Albaredo per San Marco|SO|8|349
+Albareto|PR|4|2165
+Albaretto della Torre|CN|11|259
+Albavilla|CO|8|6255
+Alba|CN|11|30804
+Albenga|SV|7|23576
+Albera Ligure|AL|11|329
+Alberobello|BA|12|10924
+Alberona|FG|12|1002
+Albese con Cassano|CO|8|4164
+Albettone|VI|19|2066
+Albiano d'Ivrea|TO|11|1791
+Albiano|TN|16|1508
+Albiate|MB|8|6190
+Albidona|CS|2|1463
+Albignasego|PD|19|23464
+Albinea|RE|4|8755
+Albino|BG|8|18087
+Albiolo|CO|8|2679
+Albisola Superiore|SV|7|10407
+Albissola Marina|SV|7|5564
+Albizzate|VA|8|5292
+Albi|CZ|2|1010
+Albonese|PV|8|565
+Albosaggia|SO|8|3146
+Albugnano|AT|11|541
+Albuzzano|PV|8|3355
+Alcamo|TP|14|45314
+Alcara li Fusi|ME|14|2072
+Aldeno|TN|16|3036
+Aldino|BZ|16|1651
+Alessandria del Carretto|CS|2|530
+Alessandria della Rocca|AG|14|3118
+Alessandria|AL|11|89411
+Alessano|LE|12|6480
+Ales|OR|13|1515
+Alezio|LE|12|5611
+Alfano|SA|3|1097
+Alfedena|AQ|0|785
+Alfianello|BS|8|2451
+Alfiano Natta|AL|11|754
+Alfonsine|RA|4|12245
+Alghero|SS|13|40641
+Algua|BG|8|721
+Aliano|MT|1|1082
+Alia|PA|14|3806
+Alice Bel Colle|AL|11|774
+Alice Castello|VC|11|2721
+Alife|CE|3|7660
+Alimena|PA|14|2152
+Aliminusa|PA|14|1291
+Allai|OR|13|370
+Alleghe|BL|19|1331
+Allein|AO|18|248
+Allerona|TR|17|1859
+Alliste|LE|12|6657
+Allumiere|RM|6|4133
+Alluvioni Piovera|AL|11|1791
+Almenno San Bartolomeo|BG|8|6030
+Almenno San Salvatore|BG|8|5831
+Almese|TO|11|6303
+Almè|BG|8|5665
+Alonte|VI|19|1647
+Alpago|BL|19|7175
+Alpette|TO|11|277
+Alpignano|TO|11|16893
+Alseno|PC|4|4823
+Alserio|CO|8|1176
+Alta Val Tidone|PC|4|3349
+Alta Valle Intelvi|CO|8|2835
+Altamura|BA|12|69529
+Altare|SV|7|2127
+Altavalle|TN|16|1640
+Altavilla Irpina|AV|3|4280
+Altavilla Milicia|PA|14|7429
+Altavilla Monferrato|AL|11|497
+Altavilla Silentina|SA|3|6997
+Altavilla Vicentina|VI|19|11760
+Altidona|FM|9|3234
+Altilia|CS|2|737
+Altino|CH|0|2833
+Altissimo|VI|19|2266
+Altivole|TV|19|6720
+Alto Reno Terme|BO|4|6967
+Alto Sermenza|VC|11|190
+Altofonte|PA|14|10266
+Altomonte|CS|2|4341
+Altopascio|LU|15|15072
+Altopiano della Vigolana|TN|16|4802
+Alto|CN|11|121
+Alviano|TR|17|1514
+Alvignano|CE|3|4914
+Alvito|FR|6|2852
+Alzano Lombardo|BG|8|13591
+Alzano Scrivia|AL|11|380
+Alzate Brianza|CO|8|5019
+Alà dei Sardi|SS|13|1947
+Alì Terme|ME|14|2567
+Alì|ME|14|823
+Amalfi|SA|3|5163
+Amandola|FM|9|3709
+Amantea|CS|2|13754
+Amaroni|CZ|2|1885
+Amaro|UD|5|841
+Amaseno|FR|6|4314
+Amato|CZ|2|837
+Amatrice|RI|6|2646
+Ambivere|BG|8|2354
+Amblar-Don|TN|16|478
+Ameglia|SP|7|4484
+Amelia|TR|17|11781
+Amendolara|CS|2|3001
+Ameno|NO|11|874
+Amorosi|BN|3|2836
+Ampezzo|UD|5|1030
+Anacapri|NA|3|6546
+Anagni|FR|6|21441
+Ancarano|TE|0|1877
+Ancona|AN|9|100497
+Andali|CZ|2|795
+Andalo Valtellino|SO|8|552
+Andalo|TN|16|1026
+Andezeno|TO|11|1966
+Andora|SV|7|7470
+Andorno Micca|BI|11|3407
+Andrano|LE|12|4962
+Andrate|TO|11|512
+Andreis|PN|5|282
+Andretta|AV|3|2056
+Andriano|BZ|16|1035
+Andria|BT|12|100052
+Anela|SS|13|673
+Anfo|BS|8|472
+Angera|VA|8|5622
+Anghiari|AR|15|5672
+Angiari|VR|19|2164
+Angolo Terme|BS|8|2503
+Angri|SA|3|32576
+Angrogna|TO|11|870
+Anguillara Sabazia|RM|6|18575
+Anguillara Veneta|PD|19|4594
+Annicco|CR|8|2075
+Annone Veneto|VE|19|3976
+Annone di Brianza|LC|8|2292
+Anoia|RC|2|2246
+Antegnate|BG|8|3107
+Anterivo|BZ|16|383
+Antey-Saint-André|AO|18|626
+Anticoli Corrado|RM|6|942
+Antignano|AT|11|1025
+Antillo|ME|14|992
+Antonimina|RC|2|1361
+Antrodoco|RI|6|2704
+Antrona Schieranco|VB|11|467
+Anversa degli Abruzzi|AQ|0|368
+Anzano del Parco|CO|8|1757
+Anzano di Puglia|FG|12|1617
+Anzio|RM|6|49731
+Anzi|PZ|1|1765
+Anzola d'Ossola|VB|11|448
+Anzola dell'Emilia|BO|4|11851
+Aosta|AO|18|34102
+Apecchio|PU|9|2013
+Apice|BN|3|5802
+Apiro|MC|9|2421
+Apollosa|BN|3|2697
+Appiano Gentile|CO|8|7718
+Appiano sulla strada del vino|BZ|16|13988
+Appignano del Tronto|AP|9|1852
+Appignano|MC|9|4212
+Apricale|IM|7|625
+Aprica|SO|8|1588
+Apricena|FG|12|13435
+Aprigliano|CS|2|2968
+Aprilia|LT|6|66979
+Aquara|SA|3|1550
+Aquila d'Arroscia|IM|7|176
+Aquileia|UD|5|3441
+Aquilonia|AV|3|1815
+Aquino|FR|6|5309
+Aradeo|LE|12|9755
+Aragona|AG|14|9493
+Aramengo|AT|11|632
+Arba|PN|5|1309
+Arborea|OR|13|4048
+Arborio|VC|11|909
+Arbus|SU|13|6575
+Arcade|TV|19|4366
+Arcene|BG|8|4731
+Arcevia|AN|9|4914
+Arce|FR|6|5783
+Archi|CH|0|2282
+Arcidosso|GR|15|4313
+Arcinazzo Romano|RM|6|1394
+Arcisate|VA|8|9850
+Arcola|SP|7|10316
+Arcole|VR|19|6144
+Arconate|MI|8|6524
+Arcore|MB|8|17285
+Arco|TN|16|16871
+Arcugnano|VI|19|7899
+Ardara|SS|13|800
+Ardauli|OR|13|946
+Ardea|RM|6|44202
+Ardenno|SO|8|3270
+Ardesio|BG|8|3632
+Ardore|RC|2|4760
+Arena Po|PV|8|1625
+Arena|VV|2|1532
+Arenzano|GE|7|11584
+Arese|MI|8|19138
+Arezzo|AR|15|98144
+Argegno|CO|8|667
+Argelato|BO|4|9656
+Argenta|FE|4|22133
+Argentera|CN|11|79
+Arguello|CN|11|201
+Argusto|CZ|2|529
+Ariano Irpino|AV|3|22517
+Ariano nel Polesine|RO|19|4554
+Ariccia|RM|6|18311
+Arielli|CH|0|1144
+Arienzo|CE|3|5333
+Arignano|TO|11|1039
+Aritzo|NU|13|1328
+Arizzano|VB|11|2040
+Ari|CH|0|1165
+Arlena di Castro|VT|6|886
+Arluno|MI|8|11495
+Armeno|NO|11|2201
+Armento|PZ|1|679
+Armo|IM|7|124
+Armungia|SU|13|489
+Arnad|AO|18|1294
+Arnara|FR|6|2379
+Arnasco|SV|7|630
+Arnesano|LE|12|3953
+Arola|VB|11|250
+Arona|NO|11|14195
+Arosio|CO|8|4987
+Arpaia|BN|3|2016
+Arpaise|BN|3|830
+Arpino|FR|6|7386
+Arquata Scrivia|AL|11|6068
+Arquata del Tronto|AP|9|1287
+Arquà Petrarca|PD|19|1847
+Arquà Polesine|RO|19|2811
+Arre|PD|19|2191
+Arrone|TR|17|2839
+Arsago Seprio|VA|8|4845
+Arsiero|VI|19|3303
+Arsita|TE|0|871
+Arsiè|BL|19|2465
+Arsoli|RM|6|1647
+Arta Terme|UD|5|2243
+Artegna|UD|5|2877
+Artena|RM|6|13665
+Artogne|BS|8|3571
+Arvier|AO|18|892
+Arzachena|SS|13|11447
+Arzago d'Adda|BG|8|2760
+Arzana|NU|13|2501
+Arzano|NA|3|34933
+Arzergrande|PD|19|4682
+Arzignano|VI|19|25589
+Ascea|SA|3|5580
+Asciano|SI|15|7228
+Ascoli Piceno|AP|9|49958
+Ascoli Satriano|FG|12|6194
+Ascrea|RI|6|266
+Asiago|VI|19|6391
+Asigliano Veneto|VI|19|877
+Asigliano Vercellese|VC|11|1401
+Asola|MN|8|10077
+Asolo|TV|19|8952
+Assago|MI|8|8124
+Assemini|CA|13|26620
+Assisi|PG|17|27377
+Assolo|OR|13|434
+Assoro|EN|14|5366
+Asso|CO|8|3625
+Asti|AT|11|73899
+Asuni|OR|13|357
+Ateleta|AQ|0|1153
+Atella|PZ|1|3863
+Atena Lucana|SA|3|2288
+Atessa|CH|0|10761
+Atina|FR|6|4461
+Atrani|SA|3|887
+Atripalda|AV|3|10926
+Atri|TE|0|11112
+Attigliano|TR|17|1917
+Attimis|UD|5|1861
+Atzara|NU|13|1210
+Augusta|SR|14|36169
+Auletta|SA|3|2406
+Aulla|MS|15|11284
+Aurano|VB|11|103
+Aurigo|IM|7|346
+Auronzo di Cadore|BL|19|3453
+Ausonia|FR|6|2650
+Austis|NU|13|876
+Avegno|GE|7|2539
+Avelengo|BZ|16|739
+Avella|AV|3|7788
+Avellino|AV|3|54222
+Averara|BG|8|182
+Aversa|CE|3|52830
+Avetrana|TA|12|7024
+Avezzano|AQ|0|40744
+Aviano|PN|5|9025
+Aviatico|BG|8|517
+Avigliana|TO|11|12129
+Avigliano Umbro|TR|17|2568
+Avigliano|PZ|1|11796
+Avio|TN|16|4115
+Avise|AO|18|348
+Avolasca|AL|11|306
+Avola|SR|14|31328
+Ayas|AO|18|1359
+Aymavilles|AO|18|2072
+Azeglio|TO|11|1347
+Azzanello|CR|8|717
+Azzano Decimo|PN|5|15554
+Azzano Mella|BS|8|2969
+Azzano San Paolo|BG|8|7597
+Azzano d'Asti|AT|11|419
+Azzate|VA|8|4554
+Azzio|VA|8|802
+Azzone|BG|8|433
+Baceno|VB|11|922
+Bacoli|NA|3|26648
+Badalucco|IM|7|1190
+Badesi|SS|13|1898
+Badia Calavena|VR|19|2661
+Badia Pavese|PV|8|402
+Badia Polesine|RO|19|10536
+Badia Tedalda|AR|15|1091
+Badia|BZ|16|3360
+Badolato|CZ|2|3183
+Bagaladi|RC|2|1082
+Bagheria|PA|14|54257
+Bagnacavallo|RA|4|16715
+Bagnara Calabra|RC|2|10622
+Bagnara di Romagna|RA|4|2348
+Bagnaria Arsa|UD|5|3577
+Bagnaria|PV|8|675
+Bagnasco|CN|11|1038
+Bagnatica|BG|8|4154
+Bagni di Lucca|LU|15|6207
+Bagno a Ripoli|FI|15|25403
+Bagno di Romagna|FC|4|6138
+Bagnoli Irpino|AV|3|3274
+Bagnoli del Trigno|IS|10|772
+Bagnoli di Sopra|PD|19|3626
+Bagnolo Cremasco|CR|8|4788
+Bagnolo Mella|BS|8|12692
+Bagnolo Piemonte|CN|11|6040
+Bagnolo San Vito|MN|8|5874
+Bagnolo del Salento|LE|12|1879
+Bagnolo di Po|RO|19|1374
+Bagnolo in Piano|RE|4|9386
+Bagnone|MS|15|1926
+Bagnoregio|VT|6|3674
+Bagolino|BS|8|3940
+Baia e Latina|CE|3|2251
+Baiano|AV|3|4730
+Bairo|TO|11|816
+Baiso|RE|4|3403
+Bajardo|IM|7|312
+Balangero|TO|11|3161
+Baldichieri d'Asti|AT|11|1114
+Baldissero Canavese|TO|11|534
+Baldissero Torinese|TO|11|3783
+Baldissero d'Alba|CN|11|1086
+Balestrate|PA|14|6413
+Balestrino|SV|7|597
+Ballabio|LC|8|4018
+Ballao|SU|13|877
+Balme|TO|11|95
+Balmuccia|VC|11|94
+Balocco|VC|11|239
+Balsorano|AQ|0|3655
+Balvano|PZ|1|1861
+Balzola|AL|11|1420
+Banari|SS|13|610
+Banchette|TO|11|3280
+Bannio Anzino|VB|11|518
+Banzi|PZ|1|1406
+Baone|PD|19|3108
+Baradili|OR|13|90
+Baragiano|PZ|1|2675
+Baranello|CB|10|2732
+Barano d'Ischia|NA|3|9882
+Baranzate|MI|8|10779
+Barasso|VA|8|1710
+Baratili San Pietro|OR|13|1329
+Barbania|TO|11|1623
+Barbarano Mossano|VI|19|6352
+Barbarano Romano|VT|6|1085
+Barbara|AN|9|1408
+Barbaresco|CN|11|677
+Barbariga|BS|8|2388
+Barbata|BG|8|698
+Barberino Tavarnelle|FI|15|12026
+Barberino di Mugello|FI|15|10461
+Barbianello|PV|8|890
+Barbiano|BZ|16|1596
+Barbona|PD|19|733
+Barcellona Pozzo di Gotto|ME|14|41632
+Barcis|PN|5|261
+Bardello|VA|8|1550
+Bardineto|SV|7|697
+Bardi|PR|4|2337
+Bardolino|VR|19|6714
+Bardonecchia|TO|11|3212
+Bard|AO|18|125
+Bareggio|MI|8|17035
+Barengo|NO|11|852
+Baressa|OR|13|723
+Barete|AQ|0|679
+Bargagli|GE|7|2810
+Barga|LU|15|10125
+Barge|CN|11|7861
+Barghe|BS|8|1188
+Bari Sardo|NU|13|3938
+Bariano|BG|8|4350
+Baricella|BO|4|6763
+Barile|PZ|1|2905
+Barisciano|AQ|0|1853
+Bari|BA|12|315933
+Barlassina|MB|8|6826
+Barletta|BT|12|94239
+Barni|CO|8|597
+Barolo|CN|11|705
+Barone Canavese|TO|11|599
+Baronissi|SA|3|16790
+Barrafranca|EN|14|13977
+Barrali|SU|13|1139
+Barrea|AQ|0|726
+Barumini|SU|13|1310
+Barzago|LC|8|2577
+Barzana|BG|8|1790
+Barzanò|LC|8|5171
+Barzio|LC|8|1297
+Basaluzzo|AL|11|2071
+Bascapè|PV|8|1715
+Baschi|TR|17|2803
+Basciano|TE|0|2438
+Baselga di Pinè|TN|16|4928
+Baselice|BN|3|2555
+Basiano|MI|8|3639
+Basicò|ME|14|679
+Basiglio|MI|8|7567
+Basiliano|UD|5|5353
+Bassano Bresciano|BS|8|2224
+Bassano Romano|VT|6|4834
+Bassano del Grappa|VI|19|42984
+Bassano in Teverina|VT|6|1277
+Bassiano|LT|6|1580
+Bassignana|AL|11|1742
+Bastia Mondovì|CN|11|646
+Bastia Umbra|PG|17|21653
+Bastida Pancarana|PV|8|1032
+Bastiglia|MO|4|3985
+Battaglia Terme|PD|19|3933
+Battifollo|CN|11|234
+Battipaglia|SA|3|50464
+Battuda|PV|8|582
+Baucina|PA|14|2014
+Bauladu|OR|13|703
+Baunei|NU|13|3716
+Baveno|VB|11|4917
+Bedero Valcuvia|VA|8|667
+Bedizzole|BS|8|11816
+Bedollo|TN|16|1479
+Bedonia|PR|4|3617
+Bedulita|BG|8|723
+Bee|VB|11|729
+Beinasco|TO|11|18104
+Beinette|CN|11|3200
+Belcastro|CZ|2|1400
+Belfiore|VR|19|3008
+Belforte Monferrato|AL|11|505
+Belforte all'Isauro|PU|9|788
+Belforte del Chienti|MC|9|1860
+Belgioioso|PV|8|6287
+Belgirate|VB|11|546
+Bellagio|CO|8|3796
+Bellano|LC|8|3583
+Bellante|TE|0|7160
+Bellaria-Igea Marina|RN|4|18591
+Bella|PZ|1|5240
+Bellegra|RM|6|2948
+Bellino|CN|11|135
+Bellinzago Lombardo|MI|8|3810
+Bellinzago Novarese|NO|11|9375
+Bellizzi|SA|3|12971
+Bellona|CE|3|5705
+Bellosguardo|SA|3|853
+Belluno|BL|19|35591
+Bellusco|MB|8|7212
+Belmonte Calabro|CS|2|2007
+Belmonte Castello|FR|6|778
+Belmonte Mezzagno|PA|14|11149
+Belmonte Piceno|FM|9|664
+Belmonte del Sannio|IS|10|810
+Belmonte in Sabina|RI|6|649
+Belpasso|CT|14|26378
+Belsito|CS|2|958
+Belvedere Langhe|CN|11|370
+Belvedere Marittimo|CS|2|9120
+Belvedere Ostrense|AN|9|2288
+Belvedere di Spinello|KR|2|2327
+Belveglio|AT|11|326
+Belvì|NU|13|665
+Bema|SO|8|130
+Bene Lario|CO|8|342
+Bene Vagienna|CN|11|3671
+Benestare|RC|2|2442
+Benetutti|SS|13|1971
+Benevello|CN|11|457
+Benevento|BN|3|61489
+Benna|BI|11|1190
+Bentivoglio|BO|4|5358
+Berbenno di Valtellina|SO|8|4308
+Berbenno|BG|8|2442
+Berceto|PR|4|2144
+Berchidda|SS|13|2897
+Beregazzo con Figliaro|CO|8|2577
+Bereguardo|PV|8|2775
+Bergamasco|AL|11|765
+Bergamo|BG|8|115349
+Bergantino|RO|19|2626
+Bergeggi|SV|7|1126
+Bergolo|CN|11|67
+Berlingo|BS|8|2582
+Bernalda|MT|1|12264
+Bernareggio|MB|8|10555
+Bernate Ticino|MI|8|3071
+Bernezzo|CN|11|3785
+Bertinoro|FC|4|10798
+Bertiolo|UD|5|2577
+Bertonico|LO|8|1168
+Berzano di San Pietro|AT|11|431
+Berzano di Tortona|AL|11|171
+Berzo Demo|BS|8|1720
+Berzo Inferiore|BS|8|2456
+Berzo San Fermo|BG|8|1298
+Besana in Brianza|MB|8|15510
+Besano|VA|8|2603
+Besate|MI|8|2022
+Besenello|TN|16|2511
+Besenzone|PC|4|976
+Besnate|VA|8|5464
+Besozzo|VA|8|8994
+Bessude|SS|13|428
+Bettola|PC|4|2999
+Bettona|PG|17|4302
+Beura-Cardezza|VB|11|1437
+Bevagna|PG|17|5074
+Beverino|SP|7|2403
+Bevilacqua|VR|19|1787
+Biancavilla|CT|14|23703
+Bianchi|CS|2|1367
+Bianco|RC|2|4125
+Biandrate|NO|11|1200
+Biandronno|VA|8|3285
+Bianzano|BG|8|605
+Bianzone|SO|8|1273
+Bianzè|VC|11|2028
+Biassono|MB|8|11697
+Bibbiano|RE|4|9965
+Bibbiena|AR|15|12284
+Bibbona|LI|15|3209
+Bibiana|TO|11|3376
+Biccari|FG|12|2872
+Bicinicco|UD|5|1922
+Bidonì|OR|13|147
+Biella|BI|11|43818
+Bienno|BS|8|3958
+Bieno|TN|16|430
+Bientina|PI|15|7766
+Binago|CO|8|4776
+Binasco|MI|8|7158
+Binetto|BA|12|2162
+Bioglio|BI|11|986
+Bionaz|AO|18|234
+Bione|BS|8|1471
+Birori|NU|13|561
+Bisaccia|AV|3|3919
+Bisacquino|PA|14|4829
+Bisceglie|BT|12|54678
+Bisegna|AQ|0|261
+Bisenti|TE|0|2069
+Bisignano|CS|2|10335
+Bistagno|AL|11|1930
+Bisuschio|VA|8|4267
+Bitetto|BA|12|11799
+Bitonto|BA|12|56258
+Bitritto|BA|12|10878
+Bitti|NU|13|3019
+Bivona|AG|14|3882
+Bivongi|RC|2|1398
+Bizzarone|CO|8|1517
+Bleggio Superiore|TN|16|1600
+Blello|BG|8|76
+Blera|VT|6|3356
+Blessagno|CO|8|284
+Blevio|CO|8|1185
+Blufi|PA|14|1083
+Boara Pisani|PD|19|2611
+Bobbio Pellice|TO|11|566
+Bobbio|PC|4|3711
+Boca|NO|11|1227
+Bocchigliero|CS|2|1479
+Boccioleto|VC|11|219
+Bocenago|TN|16|407
+Bodio Lomnago|VA|8|2119
+Boffalora d'Adda|LO|8|1705
+Boffalora sopra Ticino|MI|8|4195
+Bogliasco|GE|7|4486
+Bognanco|VB|11|230
+Bogogno|NO|11|1325
+Boissano|SV|7|2437
+Bojano|CB|10|7946
+Bolano|SP|7|7759
+Bolgare|BG|8|5760
+Bollate|MI|8|35557
+Bollengo|TO|11|2112
+Bolognano|PE|0|1157
+Bologna|BO|4|371337
+Bolognetta|PA|14|3932
+Bolognola|MC|9|161
+Bolotana|NU|13|2846
+Bolsena|VT|6|4137
+Boltiere|BG|8|5814
+Bolzano Novarese|NO|11|1176
+Bolzano Vicentino|VI|19|6509
+Bolzano|BZ|16|102575
+Bomarzo|VT|6|1814
+Bomba|CH|0|885
+Bompensiere|CL|14|610
+Bompietro|PA|14|1474
+Bomporto|MO|4|9761
+Bonarcado|OR|13|1627
+Bonassola|SP|7|995
+Bonate Sopra|BG|8|8920
+Bonate Sotto|BG|8|6455
+Bonavigo|VR|19|2024
+Bondeno|FE|4|15116
+Bondone|TN|16|668
+Bonea|BN|3|1483
+Bonefro|CB|10|1528
+Bonemerse|CR|8|1485
+Bonifati|CS|2|2912
+Bonito|AV|3|2526
+Bonnanaro|SS|13|1021
+Bonorva|SS|13|3669
+Bono|SS|13|3636
+Bonvicino|CN|11|107
+Borbona|RI|6|650
+Borca di Cadore|BL|19|818
+Bordano|UD|5|789
+Bordighera|IM|7|10416
+Bordolano|CR|8|621
+Boretto|RE|4|5263
+Bore|PR|4|799
+Borgarello|PV|8|2659
+Borgaro Torinese|TO|11|11723
+Borgetto|PA|14|7021
+Borghetto Lodigiano|LO|8|4379
+Borghetto Santo Spirito|SV|7|5154
+Borghetto d'Arroscia|IM|7|463
+Borghetto di Borbera|AL|11|1991
+Borghetto di Vara|SP|7|1008
+Borghi|FC|4|2718
+Borgiallo|TO|11|550
+Borgia|CZ|2|7418
+Borgio Verezzi|SV|7|2327
+Borgo Chiese|TN|16|2083
+Borgo Lares|TN|16|707
+Borgo Mantovano|MN|8|5619
+Borgo Pace|PU|9|643
+Borgo Priolo|PV|8|1382
+Borgo San Dalmazzo|CN|11|12372
+Borgo San Giacomo|BS|8|5496
+Borgo San Giovanni|LO|8|2213
+Borgo San Lorenzo|FI|15|17854
+Borgo San Martino|AL|11|1470
+Borgo San Siro|PV|8|1035
+Borgo Ticino|NO|11|4929
+Borgo Tossignano|BO|4|3302
+Borgo Val di Taro|PR|4|7275
+Borgo Valbelluna|BL|19|13993
+Borgo Valsugana|TN|16|6826
+Borgo Velino|RI|6|990
+Borgo Veneto|PD|19|6981
+Borgo Vercelli|VC|11|2295
+Borgo Virgilio|MN|8|14400
+Borgo a Mozzano|LU|15|7227
+Borgo d'Ale|VC|11|2588
+Borgo d'Anaunia|TN|16|2512
+Borgo di Terzo|BG|8|1090
+Borgocarbonara|MN|8|2123
+Borgofranco d'Ivrea|TO|11|3643
+Borgolavezzaro|NO|11|2083
+Borgomale|CN|11|389
+Borgomanero|NO|11|21166
+Borgomaro|IM|7|873
+Borgomasino|TO|11|835
+Borgomezzavalle|VB|11|335
+Borgone Susa|TO|11|2320
+Borgonovo Val Tidone|PC|4|7631
+Borgoratto Alessandrino|AL|11|617
+Borgoratto Mormorolo|PV|8|423
+Borgoricco|PD|19|8478
+Borgorose|RI|6|4615
+Borgosatollo|BS|8|9094
+Borgosesia|VC|11|13031
+Bormida|SV|7|401
+Bormio|SO|8|4036
+Bornasco|PV|8|2589
+Borno|BS|8|2630
+Boroneddu|OR|13|165
+Borore|NU|13|2190
+Borrello|CH|0|368
+Borriana|BI|11|880
+Borso del Grappa|TV|19|5913
+Bortigali|NU|13|1417
+Bortigiadas|SS|13|800
+Borutta|SS|13|285
+Borzonasca|GE|7|2124
+Bosaro|RO|19|1508
+Bosa|OR|13|8026
+Boschi Sant'Anna|VR|19|1454
+Bosco Chiesanuova|VR|19|3546
+Bosco Marengo|AL|11|2531
+Bosconero|TO|11|3056
+Boscoreale|NA|3|27457
+Boscotrecase|NA|3|10416
+Bosia|CN|11|181
+Bosio|AL|11|1240
+Bosisio Parini|LC|8|3504
+Bosnasco|PV|8|633
+Bossico|BG|8|969
+Bossolasco|CN|11|676
+Botricello|CZ|2|4906
+Botrugno|LE|12|2851
+Bottanuco|BG|8|5176
+Botticino|BS|8|10788
+Bottidda|SS|13|736
+Bova Marina|RC|2|4142
+Bovalino|RC|2|8814
+Bova|RC|2|461
+Bovegno|BS|8|2269
+Boves|CN|11|9725
+Bovezzo|BS|8|7483
+Boville Ernica|FR|6|8811
+Bovino|FG|12|3562
+Bovisio-Masciago|MB|8|16596
+Bovolenta|PD|19|3349
+Bovolone|VR|19|15846
+Bozzole|AL|11|331
+Bozzolo|MN|8|4181
+Bracca|BG|8|749
+Bracciano|RM|6|18549
+Bracigliano|SA|3|5439
+Braies|BZ|16|672
+Brallo di Pregola|PV|8|689
+Brancaleone|RC|2|3624
+Brandico|BS|8|1611
+Brandizzo|TO|11|8402
+Branzi|BG|8|732
+Braone|BS|8|657
+Bra|CN|11|28935
+Brebbia|VA|8|3362
+Breda di Piave|TV|19|7750
+Bregano|VA|8|839
+Breganze|VI|19|8693
+Bregnano|CO|8|6229
+Brembate di Sopra|BG|8|7771
+Brembate|BG|8|8293
+Brembio|LO|8|2647
+Breme|PV|8|853
+Brendola|VI|19|6722
+Brenna|CO|8|2011
+Brennero|BZ|16|2087
+Breno|BS|8|4920
+Brenta|VA|8|1798
+Brentino Belluno|VR|19|1406
+Brentonico|TN|16|3882
+Brenzone sul Garda|VR|19|2496
+Brescello|RE|4|5546
+Brescia|BS|8|189902
+Bresimo|TN|16|254
+Bressana Bottarone|PV|8|3535
+Bressanone|BZ|16|20677
+Bressanvido|VI|19|3108
+Bresso|MI|8|25712
+Brezzo di Bedero|VA|8|1185
+Briaglia|CN|11|324
+Briatico|VV|2|3983
+Bricherasio|TO|11|4517
+Brienno|CO|8|402
+Brienza|PZ|1|4082
+Briga Alta|CN|11|48
+Briga Novarese|NO|11|3050
+Brignano Gera d'Adda|BG|8|5937
+Brignano-Frascata|AL|11|451
+Brindisi Montagna|PZ|1|925
+Brindisi|BR|12|88812
+Brinzio|VA|8|873
+Briona|NO|11|1234
+Brione|BS|8|685
+Briosco|MB|8|5966
+Brisighella|RA|4|7664
+Brissago-Valtravaglia|VA|8|1250
+Brissogne|AO|18|983
+Brittoli|PE|0|335
+Brivio|LC|8|4686
+Broccostella|FR|6|2807
+Brogliano|VI|19|3900
+Brognaturo|VV|2|670
+Brolo|ME|14|5826
+Brondello|CN|11|287
+Broni|PV|8|9073
+Bronte|CT|14|19234
+Bronzolo|BZ|16|2628
+Brossasco|CN|11|1109
+Brosso|TO|11|460
+Brovello-Carpugnino|VB|11|721
+Brozolo|TO|11|471
+Brugherio|MB|8|33170
+Brugine|PD|19|6812
+Brugnato|SP|7|1266
+Brugnera|PN|5|9254
+Bruino|TO|11|8479
+Brumano|BG|8|95
+Brunate|CO|8|1766
+Brunello|VA|8|1030
+Brunico|BZ|16|15397
+Bruno|AT|11|351
+Brusaporto|BG|8|5393
+Brusasco|TO|11|1726
+Brusciano|NA|3|16010
+Brusimpiano|VA|8|1208
+Brusnengo|BI|11|2168
+Brusson|AO|18|852
+Bruzolo|TO|11|1545
+Bruzzano Zeffirio|RC|2|1211
+Bubbiano|MI|8|2215
+Bubbio|AT|11|912
+Buccheri|SR|14|2133
+Bucchianico|CH|0|5221
+Bucciano|BN|3|2077
+Buccinasco|MI|8|26503
+Buccino|SA|3|5248
+Bucine|AR|15|10033
+Buddusò|SS|13|3979
+Budoia|PN|5|2552
+Budoni|SS|13|4846
+Budrio|BO|4|18008
+Buggerru|SU|13|1108
+Buggiano|PT|15|8735
+Buglio in Monte|SO|8|2091
+Bugnara|AQ|0|1106
+Buguggiate|VA|8|3115
+Buja|UD|5|6627
+Bulciago|LC|8|2948
+Bulgarograsso|CO|8|3883
+Bultei|SS|13|1046
+Bulzi|SS|13|552
+Buonabitacolo|SA|3|2571
+Buonalbergo|BN|3|1824
+Buonconvento|SI|15|3182
+Buonvicino|CS|2|2354
+Burago di Molgora|MB|8|4240
+Burcei|SU|13|2896
+Burgio|AG|14|2780
+Burgos|SS|13|944
+Buriasco|TO|11|1405
+Burolo|TO|11|1228
+Buronzo|VC|11|916
+Busachi|OR|13|1379
+Busalla|GE|7|5741
+Busano|TO|11|1588
+Buscate|MI|8|4751
+Busca|CN|11|10113
+Buscemi|SR|14|1128
+Buseto Palizzolo|TP|14|3031
+Busnago|MB|8|6413
+Bussero|MI|8|8532
+Busseto|PR|4|7043
+Bussi sul Tirino|PE|0|2636
+Bussolengo|VR|19|19483
+Bussoleno|TO|11|6363
+Busso|CB|10|1367
+Busto Arsizio|VA|8|79692
+Busto Garolfo|MI|8|13479
+Butera|CL|14|4937
+Buti|PI|15|5773
+Buttapietra|VR|19|6867
+Buttigliera Alta|TO|11|6386
+Buttigliera d'Asti|AT|11|2552
+Buttrio|UD|5|4039
+Cabella Ligure|AL|11|554
+Cabiate|CO|8|7412
+Cabras|OR|13|9032
+Caccamo|PA|14|8295
+Caccuri|KR|2|1695
+Cadegliano-Viconago|VA|8|1867
+Cadelbosco di Sopra|RE|4|10409
+Cadeo|PC|4|6052
+Caderzone Terme|TN|16|669
+Cadoneghe|PD|19|15964
+Cadorago|CO|8|7631
+Cadrezzate con Osmate|VA|8|2590
+Caerano di San Marco|TV|19|7941
+Cafasse|TO|11|3511
+Caggiano|SA|3|2803
+Cagliari|CA|13|149883
+Caglio|CO|8|430
+Cagli|PU|9|9013
+Cagnano Amiterno|AQ|0|1383
+Cagnano Varano|FG|12|7451
+Caianello|CE|3|1782
+Caiazzo|CE|3|5657
+Caines|BZ|16|413
+Caino|BS|8|2079
+Caiolo|SO|8|1035
+Cairano|AV|3|348
+Cairate|VA|8|7830
+Cairo Montenotte|SV|7|13237
+Caivano|NA|3|37654
+Calabritto|AV|3|2500
+Calalzo di Cadore|BL|19|2173
+Calamandrana|AT|11|1784
+Calamonaci|AG|14|1375
+Calangianus|SS|13|4267
+Calanna|RC|2|979
+Calasca-Castiglione|VB|11|681
+Calascibetta|EN|14|4628
+Calascio|AQ|0|137
+Calasetta|SU|13|2822
+Calatabiano|CT|14|5383
+Calatafimi-Segesta|TP|14|6938
+Calcata|VT|6|905
+Calceranica al Lago|TN|16|1305
+Calciano|MT|1|796
+Calcinaia|PI|15|11684
+Calcinate|BG|8|5782
+Calcinato|BS|8|12599
+Calcio|BG|8|5336
+Calci|PI|15|6409
+Calco|LC|8|5113
+Caldaro sulla strada del vino|BZ|16|7660
+Caldarola|MC|9|1839
+Calderara di Reno|BO|4|13148
+Caldes|TN|16|1090
+Caldiero|VR|19|7374
+Caldogno|VI|19|11221
+Caldonazzo|TN|16|3340
+Calendasco|PC|4|2448
+Calenzano|FI|15|16637
+Calestano|PR|4|2033
+Calice Ligure|SV|7|1683
+Calice al Cornoviglio|SP|7|1146
+Calimera|LE|12|7264
+Calitri|AV|3|4921
+Calizzano|SV|7|1550
+Callabiana|BI|11|149
+Calliano|AT|11|1392
+Calliano|TN|16|1611
+Calolziocorte|LC|8|14009
+Calopezzati|CS|2|1293
+Calosso|AT|11|1331
+Caloveto|CS|2|1283
+Caltabellotta|AG|14|3907
+Caltagirone|CT|14|38123
+Caltanissetta|CL|14|61711
+Caltavuturo|PA|14|4171
+Caltignaga|NO|11|2585
+Calto|RO|19|819
+Caltrano|VI|19|2607
+Calusco d'Adda|BG|8|8233
+Caluso|TO|11|7483
+Calvagese della Riviera|BS|8|3461
+Calvanico|SA|3|1570
+Calvatone|CR|8|1260
+Calvello|PZ|1|1953
+Calvene|VI|19|1323
+Calvenzano|BG|8|4061
+Calvera|PZ|1|430
+Calvi Risorta|CE|3|5785
+Calvi dell'Umbria|TR|17|1883
+Calvignano|PV|8|128
+Calvignasco|MI|8|1182
+Calvisano|BS|8|8537
+Calvizzano|NA|3|12537
+Calvi|BN|3|2616
+Camagna Monferrato|AL|11|510
+Camaiore|LU|15|32083
+Camandona|BI|11|359
+Camastra|AG|14|2163
+Cambiago|MI|8|6508
+Cambiano|TO|11|6215
+Cambiasca|VB|11|1646
+Camburzano|BI|11|1227
+Camerana|CN|11|655
+Camerano Casasco|AT|11|480
+Camerano|AN|9|7213
+Camerata Cornello|BG|8|627
+Camerata Nuova|RM|6|460
+Camerata Picena|AN|9|2419
+Camerino|MC|9|6902
+Cameri|NO|11|10770
+Camerota|SA|3|6751
+Camigliano|CE|3|1902
+Camini|RC|2|715
+Camino al Tagliamento|UD|5|1660
+Camino|AL|11|802
+Camisano Vicentino|VI|19|10624
+Camisano|CR|8|1303
+Cammarata|AG|14|6275
+Camogli|GE|7|5481
+Campagna Lupia|VE|19|6936
+Campagnano di Roma|RM|6|11107
+Campagnatico|GR|15|2498
+Campagna|SA|3|15953
+Campagnola Cremasca|CR|8|683
+Campagnola Emilia|RE|4|5493
+Campana|CS|2|1962
+Camparada|MB|8|2074
+Campegine|RE|4|5114
+Campello sul Clitunno|PG|17|2500
+Campertogno|VC|11|243
+Campi Bisenzio|FI|15|42929
+Campi Salentina|LE|12|10760
+Campiglia Cervo|BI|11|528
+Campiglia Marittima|LI|15|13220
+Campiglia dei Berici|VI|19|1791
+Campiglione Fenile|TO|11|1382
+Campione d'Italia|CO|8|2158
+Campitello di Fassa|TN|16|737
+Campli|TE|0|7276
+Campo Calabro|RC|2|4410
+Campo Ligure|GE|7|3045
+Campo San Martino|PD|19|5724
+Campo Tures|BZ|16|5272
+Campo di Giove|AQ|0|847
+Campo di Trens|BZ|16|2671
+Campo nell'Elba|LI|15|4553
+Campobasso|CB|10|48747
+Campobello di Licata|AG|14|10438
+Campobello di Mazara|TP|14|11580
+Campochiaro|CB|10|637
+Campodarsego|PD|19|14169
+Campodenno|TN|16|1498
+Campodimele|LT|6|638
+Campodipietra|CB|10|2567
+Campodolcino|SO|8|1037
+Campodoro|PD|19|2725
+Campofelice di Fitalia|PA|14|548
+Campofelice di Roccella|PA|14|6918
+Campofilone|FM|9|1951
+Campofiorito|PA|14|1332
+Campoformido|UD|5|7679
+Campofranco|CL|14|3218
+Campogalliano|MO|4|8514
+Campolattaro|BN|3|1084
+Campoli Appennino|FR|6|1749
+Campoli del Monte Taburno|BN|3|1546
+Campolieto|CB|10|938
+Campolongo Maggiore|VE|19|10342
+Campolongo Tapogliano|UD|5|1210
+Campomaggiore|PZ|1|851
+Campomarino|CB|10|7068
+Campomorone|GE|7|7306
+Camponogara|VE|19|12920
+Campora|SA|3|461
+Camporeale|PA|14|3448
+Camporgiano|LU|15|2285
+Camporosso|IM|7|5419
+Camporotondo Etneo|CT|14|4476
+Camporotondo di Fiastrone|MC|9|589
+Camposampiero|PD|19|12019
+Camposano|NA|3|5365
+Camposanto|MO|4|3171
+Campospinoso|PV|8|990
+Campotosto|AQ|0|586
+Camugnano|BO|4|2000
+Canal San Bovo|TN|16|1592
+Canale Monterano|RM|6|4071
+Canale d'Agordo|BL|19|1172
+Canale|CN|11|5636
+Canaro|RO|19|2853
+Canazei|TN|16|1907
+Cancellara|PZ|1|1396
+Cancello ed Arnone|CE|3|5428
+Canda|RO|19|1007
+Candela|FG|12|2693
+Candelo|BI|11|7952
+Candia Canavese|TO|11|1286
+Candia Lomellina|PV|8|1636
+Candiana|PD|19|2468
+Candida|AV|3|1152
+Candidoni|RC|2|389
+Candiolo|TO|11|5566
+Canegrate|MI|8|12438
+Canelli|AT|11|10569
+Canepina|VT|6|3149
+Caneva|PN|5|6504
+Canicattini Bagni|SR|14|7186
+Canicattì|AG|14|34863
+Canino|VT|6|5270
+Canischio|TO|11|294
+Canistro|AQ|0|1023
+Cannalonga|SA|3|1081
+Cannara|PG|17|4308
+Canna|CS|2|785
+Cannero Riviera|VB|11|973
+Canneto Pavese|PV|8|1423
+Canneto sull'Oglio|MN|8|4511
+Cannobio|VB|11|4992
+Cannole|LE|12|1754
+Canolo|RC|2|801
+Canonica d'Adda|BG|8|4207
+Canosa Sannita|CH|0|1441
+Canosa di Puglia|BT|12|30422
+Canosio|CN|11|82
+Canossa|RE|4|3785
+Cansano|AQ|0|282
+Cantagallo|PO|15|3102
+Cantalice|RI|6|2726
+Cantalupa|TO|11|2527
+Cantalupo Ligure|AL|11|549
+Cantalupo in Sabina|RI|6|1736
+Cantalupo nel Sannio|IS|10|729
+Cantarana|AT|11|1023
+Cantello|VA|8|4569
+Canterano|RM|6|359
+Cantiano|PU|9|2356
+Cantoira|TO|11|554
+Cantù|CO|8|38717
+Canzano|TE|0|1955
+Canzo|CO|8|5109
+Caorle|VE|19|11793
+Caorso|PC|4|4830
+Capaccio Paestum|SA|3|22016
+Capaci|PA|14|11030
+Capalbio|GR|15|4066
+Capannoli|PI|15|6213
+Capannori|LU|15|44898
+Capena|RM|6|9488
+Capergnanica|CR|8|2095
+Capestrano|AQ|0|895
+Capiago Intimiano|CO|8|5525
+Capistrano|VV|2|1097
+Capistrello|AQ|0|5341
+Capitignano|AQ|0|680
+Capizzi|ME|14|3347
+Capizzone|BG|8|1301
+Capo d'Orlando|ME|14|13260
+Capo di Ponte|BS|8|2509
+Capodimonte|VT|6|1741
+Capodrise|CE|3|9773
+Capoliveri|LI|15|3763
+Capolona|AR|15|5428
+Caponago|MB|8|5226
+Caporciano|AQ|0|235
+Caposele|AV|3|3537
+Capoterra|CA|13|23255
+Capovalle|BS|8|388
+Cappadocia|AQ|0|551
+Cappella Cantone|CR|8|577
+Cappella Maggiore|TV|19|4677
+Cappella de' Picenardi|CR|8|439
+Cappelle sul Tavo|PE|0|3959
+Capracotta|IS|10|950
+Capraia Isola|LI|15|394
+Capraia e Limite|FI|15|7298
+Capralba|CR|8|2452
+Capranica Prenestina|RM|6|330
+Capranica|VT|6|6644
+Caprarica di Lecce|LE|12|2582
+Caprarola|VT|6|5345
+Caprauna|CN|11|120
+Caprese Michelangelo|AR|15|1516
+Caprezzo|VB|11|168
+Capri Leone|ME|14|4516
+Capriana|TN|16|605
+Capriano del Colle|BS|8|4553
+Capriata d'Orba|AL|11|1926
+Capriate San Gervasio|BG|8|7777
+Capriati a Volturno|CE|3|1594
+Caprie|TO|11|2116
+Capriglia Irpina|AV|3|2417
+Capriglio|AT|11|300
+Caprile|BI|11|206
+Caprino Bergamasco|BG|8|3127
+Caprino Veronese|VR|19|8065
+Capriolo|BS|8|9115
+Capriva del Friuli|GO|5|1731
+Capri|NA|3|6831
+Capua|CE|3|19036
+Capurso|BA|12|15396
+Caraffa del Bianco|RC|2|532
+Caraffa di Catanzaro|CZ|2|1960
+Caraglio|CN|11|6755
+Caramagna Piemonte|CN|11|3032
+Caramanico Terme|PE|0|2008
+Carapelle Calvisio|AQ|0|85
+Carapelle|FG|12|6524
+Carasco|GE|7|3649
+Carassai|AP|9|1116
+Carate Brianza|MB|8|17684
+Carate Urio|CO|8|1216
+Caravaggio|BG|8|15882
+Caravate|VA|8|2612
+Caravino|TO|11|995
+Caravonica|IM|7|303
+Carbognano|VT|6|2042
+Carbonara Scrivia|AL|11|1055
+Carbonara al Ticino|PV|8|1516
+Carbonara di Nola|NA|3|2303
+Carbonate|CO|8|2905
+Carbonera|TV|19|11135
+Carbone|PZ|1|705
+Carbonia|SU|13|28882
+Carcare|SV|7|5605
+Carceri|PD|19|1600
+Carcoforo|VC|11|75
+Cardano al Campo|VA|8|14136
+Cardedu|NU|13|1809
+Cardeto|RC|2|1822
+Cardinale|CZ|2|2334
+Cardito|NA|3|22322
+Cardè|CN|11|1134
+Careggine|LU|15|584
+Carema|TO|11|772
+Carenno|LC|8|1496
+Carentino|AL|11|325
+Careri|RC|2|2410
+Caresanablot|VC|11|1137
+Caresana|VC|11|1028
+Carezzano|AL|11|444
+Carfizzi|KR|2|745
+Cargeghe|SS|13|644
+Cariati|CS|2|8644
+Carife|AV|3|1498
+Carignano|TO|11|9156
+Carimate|CO|8|4327
+Carinaro|CE|3|6886
+Carini|PA|14|35681
+Carinola|CE|3|8056
+Carisio|VC|11|864
+Carisolo|TN|16|984
+Carlantino|FG|12|1040
+Carlazzo|CO|8|2972
+Carlentini|SR|14|17958
+Carlino|UD|5|2790
+Carloforte|SU|13|6301
+Carlopoli|CZ|2|1622
+Carmagnola|TO|11|28563
+Carmiano|LE|12|12096
+Carmignano di Brenta|PD|19|7540
+Carmignano|PO|15|13991
+Carnago|VA|8|6502
+Carnate|MB|8|7177
+Carobbio degli Angeli|BG|8|4549
+Carolei|CS|2|3462
+Carona|BG|8|359
+Caronia|ME|14|3463
+Caronno Pertusella|VA|8|16397
+Caronno Varesino|VA|8|4940
+Carosino|TA|12|6832
+Carovigno|BR|12|15896
+Carovilli|IS|10|1428
+Carpaneto Piacentino|PC|4|7537
+Carpanzano|CS|2|300
+Carpegna|PU|9|1670
+Carpenedolo|BS|8|12649
+Carpeneto|AL|11|991
+Carpiano|MI|8|3976
+Carpignano Salentino|LE|12|3685
+Carpignano Sesia|NO|11|2578
+Carpineti|RE|4|4178
+Carpineto Romano|RM|6|4649
+Carpineto Sinello|CH|0|666
+Carpineto della Nora|PE|0|680
+Carpinone|IS|10|1226
+Carpino|FG|12|4305
+Carpi|MO|4|67268
+Carrara|MS|15|64689
+Carrega Ligure|AL|11|83
+Carrodano|SP|7|521
+Carrosio|AL|11|481
+Carro|SP|7|580
+Carrè|VI|19|3647
+Carrù|CN|11|4428
+Carsoli|AQ|0|5419
+Cartigliano|VI|19|3802
+Cartignano|CN|11|178
+Cartoceto|PU|9|7850
+Cartosio|AL|11|811
+Cartura|PD|19|4623
+Carugate|MI|8|14175
+Carugo|CO|8|6243
+Carunchio|CH|0|639
+Carvico|BG|8|4666
+Carzano|TN|16|505
+Casabona|KR|2|2856
+Casacalenda|CB|10|2207
+Casacanditella|CH|0|1340
+Casagiove|CE|3|13705
+Casal Cermelli|AL|11|1235
+Casal Velino|SA|3|4938
+Casal di Principe|CE|3|20828
+Casalanguida|CH|0|1006
+Casalattico|FR|6|641
+Casalbeltrame|NO|11|1076
+Casalbordino|CH|0|6303
+Casalbore|AV|3|1922
+Casalborgone|TO|11|1820
+Casalbuono|SA|3|1211
+Casalbuttano ed Uniti|CR|8|4103
+Casalciprano|CB|10|571
+Casalduni|BN|3|1474
+Casale Corte Cerro|VB|11|3476
+Casale Cremasco-Vidolasco|CR|8|1826
+Casale Litta|VA|8|2652
+Casale Marittimo|PI|15|1084
+Casale Monferrato|AL|11|34812
+Casale di Scodosia|PD|19|4866
+Casale sul Sile|TV|19|12722
+Casalecchio di Reno|BO|4|35173
+Casaleggio Boiro|AL|11|401
+Casaleggio Novara|NO|11|930
+Casaleone|VR|19|5939
+Casaletto Ceredano|CR|8|1180
+Casaletto Lodigiano|LO|8|2779
+Casaletto Spartano|SA|3|1463
+Casaletto Vaprio|CR|8|1761
+Casaletto di Sopra|CR|8|548
+Casalfiumanese|BO|4|3461
+Casalgrande|RE|4|18635
+Casalgrasso|CN|11|1448
+Casali del Manco|CS|2|10381
+Casalincontrada|CH|0|3153
+Casalino|NO|11|1555
+Casalmaggiore|CR|8|15111
+Casalmaiocco|LO|8|3069
+Casalmorano|CR|8|1680
+Casalmoro|MN|8|2204
+Casalnoceto|AL|11|1015
+Casalnuovo Monterotaro|FG|12|1663
+Casalnuovo di Napoli|NA|3|48621
+Casaloldo|MN|8|2621
+Casalpusterlengo|LO|8|14852
+Casalromano|MN|8|1551
+Casalserugo|PD|19|5452
+Casaluce|CE|3|10001
+Casalvecchio Siculo|ME|14|907
+Casalvecchio di Puglia|FG|12|1939
+Casalvieri|FR|6|2867
+Casalvolone|NO|11|867
+Casalzuigno|VA|8|1304
+Casamarciano|NA|3|3272
+Casamassima|BA|12|19246
+Casamicciola Terme|NA|3|8080
+Casandrino|NA|3|13295
+Casanova Elvo|VC|11|265
+Casanova Lerrone|SV|7|744
+Casanova Lonati|PV|8|483
+Casapesenna|CE|3|6651
+Casape|RM|6|737
+Casapinta|BI|11|454
+Casaprota|RI|6|723
+Casapulla|CE|3|8180
+Casarano|LE|12|20489
+Casargo|LC|8|849
+Casarile|MI|8|3867
+Casarsa della Delizia|PN|5|8440
+Casarza Ligure|GE|7|6708
+Casasco|AL|11|124
+Casatenovo|LC|8|12664
+Casatisma|PV|8|895
+Casavatore|NA|3|18663
+Casazza|BG|8|4021
+Casciago|VA|8|3865
+Casciana Terme Lari|PI|15|12366
+Cascia|PG|17|3248
+Cascina|PI|15|43833
+Cascinette d'Ivrea|TO|11|1491
+Casei Gerola|PV|8|2500
+Caselette|TO|11|2931
+Casella|GE|7|3232
+Caselle Landi|LO|8|1652
+Caselle Lurani|LO|8|3100
+Caselle Torinese|TO|11|13389
+Caselle in Pittari|SA|3|1972
+Caserta|CE|3|75640
+Casier|TV|19|11018
+Casignana|RC|2|773
+Casina|RE|4|4534
+Casirate d'Adda|BG|8|3894
+Caslino d'Erba|CO|8|1692
+Casnate con Bernate|CO|8|4915
+Casnigo|BG|8|3334
+Casola Valsenio|RA|4|2724
+Casola di Napoli|NA|3|3852
+Casola in Lunigiana|MS|15|1003
+Casole d'Elsa|SI|15|3886
+Casoli|CH|0|5847
+Casorate Primo|PV|8|8480
+Casorate Sempione|VA|8|5726
+Casorezzo|MI|8|5355
+Casoria|NA|3|78647
+Casorzo|AT|11|657
+Casperia|RI|6|1231
+Caspoggio|SO|8|1500
+Cassacco|UD|5|2911
+Cassago Brianza|LC|8|4406
+Cassano Irpino|AV|3|967
+Cassano Magnago|VA|8|21386
+Cassano Spinola|AL|11|1965
+Cassano Valcuvia|VA|8|665
+Cassano all'Ionio|CS|2|17281
+Cassano d'Adda|MI|8|18552
+Cassano delle Murge|BA|12|14270
+Cassaro|SR|14|813
+Cassiglio|BG|8|122
+Cassina Rizzardi|CO|8|3175
+Cassina Valsassina|LC|8|470
+Cassina de' Pecchi|MI|8|13206
+Cassinasco|AT|11|590
+Cassinelle|AL|11|937
+Cassinetta di Lugagnano|MI|8|1884
+Cassine|AL|11|3048
+Cassino|FR|6|33658
+Cassola|VI|19|14128
+Cassolnovo|PV|8|6940
+Castagnaro|VR|19|3930
+Castagneto Carducci|LI|15|8462
+Castagneto Po|TO|11|1791
+Castagnito|CN|11|2113
+Castagnole Monferrato|AT|11|1271
+Castagnole Piemonte|TO|11|2193
+Castagnole delle Lanze|AT|11|3784
+Castana|PV|8|744
+Castano Primo|MI|8|10990
+Casteggio|PV|8|6836
+Castegnato|BS|8|8031
+Castegnero|VI|19|2857
+Castel Baronia|AV|3|1150
+Castel Boglione|AT|11|614
+Castel Bolognese|RA|4|9519
+Castel Campagnano|CE|3|1608
+Castel Castagna|TE|0|491
+Castel Condino|TN|16|238
+Castel Focognano|AR|15|3239
+Castel Frentano|CH|0|4311
+Castel Gabbiano|CR|8|455
+Castel Gandolfo|RM|6|8782
+Castel Giorgio|TR|17|2178
+Castel Goffredo|MN|8|12065
+Castel Guelfo di Bologna|BO|4|4277
+Castel Ivano|TN|16|3381
+Castel Madama|RM|6|7328
+Castel Maggiore|BO|4|17507
+Castel Mella|BS|8|10840
+Castel Morrone|CE|3|3934
+Castel Ritaldi|PG|17|3319
+Castel Rocchero|AT|11|396
+Castel Rozzone|BG|8|2896
+Castel San Giorgio|SA|3|13411
+Castel San Giovanni|PC|4|13629
+Castel San Lorenzo|SA|3|2632
+Castel San Niccolò|AR|15|2739
+Castel San Pietro Romano|RM|6|855
+Castel San Pietro Terme|BO|4|20468
+Castel San Vincenzo|IS|10|545
+Castel Sant'Angelo|RI|6|1289
+Castel Sant'Elia|VT|6|2558
+Castel Viscardo|TR|17|3028
+Castel Vittorio|IM|7|329
+Castel Volturno|CE|3|22882
+Castel d'Aiano|BO|4|1951
+Castel d'Ario|MN|8|4787
+Castel d'Azzano|VR|19|11739
+Castel del Giudice|IS|10|355
+Castel del Monte|AQ|0|447
+Castel del Piano|GR|15|4671
+Castel del Rio|BO|4|1230
+Castel di Casio|BO|4|3479
+Castel di Ieri|AQ|0|329
+Castel di Iudica|CT|14|4748
+Castel di Lama|AP|9|8470
+Castel di Lucio|ME|14|1366
+Castel di Sangro|AQ|0|5985
+Castel di Sasso|CE|3|1193
+Castel di Tora|RI|6|299
+Castelbaldo|PD|19|1625
+Castelbelforte|MN|8|3069
+Castelbellino|AN|9|4763
+Castelbello-Ciardes|BZ|16|2378
+Castelbianco|SV|7|321
+Castelbottaccio|CB|10|349
+Castelbuono|PA|14|9161
+Castelcivita|SA|3|1834
+Castelcovati|BS|8|6593
+Castelcucco|TV|19|2189
+Casteldaccia|PA|14|10884
+Casteldelci|RN|4|445
+Casteldelfino|CN|11|179
+Casteldidone|CR|8|576
+Castelfidardo|AN|9|18645
+Castelfiorentino|FI|15|17489
+Castelforte|LT|6|4401
+Castelfranci|AV|3|2104
+Castelfranco Emilia|MO|4|31656
+Castelfranco Piandiscò|AR|15|9518
+Castelfranco Veneto|TV|19|32894
+Castelfranco di Sotto|PI|15|12904
+Castelfranco in Miscano|BN|3|935
+Castelgerundo|LO|8|1520
+Castelgomberto|VI|19|6098
+Castelgrande|PZ|1|1018
+Castelguglielmo|RO|19|1646
+Castelguidone|CH|0|416
+Castell'Alfero|AT|11|2750
+Castell'Arquato|PC|4|4712
+Castell'Azzara|GR|15|1601
+Castell'Umberto|ME|14|3295
+Castellabate|SA|3|8209
+Castellafiume|AQ|0|1099
+Castellalto|TE|0|7359
+Castellammare del Golfo|TP|14|14603
+Castellammare di Stabia|NA|3|65944
+Castellamonte|TO|11|9917
+Castellana Grotte|BA|12|19340
+Castellana Sicula|PA|14|3549
+Castellaneta|TA|12|17125
+Castellania Coppi|AL|11|91
+Castellanza|VA|8|14244
+Castellar Guidobono|AL|11|427
+Castellarano|RE|4|14838
+Castellaro|IM|7|1233
+Castellazzo Bormida|AL|11|4566
+Castellazzo Novarese|NO|11|323
+Castelleone di Suasa|AN|9|1702
+Castelleone|CR|8|9506
+Castellero|AT|11|302
+Castelletto Cervo|BI|11|880
+Castelletto Merli|AL|11|484
+Castelletto Molina|AT|11|184
+Castelletto Monferrato|AL|11|1558
+Castelletto Stura|CN|11|1351
+Castelletto Uzzone|CN|11|365
+Castelletto d'Erro|AL|11|150
+Castelletto d'Orba|AL|11|2096
+Castelletto di Branduzzo|PV|8|1037
+Castelletto sopra Ticino|NO|11|10005
+Castelli Calepio|BG|8|9612
+Castellina Marittima|PI|15|1985
+Castellina in Chianti|SI|15|2863
+Castellinaldo d'Alba|CN|11|897
+Castellino Tanaro|CN|11|337
+Castellino del Biferno|CB|10|589
+Castelliri|FR|6|3533
+Castelli|TE|0|1224
+Castello Cabiaglio|VA|8|530
+Castello Tesino|TN|16|1315
+Castello d'Agogna|PV|8|1091
+Castello d'Argile|BO|4|6458
+Castello del Matese|CE|3|1509
+Castello dell'Acqua|SO|8|643
+Castello di Annone|AT|11|1928
+Castello di Brianza|LC|8|2475
+Castello di Cisterna|NA|3|7452
+Castello di Godego|TV|19|7013
+Castello-Molina di Fiemme|TN|16|2267
+Castellucchio|MN|8|5205
+Castelluccio Inferiore|PZ|1|2179
+Castelluccio Superiore|PZ|1|860
+Castelluccio Valmaggiore|FG|12|1331
+Castelluccio dei Sauri|FG|12|2119
+Castelmagno|CN|11|82
+Castelmarte|CO|8|1286
+Castelmassa|RO|19|4291
+Castelmauro|CB|10|1638
+Castelmezzano|PZ|1|852
+Castelmola|ME|14|1073
+Castelnovetto|PV|8|624
+Castelnovo Bariano|RO|19|2931
+Castelnovo del Friuli|PN|5|913
+Castelnovo di Sotto|RE|4|8594
+Castelnovo ne' Monti|RE|4|10481
+Castelnuovo Belbo|AT|11|895
+Castelnuovo Berardenga|SI|15|8787
+Castelnuovo Bocca d'Adda|LO|8|1700
+Castelnuovo Bormida|AL|11|680
+Castelnuovo Bozzente|CO|8|889
+Castelnuovo Calcea|AT|11|765
+Castelnuovo Cilento|SA|3|2598
+Castelnuovo Don Bosco|AT|11|3260
+Castelnuovo Magra|SP|7|8269
+Castelnuovo Nigra|TO|11|417
+Castelnuovo Parano|FR|6|902
+Castelnuovo Rangone|MO|4|14116
+Castelnuovo Scrivia|AL|11|5414
+Castelnuovo del Garda|VR|19|12199
+Castelnuovo della Daunia|FG|12|1557
+Castelnuovo di Ceva|CN|11|139
+Castelnuovo di Conza|SA|3|641
+Castelnuovo di Farfa|RI|6|1047
+Castelnuovo di Garfagnana|LU|15|6059
+Castelnuovo di Porto|RM|6|8059
+Castelnuovo di Val di Cecina|PI|15|2290
+Castelnuovo|TN|16|1035
+Castelpagano|BN|3|1547
+Castelpetroso|IS|10|1662
+Castelpizzuto|IS|10|159
+Castelplanio|AN|9|3482
+Castelpoto|BN|3|1326
+Castelraimondo|MC|9|4741
+Castelrotto|BZ|16|6459
+Castelsantangelo sul Nera|MC|9|310
+Castelsaraceno|PZ|1|1480
+Castelsardo|SS|13|5737
+Castelseprio|VA|8|1281
+Castelsilano|KR|2|1034
+Castelspina|AL|11|422
+Casteltermini|AG|14|8422
+Castelveccana|VA|8|2000
+Castelvecchio Calvisio|AQ|0|159
+Castelvecchio Subequo|AQ|0|1067
+Castelvecchio di Rocca Barbena|SV|7|172
+Castelvenere|BN|3|2620
+Castelverde|CR|8|5651
+Castelverrino|IS|10|124
+Castelvetere in Val Fortore|BN|3|1389
+Castelvetere sul Calore|AV|3|1672
+Castelvetrano|TP|14|31824
+Castelvetro Piacentino|PC|4|5584
+Castelvetro di Modena|MO|4|11012
+Castelvisconti|CR|8|330
+Castenaso|BO|4|14352
+Castenedolo|BS|8|11160
+Castiadas|SU|13|1507
+Castiglion Fibocchi|AR|15|2218
+Castiglion Fiorentino|AR|15|13166
+Castiglione Chiavarese|GE|7|1642
+Castiglione Cosentino|CS|2|2978
+Castiglione Falletto|CN|11|708
+Castiglione Messer Marino|CH|0|1898
+Castiglione Messer Raimondo|TE|0|2364
+Castiglione Olona|VA|8|7836
+Castiglione Tinella|CN|11|871
+Castiglione Torinese|TO|11|6363
+Castiglione a Casauria|PE|0|873
+Castiglione d'Adda|LO|8|4818
+Castiglione d'Orcia|SI|15|2453
+Castiglione dei Pepoli|BO|4|5870
+Castiglione del Genovesi|SA|3|1356
+Castiglione del Lago|PG|17|15422
+Castiglione della Pescaia|GR|15|7076
+Castiglione delle Stiviere|MN|8|22052
+Castiglione di Garfagnana|LU|15|1860
+Castiglione di Sicilia|CT|14|3298
+Castiglione in Teverina|VT|6|2385
+Castignano|AP|9|2947
+Castilenti|TE|0|1551
+Castino|CN|11|500
+Castione Andevenno|SO|8|1562
+Castione della Presolana|BG|8|3455
+Castions di Strada|UD|5|3866
+Castiraga Vidardo|LO|8|2624
+Castorano|AP|9|2322
+Casto|BS|8|1864
+Castrezzato|BS|8|7083
+Castri di Lecce|LE|12|2975
+Castrignano de' Greci|LE|12|4070
+Castrignano del Capo|LE|12|5334
+Castro dei Volsci|FR|6|4903
+Castrocaro Terme e Terra del Sole|FC|4|6512
+Castrocielo|FR|6|3969
+Castrofilippo|AG|14|3020
+Castrolibero|CS|2|9967
+Castronno|VA|8|5248
+Castronovo di Sicilia|PA|14|3175
+Castronuovo di Sant'Andrea|PZ|1|1138
+Castropignano|CB|10|1029
+Castroreale|ME|14|2548
+Castroregio|CS|2|345
+Castrovillari|CS|2|22515
+Castro|BG|8|1383
+Castro|LE|12|2473
+Catania|CT|14|293902
+Catanzaro|CZ|2|89364
+Catenanuova|EN|14|4999
+Catignano|PE|0|1449
+Cattolica Eraclea|AG|14|3975
+Cattolica|RN|4|16550
+Caulonia|RC|2|7060
+Cautano|BN|3|2091
+Cava Manara|PV|8|6586
+Cava de' Tirreni|SA|3|53885
+Cavaglietto|NO|11|407
+Cavaglio d'Agogna|NO|11|1280
+Cavaglià|BI|11|3625
+Cavagnolo|TO|11|2309
+Cavaion Veronese|VR|19|5471
+Cavalese|TN|16|3953
+Cavallerleone|CN|11|652
+Cavallermaggiore|CN|11|5472
+Cavallino-Treporti|VE|19|13162
+Cavallino|LE|12|11913
+Cavallirio|NO|11|1249
+Cavareno|TN|16|1037
+Cavargna|CO|8|242
+Cavaria con Premezzo|VA|8|5713
+Cavarzere|VE|19|14816
+Cavaso del Tomba|TV|19|2996
+Cavasso Nuovo|PN|5|1606
+Cavatore|AL|11|301
+Cavazzo Carnico|UD|5|1087
+Cavedago|TN|16|530
+Cavedine|TN|16|2916
+Cavenago d'Adda|LO|8|2259
+Cavenago di Brianza|MB|8|6883
+Cavernago|BG|8|2508
+Cavezzo|MO|4|7196
+Cave|RM|6|10421
+Cavizzana|TN|16|259
+Cavour|TO|11|5568
+Cavriago|RE|4|9698
+Cavriana|MN|8|3911
+Cavriglia|AR|15|9458
+Cazzago Brabbia|VA|8|828
+Cazzago San Martino|BS|8|10959
+Cazzano Sant'Andrea|BG|8|1594
+Cazzano di Tramigna|VR|19|1555
+Ceccano|FR|6|23098
+Cecima|PV|8|233
+Cecina|LI|15|27992
+Cedegolo|BS|8|1246
+Cedrasco|SO|8|455
+Cefalà Diana|PA|14|1007
+Cefalù|PA|14|14354
+Ceggia|VE|19|6213
+Ceglie Messapica|BR|12|20209
+Celano|AQ|0|10828
+Celenza Valfortore|FG|12|1724
+Celenza sul Trigno|CH|0|974
+Celico|CS|2|2883
+Cella Dati|CR|8|553
+Cella Monte|AL|11|528
+Cellamare|BA|12|5491
+Cellara|CS|2|511
+Cellarengo|AT|11|714
+Cellatica|BS|8|4945
+Celle Enomondo|AT|11|480
+Celle Ligure|SV|7|5353
+Celle di Bulgheria|SA|3|1968
+Celle di Macra|CN|11|93
+Celle di San Vito|FG|12|172
+Celleno|VT|6|1343
+Cellere|VT|6|1230
+Cellino Attanasio|TE|0|2590
+Cellino San Marco|BR|12|6799
+Cellio con Breia|VC|11|1027
+Cellole|CE|3|7684
+Cembra Lisignago|TN|16|2332
+Cenadi|CZ|2|598
+Cenate Sopra|BG|8|2505
+Cenate Sotto|BG|8|3494
+Cencenighe Agordino|BL|19|1402
+Ceneselli|RO|19|1813
+Cene|BG|8|4229
+Cengio|SV|7|3678
+Centallo|CN|11|6817
+Centola|SA|3|5073
+Cento|FE|4|34723
+Centrache|CZ|2|415
+Centro Valle Intelvi|CO|8|3227
+Centuripe|EN|14|5599
+Cepagatti|PE|0|10449
+Ceppaloni|BN|3|3375
+Ceppo Morelli|VB|11|341
+Ceprano|FR|6|8740
+Cerami|EN|14|2150
+Ceranesi|GE|7|4006
+Cerano d'Intelvi|CO|8|536
+Ceranova|PV|8|1894
+Cerano|NO|11|6728
+Ceraso|SA|3|2508
+Cercemaggiore|CB|10|3927
+Cercenasco|TO|11|1857
+Cercepiccola|CB|10|685
+Cerchiara di Calabria|CS|2|2467
+Cerchio|AQ|0|1653
+Cercino|SO|8|754
+Cercivento|UD|5|696
+Cercola|NA|3|18128
+Cerda|PA|14|5391
+Cerea|VR|19|16251
+Ceregnano|RO|19|3691
+Cerenzia|KR|2|1215
+Ceresara|MN|8|2712
+Cereseto|AL|11|457
+Ceresole Alba|CN|11|2115
+Ceresole Reale|TO|11|159
+Ceres|TO|11|1056
+Cerete|BG|8|1646
+Ceretto Lomellina|PV|8|205
+Cergnago|PV|8|754
+Ceriale|SV|7|5815
+Ceriana|IM|7|1253
+Ceriano Laghetto|MB|8|6324
+Cerignale|PC|4|155
+Cerignola|FG|12|56653
+Cerisano|CS|2|3271
+Cermenate|CO|8|9023
+Cermes|BZ|16|1411
+Cermignano|TE|0|1787
+Cernobbio|CO|8|6830
+Cernusco Lombardone|LC|8|3851
+Cernusco sul Naviglio|MI|8|30697
+Cerreto Grue|AL|11|325
+Cerreto Guidi|FI|15|10364
+Cerreto Laziale|RM|6|1192
+Cerreto Sannita|BN|3|4083
+Cerreto d'Asti|AT|11|220
+Cerreto d'Esi|AN|9|3967
+Cerreto di Spoleto|PG|17|1122
+Cerretto Langhe|CN|11|455
+Cerrina Monferrato|AL|11|1495
+Cerrione|BI|11|2894
+Cerro Maggiore|MI|8|14735
+Cerro Tanaro|AT|11|670
+Cerro Veronese|VR|19|2434
+Cerro al Lambro|MI|8|4956
+Cerro al Volturno|IS|10|1341
+Cersosimo|PZ|1|718
+Certaldo|FI|15|15935
+Certosa di Pavia|PV|8|5004
+Cervara di Roma|RM|6|472
+Cervarese Santa Croce|PD|19|5698
+Cervaro|FR|6|7744
+Cervasca|CN|11|4804
+Cervatto|VC|11|48
+Cerva|CZ|2|1269
+Cerveno|BS|8|663
+Cervere|CN|11|2162
+Cervesina|PV|8|1224
+Cerveteri|RM|6|35207
+Cervia|RA|4|28896
+Cervicati|CS|2|888
+Cervignano d'Adda|LO|8|2119
+Cervignano del Friuli|UD|5|13409
+Cervinara|AV|3|9969
+Cervino|CE|3|5024
+Cervo|IM|7|1128
+Cerzeto|CS|2|1328
+Cesana Brianza|LC|8|2348
+Cesana Torinese|TO|11|1007
+Cesano Boscone|MI|8|23398
+Cesano Maderno|MB|8|37010
+Cesara|VB|11|598
+Cesarò|ME|14|2572
+Cesate|MI|8|13858
+Cesa|CE|3|8496
+Cesenatico|FC|4|25412
+Cesena|FC|4|95990
+Cesinali|AV|3|2472
+Cesiomaggiore|BL|19|4145
+Cesio|IM|7|286
+Cessalto|TV|19|3834
+Cessaniti|VV|2|3405
+Cessapalombo|MC|9|546
+Cessole|AT|11|420
+Cetara|SA|3|2302
+Cetona|SI|15|2845
+Ceto|BS|8|1950
+Cetraro|CS|2|10260
+Ceva|CN|11|5757
+Cevo|BS|8|930
+Challand-Saint-Anselme|AO|18|756
+Challand-Saint-Victor|AO|18|611
+Chambave|AO|18|939
+Chamois|AO|18|94
+Champdepraz|AO|18|702
+Champorcher|AO|18|398
+Charvensod|AO|18|2507
+Cherasco|CN|11|8652
+Cheremule|SS|13|455
+Chialamberto|TO|11|364
+Chiampo|VI|19|12859
+Chianche|AV|3|551
+Chianciano Terme|SI|15|7058
+Chianni|PI|15|1457
+Chianocco|TO|11|1700
+Chiaramonte Gulfi|RG|14|8224
+Chiaramonti|SS|13|1735
+Chiarano|TV|19|3695
+Chiaravalle Centrale|CZ|2|5883
+Chiaravalle|AN|9|14858
+Chiari|BS|8|18391
+Chiaromonte|PZ|1|1954
+Chiauci|IS|10|268
+Chiavari|GE|7|27338
+Chiavenna|SO|8|7297
+Chiaverano|TO|11|2106
+Chienes|BZ|16|2695
+Chieri|TO|11|35962
+Chies d'Alpago|BL|19|1411
+Chiesa in Valmalenco|SO|8|2591
+Chiesanuova|TO|11|203
+Chiesina Uzzanese|PT|15|4479
+Chieti|CH|0|51484
+Chieuti|FG|12|1772
+Chieve|CR|8|2240
+Chignolo Po|PV|8|3992
+Chignolo d'Isola|BG|8|3214
+Chioggia|VE|19|49735
+Chiomonte|TO|11|932
+Chions|PN|5|5188
+Chiopris-Viscone|UD|5|620
+Chitignano|AR|15|933
+Chiuduno|BG|8|5852
+Chiuppano|VI|19|2626
+Chiuro|SO|8|2524
+Chiusa Sclafani|PA|14|2957
+Chiusa di Pesio|CN|11|3730
+Chiusa di San Michele|TO|11|1691
+Chiusaforte|UD|5|703
+Chiusanico|IM|7|603
+Chiusano d'Asti|AT|11|226
+Chiusano di San Domenico|AV|3|2351
+Chiusavecchia|IM|7|565
+Chiusa|BZ|16|5144
+Chiusdino|SI|15|1877
+Chiusi della Verna|AR|15|2058
+Chiusi|SI|15|8836
+Chivasso|TO|11|25914
+Châtillon|AO|18|4946
+Ciampino|RM|6|37235
+Cianciana|AG|14|3517
+Cibiana di Cadore|BL|19|423
+Cicagna|GE|7|2566
+Cicala|CZ|2|1008
+Cicciano|NA|3|12698
+Cicerale|SA|3|1233
+Ciciliano|RM|6|1353
+Cicognolo|CR|8|955
+Ciconio|TO|11|371
+Cigliano|VC|11|4547
+Cigliè|CN|11|196
+Cigognola|PV|8|1363
+Cigole|BS|8|1619
+Cilavegna|PV|8|5656
+Cimadolmo|TV|19|3413
+Cimbergo|BS|8|562
+Ciminna|PA|14|3845
+Ciminà|RC|2|595
+Cimitile|NA|3|7093
+Cimolais|PN|5|421
+Cimone|TN|16|685
+Cinaglio|AT|11|455
+Cineto Romano|RM|6|641
+Cingia de' Botti|CR|8|1371
+Cingoli|MC|9|10509
+Cinigiano|GR|15|2662
+Cinisello Balsamo|MI|8|71128
+Cinisi|PA|14|12031
+Cino|SO|8|373
+Cinquefrondi|RC|2|6492
+Cintano|TO|11|261
+Cinte Tesino|TN|16|372
+Cinto Caomaggiore|VE|19|3285
+Cinto Euganeo|PD|19|2023
+Cinzano|TO|11|375
+Ciorlano|CE|3|440
+Cipressa|IM|7|1271
+Circello|BN|3|2476
+Cirigliano|MT|1|361
+Cirimido|CO|8|2109
+Ciriè|TO|11|18415
+Cirò Marina|KR|2|15051
+Cirò|KR|2|3125
+Cisano Bergamasco|BG|8|6268
+Cisano sul Neva|SV|7|1964
+Ciserano|BG|8|5688
+Cislago|VA|8|9984
+Cisliano|MI|8|4263
+Cison di Valmarino|TV|19|2711
+Cissone|CN|11|82
+Cisterna d'Asti|AT|11|1286
+Cisterna di Latina|LT|6|35551
+Cisternino|BR|12|11745
+Cis|TN|16|309
+Citerna|PG|17|3458
+Cittadella|PD|19|19956
+Cittaducale|RI|6|6900
+Cittanova|RC|2|10344
+Cittareale|RI|6|470
+Cittiglio|VA|8|3972
+Città Sant'Angelo|PE|0|14379
+Città della Pieve|PG|17|7803
+Città di Castello|PG|17|40064
+Civate|LC|8|4019
+Civezzano|TN|16|3904
+Civezza|IM|7|640
+Civiasco|VC|11|265
+Cividale del Friuli|UD|5|11378
+Cividate Camuno|BS|8|2762
+Cividate al Piano|BG|8|5157
+Civita Castellana|VT|6|15596
+Civita d'Antino|AQ|0|994
+Civitacampomarano|CB|10|451
+Civitaluparella|CH|0|349
+Civitanova Marche|MC|9|40217
+Civitanova del Sannio|IS|10|955
+Civitaquana|PE|0|1322
+Civitavecchia|RM|6|51229
+Civita|CS|2|956
+Civitella Alfedena|AQ|0|303
+Civitella Casanova|PE|0|1875
+Civitella Messer Raimondo|CH|0|861
+Civitella Paganico|GR|15|3136
+Civitella Roveto|AQ|0|3374
+Civitella San Paolo|RM|6|1754
+Civitella d'Agliano|VT|6|1658
+Civitella del Tronto|TE|0|5333
+Civitella di Romagna|FC|4|3792
+Civitella in Val di Chiana|AR|15|9111
+Civo|SO|8|1114
+Claino con Osteno|CO|8|543
+Claut|PN|5|1005
+Clauzetto|PN|5|390
+Clavesana|CN|11|900
+Claviere|TO|11|192
+Cles|TN|16|6769
+Cleto|CS|2|1320
+Clivio|VA|8|1942
+Clusone|BG|8|8678
+Coassolo Torinese|TO|11|1550
+Coazze|TO|11|3084
+Coazzolo|AT|11|316
+Coccaglio|BS|8|8469
+Cocconato|AT|11|1564
+Cocquio-Trevisago|VA|8|4756
+Cocullo|AQ|0|265
+Codevigo|PD|19|6453
+Codevilla|PV|8|1000
+Codigoro|FE|4|12389
+Codogno|LO|8|15371
+Codognè|TV|19|5311
+Codroipo|UD|5|15806
+Codrongianos|SS|13|1346
+Coggiola|BI|11|1996
+Cogliate|MB|8|8450
+Cogne|AO|18|1453
+Cogoleto|GE|7|9145
+Cogollo del Cengio|VI|19|3390
+Cogorno|GE|7|5641
+Colazza|NO|11|463
+Colceresa|VI|19|6113
+Colere|BG|8|1137
+Colfelice|FR|6|1853
+Colico|LC|8|7473
+Coli|PC|4|955
+Collalto Sabino|RI|6|440
+Collarmele|AQ|0|950
+Collazzone|PG|17|3578
+Colle Brianza|LC|8|1736
+Colle San Magno|FR|6|744
+Colle Sannita|BN|3|2513
+Colle Santa Lucia|BL|19|391
+Colle Umberto|TV|19|5177
+Colle d'Anchise|CB|10|802
+Colle di Tora|RI|6|384
+Colle di Val d'Elsa|SI|15|21256
+Collebeato|BS|8|4698
+Collecchio|PR|4|13893
+Collecorvino|PE|0|5908
+Colledara|TE|0|2237
+Colledimacine|CH|0|237
+Colledimezzo|CH|0|531
+Colleferro|RM|6|21574
+Collegiove|RI|6|169
+Collegno|TO|11|49083
+Collelongo|AQ|0|1313
+Collepardo|FR|6|975
+Collepasso|LE|12|6352
+Collepietro|AQ|0|235
+Colleretto Castelnuovo|TO|11|347
+Colleretto Giacosa|TO|11|603
+Collesalvetti|LI|15|16707
+Collesano|PA|14|4095
+Colletorto|CB|10|2087
+Collevecchio|RI|6|1595
+Colli Verdi|PV|8|1156
+Colli a Volturno|IS|10|1382
+Colli al Metauro|PU|9|12166
+Colli del Tronto|AP|9|3566
+Colli sul Velino|RI|6|524
+Colliano|SA|3|3764
+Collinas|SU|13|885
+Collio|BS|8|2227
+Collobiano|VC|11|105
+Colloredo di Monte Albano|UD|5|2231
+Colmurano|MC|9|1278
+Colobraro|MT|1|1342
+Cologna Veneta|VR|19|8607
+Cologne|BS|8|7534
+Cologno Monzese|MI|8|45786
+Cologno al Serio|BG|8|10596
+Colognola ai Colli|VR|19|8141
+Colonna|RM|6|4002
+Colonnella|TE|0|3768
+Colonno|CO|8|529
+Colorina|SO|8|1460
+Colorno|PR|4|8920
+Colosimi|CS|2|1313
+Colturano|MI|8|1952
+Colverde|CO|8|5234
+Colzate|BG|8|1664
+Comabbio|VA|8|1194
+Comacchio|FE|4|22648
+Comano Terme|TN|16|2913
+Comano|MS|15|755
+Comazzo|LO|8|2183
+Comeglians|UD|5|532
+Comelico Superiore|BL|19|2341
+Comerio|VA|8|2616
+Comezzano-Cizzago|BS|8|3717
+Comignago|NO|11|1223
+Comiso|RG|14|29184
+Comitini|AG|14|944
+Comiziano|NA|3|1842
+Commessaggio|MN|8|1169
+Commezzadura|TN|16|993
+Como|CO|8|82045
+Compiano|PR|4|1122
+Comun Nuovo|BG|8|4163
+Comunanza|AP|9|3204
+Cona|VE|19|3175
+Conca Casale|IS|10|214
+Conca dei Marini|SA|3|730
+Conca della Campania|CE|3|1256
+Concamarise|VR|19|1078
+Concerviano|RI|6|311
+Concesio|BS|8|14813
+Concordia Sagittaria|VE|19|10640
+Concordia sulla Secchia|MO|4|8968
+Concorezzo|MB|8|15193
+Condofuri|RC|2|5074
+Condove|TO|11|4670
+Condrò|ME|14|481
+Conegliano|TV|19|34428
+Confienza|PV|8|1671
+Configni|RI|6|672
+Conflenti|CZ|2|1437
+Coniolo|AL|11|451
+Conselice|RA|4|9837
+Conselve|PD|19|10293
+Contessa Entellina|PA|14|1865
+Contigliano|RI|6|3601
+Contrada|AV|3|3005
+Controguerra|TE|0|2422
+Controne|SA|3|872
+Contursi Terme|SA|3|3337
+Contà|TN|16|1383
+Conversano|BA|12|25683
+Conza della Campania|AV|3|1432
+Conzano|AL|11|1015
+Copertino|LE|12|23870
+Copiano|PV|8|1794
+Copparo|FE|4|17017
+Corana|PV|8|798
+Corato|BA|12|48072
+Corbara|SA|3|2521
+Corbetta|MI|8|17460
+Corbola|RO|19|2514
+Corchiano|VT|6|3740
+Corciano|PG|17|20255
+Cordenons|PN|5|18203
+Cordignano|TV|19|7096
+Cordovado|PN|5|2748
+Coreglia Antelminelli|LU|15|5232
+Coreglia Ligure|GE|7|274
+Coreno Ausonio|FR|6|1671
+Corfinio|AQ|0|1079
+Coriano|RN|4|10028
+Corigliano d'Otranto|LE|12|5771
+Corigliano-Rossano|CS|2|74848
+Corinaldo|AN|9|5106
+Corio|TO|11|3330
+Cori|LT|6|11025
+Corleone|PA|14|11286
+Corleto Monforte|SA|3|643
+Corleto Perticara|PZ|1|2607
+Cormano|MI|8|19944
+Cormons|GO|5|7543
+Corna Imagna|BG|8|953
+Cornalba|BG|8|301
+Cornale e Bastida|PV|8|895
+Cornaredo|MI|8|20121
+Cornate d'Adda|MB|8|10363
+Cornedo Vicentino|VI|19|11939
+Cornedo all'Isarco|BZ|16|3312
+Cornegliano Laudense|LO|8|2838
+Corneliano d'Alba|CN|11|2037
+Corniglio|PR|4|1997
+Corno Giovine|LO|8|1193
+Corno di Rosazzo|UD|5|3269
+Cornovecchio|LO|8|226
+Cornuda|TV|19|6217
+Correggio|RE|4|24825
+Correzzana|MB|8|2657
+Correzzola|PD|19|5488
+Corridonia|MC|9|15322
+Corrido|CO|8|841
+Corropoli|TE|0|4750
+Corsano|LE|12|5632
+Corsico|MI|8|33669
+Corsione|AT|11|205
+Cortaccia sulla strada del vino|BZ|16|2228
+Cortale|CZ|2|2217
+Cortandone|AT|11|323
+Cortanze|AT|11|288
+Cortazzone|AT|11|657
+Corte Brugnatella|PC|4|671
+Corte Franca|BS|8|7078
+Corte Palasio|LO|8|1550
+Corte de' Cortesi con Cignone|CR|8|1123
+Corte de' Frati|CR|8|1423
+Cortemaggiore|PC|4|4456
+Cortemilia|CN|11|2388
+Corteno Golgi|BS|8|2015
+Cortenova|LC|8|1265
+Cortenuova|BG|8|1942
+Corteolona e Genzone|PV|8|2490
+Cortiglione|AT|11|576
+Cortina d'Ampezzo|BL|19|5890
+Cortina sulla strada del vino|BZ|16|656
+Cortino|TE|0|683
+Cortona|AR|15|22495
+Corvara in Badia|BZ|16|1320
+Corvara|PE|0|278
+Corvino San Quirico|PV|8|1034
+Corzano|BS|8|1397
+Coseano|UD|5|2247
+Cosenza|CS|2|69484
+Cosio Valtellino|SO|8|5400
+Cosio d'Arroscia|IM|7|248
+Cosoleto|RC|2|916
+Cossano Belbo|CN|11|1030
+Cossano Canavese|TO|11|522
+Cossato|BI|11|14810
+Cosseria|SV|7|1080
+Cossignano|AP|9|1015
+Cossogno|VB|11|588
+Cossoine|SS|13|900
+Cossombrato|AT|11|541
+Costa Masnaga|LC|8|4751
+Costa Serina|BG|8|973
+Costa Valle Imagna|BG|8|620
+Costa Vescovato|AL|11|357
+Costa Volpino|BG|8|9194
+Costa de' Nobili|PV|8|351
+Costa di Mezzate|BG|8|3271
+Costa di Rovigo|RO|19|2683
+Costabissara|VI|19|7161
+Costacciaro|PG|17|1283
+Costanzana|VC|11|816
+Costarainera|IM|7|803
+Costermano sul Garda|VR|19|3586
+Costigliole Saluzzo|CN|11|3344
+Costigliole d'Asti|AT|11|5969
+Cotignola|RA|4|7384
+Cotronei|KR|2|5434
+Cottanello|RI|6|562
+Courmayeur|AO|18|2815
+Covo|BG|8|4066
+Cozzo|PV|8|371
+Craco|MT|1|766
+Crandola Valsassina|LC|8|273
+Cravagliana|VC|11|278
+Cravanzana|CN|11|408
+Craveggia|VB|11|728
+Creazzo|VI|19|11038
+Crecchio|CH|0|2932
+Credaro|BG|8|3336
+Credera Rubbiano|CR|8|1645
+Crema|CR|8|33091
+Cremella|LC|8|1762
+Cremenaga|VA|8|768
+Cremeno|LC|8|1438
+Cremia|CO|8|709
+Cremolino|AL|11|1062
+Cremona|CR|8|69589
+Cremosano|CR|8|1580
+Crescentino|VC|11|7984
+Crespadoro|VI|19|1452
+Crespiatica|LO|8|2137
+Crespina Lorenzana|PI|15|5325
+Crespino|RO|19|1970
+Cressa|NO|11|1571
+Crevacuore|BI|11|1610
+Crevalcore|BO|4|13527
+Crevoladossola|VB|11|4726
+Crispano|NA|3|12411
+Crispiano|TA|12|13568
+Crissolo|CN|11|172
+Crocefieschi|GE|7|561
+Crocetta del Montello|TV|19|6029
+Crodo|VB|11|1472
+Crognaleto|TE|0|1416
+Cropalati|CS|2|1097
+Cropani|CZ|2|4306
+Crosia|CS|2|9481
+Crosio della Valle|VA|8|611
+Crotone|KR|2|58881
+Crotta d'Adda|CR|8|654
+Crova|VC|11|410
+Croviana|TN|16|693
+Crucoli|KR|2|3243
+Cuasso al Monte|VA|8|3604
+Cuccaro Vetere|SA|3|580
+Cucciago|CO|8|3450
+Cuceglio|TO|11|997
+Cuggiono|MI|8|8142
+Cugliate-Fabiasco|VA|8|3074
+Cuglieri|OR|13|2811
+Cugnoli|PE|0|1590
+Cumiana|TO|11|7825
+Cumignano sul Naviglio|CR|8|447
+Cunardo|VA|8|2887
+Cuneo|CN|11|55013
+Cunico|AT|11|528
+Cuorgnè|TO|11|10084
+Cupello|CH|0|4848
+Cupra Marittima|AP|9|5378
+Cupramontana|AN|9|4838
+Cura Carpignano|PV|8|4371
+Curcuris|OR|13|314
+Cureggio|NO|11|2604
+Curiglia con Monteviasco|VA|8|190
+Curinga|CZ|2|6708
+Curino|BI|11|453
+Curno|BG|8|7635
+Curon Venosta|BZ|16|2423
+Cursi|LE|12|4251
+Curtarolo|PD|19|7175
+Curtatone|MN|8|14570
+Curti|CE|3|7110
+Cusago|MI|8|3597
+Cusano Milanino|MI|8|18905
+Cusano Mutri|BN|3|4186
+Cusino|CO|8|238
+Cusio|BG|8|252
+Custonaci|TP|14|5392
+Cutrofiano|LE|12|9182
+Cutro|KR|2|10065
+Cuveglio|VA|8|3397
+Cuvio|VA|8|1698
+Dairago|MI|8|5862
+Dalmine|BG|8|22881
+Dambel|TN|16|435
+Danta di Cadore|BL|19|514
+Darfo Boario Terme|BS|8|15524
+Dasà|VV|2|1272
+Davagna|GE|7|1927
+Daverio|VA|8|3075
+Davoli|CZ|2|5407
+Dazio|SO|8|424
+Decimomannu|CA|13|7831
+Decimoputzu|SU|13|4315
+Decollatura|CZ|2|3252
+Dego|SV|7|2003
+Deiva Marina|SP|7|1438
+Delebio|SO|8|3173
+Delianuova|RC|2|3436
+Delia|CL|14|4325
+Deliceto|FG|12|3919
+Dello|BS|8|5576
+Demonte|CN|11|2059
+Denice|AL|11|190
+Denno|TN|16|1252
+Dernice|AL|11|210
+Derovere|CR|8|310
+Deruta|PG|17|9456
+Dervio|LC|8|2681
+Desana|VC|11|1055
+Desenzano del Garda|BS|8|26793
+Desio|MB|8|40397
+Desulo|NU|13|2465
+Diamante|CS|2|5055
+Diano Arentino|IM|7|678
+Diano Castello|IM|7|2257
+Diano Marina|IM|7|6004
+Diano San Pietro|IM|7|1101
+Diano d'Alba|CN|11|3451
+Dicomano|FI|15|5670
+Dignano|UD|5|2389
+Dimaro Folgarida|TN|16|2132
+Dinami|VV|2|2433
+Dipignano|CS|2|4440
+Diso|LE|12|3073
+Divignano|NO|11|1445
+Dizzasco|CO|8|565
+Dobbiaco|BZ|16|3314
+Doberdò del Lago|GO|5|1441
+Dogliani|CN|11|4805
+Dogliola|CH|0|389
+Dogna|UD|5|192
+Dolceacqua|IM|7|1990
+Dolcedo|IM|7|1451
+Dolcè|VR|19|2573
+Dolegna del Collio|GO|5|390
+Dolianova|SU|13|9404
+Dolo|VE|19|14982
+Dolzago|LC|8|2307
+Domanico|CS|2|943
+Domaso|CO|8|1455
+Domegge di Cadore|BL|19|2575
+Domicella|AV|3|1873
+Domodossola|VB|11|18175
+Domus de Maria|SU|13|1675
+Domusnovas|SU|13|6416
+Donato|BI|11|719
+Dongo|CO|8|3489
+Donnas|AO|18|2624
+Donori|SU|13|2119
+Dorgali|NU|13|8524
+Dorio|LC|8|337
+Dormelletto|NO|11|2643
+Dorno|PV|8|4584
+Dorzano|BI|11|508
+Dosolo|MN|8|3385
+Dossena|BG|8|962
+Dosso del Liro|CO|8|275
+Doues|AO|18|477
+Dovadola|FC|4|1661
+Dovera|CR|8|3865
+Dozza|BO|4|6440
+Dragoni|CE|3|2167
+Drapia|VV|2|2102
+Drena|TN|16|551
+Drenchia|UD|5|134
+Dresano|MI|8|3023
+Dronero|CN|11|7205
+Dro|TN|16|4566
+Druento|TO|11|8436
+Druogno|VB|11|977
+Dualchi|NU|13|668
+Dubino|SO|8|3551
+Due Carrare|PD|19|8943
+Dueville|VI|19|13888
+Dugenta|BN|3|2752
+Duino Aurisina|TS|5|8586
+Dumenza|VA|8|1433
+Duno|VA|8|159
+Durazzano|BN|3|2247
+Duronia|CB|10|431
+Dusino San Michele|AT|11|1044
+Eboli|SA|3|38219
+Edolo|BS|8|4509
+Egna|BZ|16|4992
+Elice|PE|0|1729
+Elini|NU|13|550
+Ello|LC|8|1242
+Elmas|CA|13|8949
+Elva|CN|11|94
+Emarèse|AO|18|228
+Empoli|FI|15|46541
+Endine Gaiano|BG|8|3519
+Enego|VI|19|1825
+Enemonzo|UD|5|1351
+Enna|EN|14|27894
+Entracque|CN|11|807
+Entratico|BG|8|1878
+Envie|CN|11|2057
+Episcopia|PZ|1|1467
+Eraclea|VE|19|12689
+Erba|CO|8|16503
+Erbezzo|VR|19|767
+Erbusco|BS|8|8286
+Erbè|VR|19|1841
+Erchie|BR|12|8772
+Ercolano|NA|3|53677
+Erice|TP|14|28012
+Erli|SV|7|256
+Erto e Casso|PN|5|387
+Erula|SS|13|766
+Erve|LC|8|764
+Esanatoglia|MC|9|2147
+Escalaplano|SU|13|2268
+Escolca|SU|13|624
+Esine|BS|8|5351
+Esino Lario|LC|8|750
+Esperia|FR|6|3903
+Esporlatu|SS|13|412
+Esterzili|SU|13|721
+Este|PD|19|16576
+Etroubles|AO|18|496
+Eupilio|CO|8|2769
+Exilles|TO|11|266
+Fabbrica Curone|AL|11|695
+Fabbriche di Vergemoli|LU|15|820
+Fabbrico|RE|4|6696
+Fabriano|AN|9|31020
+Fabrica di Roma|VT|6|8136
+Fabrizia|VV|2|2373
+Fabro|TR|17|2906
+Faedis|UD|5|3014
+Faedo Valtellino|SO|8|545
+Faenza|RA|4|57748
+Faeto|FG|12|644
+Fagagna|UD|5|6279
+Faggeto Lario|CO|8|1235
+Faggiano|TA|12|3540
+Fagnano Alto|AQ|0|440
+Fagnano Castello|CS|2|3949
+Fagnano Olona|VA|8|12141
+Fai della Paganella|TN|16|898
+Faicchio|BN|3|3698
+Falcade|BL|19|2055
+Falciano del Massico|CE|3|3673
+Falconara Albanese|CS|2|1405
+Falconara Marittima|AN|9|26710
+Falcone|ME|14|2874
+Faleria|VT|6|2115
+Falerna|CZ|2|3801
+Falerone|FM|9|3395
+Fallo|CH|0|146
+Faloppio|CO|8|4274
+Falvaterra|FR|6|567
+Falzes|BZ|16|2668
+Fanano|MO|4|3028
+Fanna|PN|5|1556
+Fano Adriano|TE|0|354
+Fano|PU|9|62901
+Fara Filiorum Petri|CH|0|1955
+Fara Gera d'Adda|BG|8|7913
+Fara Novarese|NO|11|2113
+Fara Olivana con Sola|BG|8|1268
+Fara San Martino|CH|0|1524
+Fara Vicentino|VI|19|3943
+Fara in Sabina|RI|6|12326
+Fardella|PZ|1|625
+Farigliano|CN|11|1747
+Farindola|PE|0|1601
+Farini|PC|4|1455
+Farnese|VT|6|1631
+Farra d'Isonzo|GO|5|1752
+Farra di Soligo|TV|19|8956
+Fasano|BR|12|39482
+Fascia|GE|7|100
+Fauglia|PI|15|3592
+Faule|CN|11|496
+Favale di Malvaro|GE|7|504
+Favara|AG|14|32972
+Favignana|TP|14|4185
+Favria|TO|11|5230
+Feisoglio|CN|11|344
+Feletto|TO|11|2269
+Felino|PR|4|8621
+Felitto|SA|3|1296
+Felizzano|AL|11|2421
+Feltre|BL|19|20525
+Fenegrò|CO|8|3147
+Fenestrelle|TO|11|553
+Ferentillo|TR|17|1963
+Ferentino|FR|6|20966
+Ferla|SR|14|2600
+Fermignano|PU|9|8615
+Fermo|FM|9|37016
+Ferno|VA|8|6786
+Feroleto Antico|CZ|2|2087
+Feroleto della Chiesa|RC|2|1772
+Ferrandina|MT|1|8973
+Ferrara di Monte Baldo|VR|19|221
+Ferrara|FE|4|132545
+Ferrazzano|CB|10|3287
+Ferrera Erbognone|PV|8|1121
+Ferrera di Varese|VA|8|693
+Ferrere|AT|11|1602
+Ferriere|PC|4|1425
+Ferruzzano|RC|2|745
+Fiamignano|RI|6|1455
+Fiano Romano|RM|6|13059
+Fiano|TO|11|2713
+Fiastra|MC|9|700
+Fiavè|TN|16|1098
+Ficarazzi|PA|14|11484
+Ficarolo|RO|19|2609
+Ficarra|ME|14|1566
+Ficulle|TR|17|1695
+Fidenza|PR|4|25521
+Fierozzo|TN|16|481
+Fiesco|CR|8|1200
+Fiesole|FI|15|13990
+Fiesse|BS|8|2175
+Fiesso Umbertiano|RO|19|4275
+Fiesso d'Artico|VE|19|7728
+Figino Serenza|CO|8|5226
+Figline Vegliaturo|CS|2|1097
+Figline e Incisa Valdarno|FI|15|23124
+Filacciano|RM|6|490
+Filadelfia|VV|2|5638
+Filago|BG|8|3176
+Filandari|VV|2|1844
+Filattiera|MS|15|2361
+Filettino|FR|6|551
+Filetto|CH|0|1026
+Filiano|PZ|1|3089
+Filighera|PV|8|849
+Filignano|IS|10|689
+Filogaso|VV|2|1439
+Filottrano|AN|9|9622
+Finale Emilia|MO|4|15713
+Finale Ligure|SV|7|11724
+Fino Mornasco|CO|8|9569
+Fino del Monte|BG|8|1131
+Fiorano Canavese|TO|11|837
+Fiorano Modenese|MO|4|16945
+Fiorano al Serio|BG|8|3071
+Fiorenzuola d'Arda|PC|4|14886
+Firenze|FI|15|358079
+Firenzuola|FI|15|4828
+Firmo|CS|2|2184
+Fiscaglia|FE|4|9519
+Fisciano|SA|3|13677
+Fiuggi|FR|6|9645
+Fiumalbo|MO|4|1304
+Fiumara|RC|2|1021
+Fiume Veneto|PN|5|11486
+Fiumedinisi|ME|14|1559
+Fiumefreddo Bruzio|CS|2|3078
+Fiumefreddo di Sicilia|CT|14|9690
+Fiumicello Villa Vicentina|UD|5|6408
+Fiumicino|RM|6|67626
+Fiuminata|MC|9|1497
+Fivizzano|MS|15|8267
+Fiè allo Sciliar|BZ|16|3451
+Flaibano|UD|5|1197
+Flero|BS|8|8440
+Floresta|ME|14|516
+Floridia|SR|14|22685
+Florinas|SS|13|1547
+Flumeri|AV|3|3045
+Fluminimaggiore|SU|13|2966
+Flussio|OR|13|454
+Fobello|VC|11|219
+Foggia|FG|12|147036
+Foglianise|BN|3|3509
+Fogliano Redipuglia|GO|5|3052
+Foglizzo|TO|11|2331
+Foiano della Chiana|AR|15|9348
+Foiano di Val Fortore|BN|3|1477
+Folgaria|TN|16|3130
+Folignano|AP|9|9302
+Foligno|PG|17|56045
+Follina|TV|19|3939
+Follonica|GR|15|21479
+Follo|SP|7|6337
+Fombio|LO|8|2288
+Fondachelli-Fantina|ME|14|1090
+Fondi|LT|6|37180
+Fonni|NU|13|4062
+Fontainemore|AO|18|449
+Fontana Liri|FR|6|2993
+Fontanafredda|PN|5|11537
+Fontanarosa|AV|3|3301
+Fontanelice|BO|4|1927
+Fontanellato|PR|4|6963
+Fontanella|BG|8|4339
+Fontanelle|TV|19|5804
+Fontaneto d'Agogna|NO|11|2731
+Fontanetto Po|VC|11|1203
+Fontanigorda|GE|7|274
+Fontanile|AT|11|566
+Fontaniva|PD|19|8168
+Fonte Nuova|RM|6|30572
+Fontecchio|AQ|0|410
+Fontechiari|FR|6|1318
+Fontegreca|CE|3|849
+Fonteno|BG|8|685
+Fontevivo|PR|4|5428
+Fonte|TV|19|6019
+Fonzaso|BL|19|3322
+Foppolo|BG|8|202
+Forano|RI|6|2933
+Force|AP|9|1428
+Forchia|BN|3|1238
+Forcola|SO|8|835
+Fordongianus|OR|13|939
+Forenza|PZ|1|2209
+Foresto Sparso|BG|8|3153
+Forgaria nel Friuli|UD|5|1826
+Forino|AV|3|5397
+Forio|NA|3|16597
+Forlimpopoli|FC|4|12982
+Forlì del Sannio|IS|10|735
+Forlì|FC|4|116434
+Formazza|VB|11|442
+Formello|RM|6|11909
+Formia|LT|6|36331
+Formicola|CE|3|1504
+Formigara|CR|8|1116
+Formigine|MO|4|33667
+Formigliana|VC|11|550
+Fornace|TN|16|1321
+Fornelli|IS|10|1925
+Forni Avoltri|UD|5|642
+Forni di Sopra|UD|5|1027
+Forni di Sotto|UD|5|620
+Forno Canavese|TO|11|3612
+Fornovo San Giovanni|BG|8|3319
+Fornovo di Taro|PR|4|6192
+Forte dei Marmi|LU|15|7660
+Fortezza|BZ|16|970
+Fortunago|PV|8|383
+Forza d'Agrò|ME|14|878
+Fosciandora|LU|15|621
+Fosdinovo|MS|15|4971
+Fossacesia|CH|0|6217
+Fossalta di Piave|VE|19|4214
+Fossalta di Portogruaro|VE|19|6075
+Fossalto|CB|10|1480
+Fossano|CN|11|24710
+Fossato Serralta|CZ|2|614
+Fossato di Vico|PG|17|2817
+Fossa|AQ|0|690
+Fossombrone|PU|9|9858
+Fossò|VE|19|6786
+Foza|VI|19|717
+Frabosa Soprana|CN|11|815
+Frabosa Sottana|CN|11|1494
+Fraconalto|AL|11|352
+Fragagnano|TA|12|5353
+Fragneto Monforte|BN|3|1889
+Fragneto l'Abate|BN|3|1116
+Fraine|CH|0|396
+Framura|SP|7|683
+Francavilla Angitola|VV|2|1976
+Francavilla Bisio|AL|11|518
+Francavilla Fontana|BR|12|36955
+Francavilla Marittima|CS|2|3025
+Francavilla al Mare|CH|0|23816
+Francavilla d'Ete|FM|9|1009
+Francavilla di Sicilia|ME|14|3901
+Francavilla in Sinni|PZ|1|4282
+Francica|VV|2|1663
+Francofonte|SR|14|12923
+Francolise|CE|3|4921
+Frascarolo|PV|8|1214
+Frascaro|AL|11|446
+Frascati|RM|6|20755
+Frascineto|CS|2|2239
+Frassilongo|TN|16|321
+Frassinelle Polesine|RO|19|1529
+Frassinello Monferrato|AL|11|533
+Frassineto Po|AL|11|1471
+Frassinetto|TO|11|272
+Frassinoro|MO|4|1997
+Frassino|CN|11|290
+Frasso Sabino|RI|6|688
+Frasso Telesino|BN|3|2404
+Fratta Polesine|RO|19|2782
+Fratta Todina|PG|17|1840
+Frattamaggiore|NA|3|30241
+Frattaminore|NA|3|15708
+Fratte Rosa|PU|9|1017
+Frazzanò|ME|14|755
+Fregona|TV|19|3169
+Fresagrandinaria|CH|0|1056
+Fresonara|AL|11|739
+Frigento|AV|3|3965
+Frignano|CE|3|8733
+Frinco|AT|11|731
+Frisanco|PN|5|645
+Frisa|CH|0|1889
+Frontino|PU|9|313
+Frontone|PU|9|1348
+Front|TO|11|1726
+Frosinone|FR|6|46649
+Frosolone|IS|10|3255
+Frossasco|TO|11|2840
+Frugarolo|AL|11|2012
+Fubine Monferrato|AL|11|1657
+Fucecchio|FI|15|22785
+Fuipiano Valle Imagna|BG|8|221
+Fumane|VR|19|4151
+Fumone|FR|6|2180
+Funes|BZ|16|2571
+Furci Siculo|ME|14|3428
+Furci|CH|0|1088
+Furnari|ME|14|3665
+Furore|SA|3|846
+Furtei|SU|13|1674
+Fuscaldo|CS|2|8072
+Fusignano|RA|4|8259
+Fusine|SO|8|611
+Futani|SA|3|1234
+Fénis|AO|18|1766
+Gabbioneta-Binanuova|CR|8|899
+Gabiano|AL|11|1212
+Gabicce Mare|PU|9|5845
+Gaby|AO|18|487
+Gadesco-Pieve Delmona|CR|8|2015
+Gadoni|NU|13|886
+Gaeta|LT|6|20762
+Gaggiano|MI|8|8933
+Gaggio Montano|BO|4|5066
+Gaggi|ME|14|3138
+Gaglianico|BI|11|3899
+Gagliano Aterno|AQ|0|255
+Gagliano Castelferrato|EN|14|3722
+Gagliano del Capo|LE|12|5402
+Gagliato|CZ|2|524
+Gagliole|MC|9|655
+Gaiarine|TV|19|6136
+Gaiba|RO|19|1094
+Gaiola|CN|11|600
+Gaiole in Chianti|SI|15|2758
+Gairo|NU|13|1514
+Gais|BZ|16|3167
+Galati Mamertino|ME|14|2794
+Galatina|LE|12|27214
+Galatone|LE|12|15754
+Galatro|RC|2|1778
+Galbiate|LC|8|8587
+Galeata|FC|4|2516
+Galgagnano|LO|8|1208
+Gallarate|VA|8|50456
+Gallese|VT|6|2994
+Galliate Lombardo|VA|8|982
+Galliate|NO|11|15008
+Galliavola|PV|8|213
+Gallicano nel Lazio|RM|6|5749
+Gallicano|LU|15|3882
+Gallicchio|PZ|1|894
+Galliera Veneta|PD|19|7042
+Galliera|BO|4|5462
+Gallinaro|FR|6|1246
+Gallio|VI|19|2413
+Gallipoli|LE|12|20398
+Gallo Matese|CE|3|648
+Gallodoro|ME|14|381
+Galluccio|CE|3|2239
+Galtellì|NU|13|2472
+Galzignano Terme|PD|19|4416
+Gamalero|AL|11|847
+Gambarana|PV|8|242
+Gambara|BS|8|4697
+Gambasca|CN|11|408
+Gambassi Terme|FI|15|4900
+Gambatesa|CB|10|1487
+Gambellara|VI|19|3319
+Gamberale|CH|0|328
+Gambettola|FC|4|10238
+Gambolò|PV|8|9779
+Gambugliano|VI|19|851
+Gandellino|BG|8|1046
+Gandino|BG|8|5576
+Gandosso|BG|8|1502
+Gangi|PA|14|7063
+Garaguso|MT|1|1134
+Garbagna Novarese|NO|11|1350
+Garbagnate Milanese|MI|8|26262
+Garbagnate Monastero|LC|8|2430
+Garbagna|AL|11|707
+Garda|VR|19|3978
+Gardone Riviera|BS|8|2713
+Gardone Val Trompia|BS|8|11700
+Garessio|CN|11|3362
+Gargallo|NO|11|1869
+Gargazzone|BZ|16|1665
+Gargnano|BS|8|3033
+Garlasco|PV|8|9791
+Garlate|LC|8|2617
+Garlenda|SV|7|1214
+Garniga Terme|TN|16|381
+Garzeno|CO|8|852
+Garzigliana|TO|11|557
+Gasperina|CZ|2|2160
+Gassino Torinese|TO|11|9536
+Gattatico|RE|4|5899
+Gatteo|FC|4|8910
+Gattico-Veruno|NO|11|5205
+Gattinara|VC|11|8272
+Gavardo|BS|8|11686
+Gavello|RO|19|1605
+Gaverina Terme|BG|8|871
+Gavignano|RM|6|1956
+Gavirate|VA|8|9209
+Gavi|AL|11|4707
+Gavoi|NU|13|2790
+Gavorrano|GR|15|8660
+Gazoldo degli Ippoliti|MN|8|2968
+Gazzada Schianno|VA|8|4644
+Gazzaniga|BG|8|5160
+Gazzo Veronese|VR|19|5477
+Gazzola|PC|4|1999
+Gazzo|PD|19|4291
+Gazzuolo|MN|8|2392
+Gela|CL|14|75668
+Gemmano|RN|4|1152
+Gemona del Friuli|UD|5|11141
+Gemonio|VA|8|2883
+Genazzano|RM|6|5959
+Genga|AN|9|1875
+Genivolta|CR|8|1178
+Genola|CN|11|2596
+Genoni|SU|13|885
+Genova|GE|7|586180
+Genuri|SU|13|345
+Genzano di Lucania|PZ|1|5915
+Genzano di Roma|RM|6|23780
+Gera Lario|CO|8|1016
+Gerace|RC|2|2772
+Geraci Siculo|PA|14|1925
+Gerano|RM|6|1248
+Gerenzago|PV|8|1386
+Gerenzano|VA|8|10411
+Gergei|SU|13|1298
+Germagnano|TO|11|1256
+Germagno|VB|11|186
+Germignaga|VA|8|3724
+Gerocarne|VV|2|2380
+Gerola Alta|SO|8|189
+Gerre de' Caprioli|CR|8|1283
+Gesico|SU|13|886
+Gessate|MI|8|8664
+Gessopalena|CH|0|1550
+Gesturi|SU|13|1280
+Gesualdo|AV|3|3603
+Ghedi|BS|8|18321
+Ghemme|NO|11|3617
+Ghiffa|VB|11|2394
+Ghilarza|OR|13|4615
+Ghisalba|BG|8|5923
+Ghislarengo|VC|11|899
+Giacciano con Baruchella|RO|19|2182
+Giaglione|TO|11|653
+Gianico|BS|8|2196
+Giano Vetusto|CE|3|663
+Giano dell'Umbria|PG|17|3816
+Giardinello|PA|14|2258
+Giardini-Naxos|ME|14|9268
+Giarole|AL|11|720
+Giarratana|RG|14|3143
+Giarre|CT|14|28114
+Giaveno|TO|11|16281
+Giavera del Montello|TV|19|5144
+Giave|SS|13|586
+Giba|SU|13|2120
+Gibellina|TP|14|4264
+Gifflenga|BI|11|130
+Giffone|RC|2|1946
+Giffoni Sei Casali|SA|3|5262
+Giffoni Valle Piana|SA|3|12024
+Gignese|VB|11|943
+Gignod|AO|18|1692
+Gildone|CB|10|850
+Gimigliano|CZ|2|3421
+Ginestra degli Schiavoni|BN|3|532
+Ginestra|PZ|1|741
+Ginosa|TA|12|22582
+Gioia Sannitica|CE|3|3640
+Gioia Tauro|RC|2|19063
+Gioia dei Marsi|AQ|0|2111
+Gioia del Colle|BA|12|27889
+Gioiosa Ionica|RC|2|7014
+Gioiosa Marea|ME|14|7114
+Gioi|SA|3|1339
+Giove|TR|17|1900
+Giovinazzo|BA|12|20433
+Giovo|TN|16|2465
+Girasole|NU|13|1191
+Girifalco|CZ|2|6120
+Gissi|CH|0|2935
+Giuggianello|LE|12|1249
+Giugliano in Campania|NA|3|108793
+Giuliana|PA|14|2032
+Giuliano Teatino|CH|0|1270
+Giuliano di Roma|FR|6|2343
+Giulianova|TE|0|23199
+Giungano|SA|3|1249
+Giurdignano|LE|12|1928
+Giussago|PV|8|5049
+Giussano|MB|8|24527
+Giustenice|SV|7|946
+Giustino|TN|16|743
+Giusvalla|SV|7|460
+Givoletto|TO|11|3640
+Gizzeria|CZ|2|4522
+Glorenza|BZ|16|889
+Godega di Sant'Urbano|TV|19|6112
+Godiasco Salice Terme|PV|8|3130
+Godrano|PA|14|1153
+Goito|MN|8|10289
+Golasecca|VA|8|2653
+Golferenzo|PV|8|206
+Golfo Aranci|SS|13|2288
+Gombito|CR|8|636
+Gonars|UD|5|4790
+Goni|SU|13|504
+Gonnesa|SU|13|5135
+Gonnoscodina|OR|13|505
+Gonnosfanadiga|SU|13|6702
+Gonnosnò|OR|13|800
+Gonnostramatza|OR|13|943
+Gonzaga|MN|8|9138
+Gordona|SO|8|1903
+Gorga|RM|6|767
+Gorgo al Monticano|TV|19|4182
+Gorgoglione|MT|1|1053
+Gorgonzola|MI|8|19402
+Goriano Sicoli|AQ|0|597
+Gorizia|GO|5|35212
+Gorla Maggiore|VA|8|5081
+Gorla Minore|VA|8|8398
+Gorlago|BG|8|5028
+Gorle|BG|8|6445
+Gornate Olona|VA|8|2227
+Gorno|BG|8|1636
+Goro|FE|4|3895
+Gorreto|GE|7|107
+Gorzegno|CN|11|322
+Gosaldo|BL|19|723
+Gossolengo|PC|4|5431
+Gottasecca|CN|11|174
+Gottolengo|BS|8|5238
+Govone|CN|11|2157
+Gozzano|NO|11|5601
+Gradara|PU|9|4758
+Gradisca d'Isonzo|GO|5|6528
+Gradoli|VT|6|1474
+Grado|GO|5|8462
+Graffignana|LO|8|2604
+Graffignano|VT|6|2319
+Graglia|BI|11|1588
+Gragnano Trebbiense|PC|4|4386
+Gragnano|NA|3|29509
+Grammichele|CT|14|13064
+Granarolo dell'Emilia|BO|4|10766
+Grana|AT|11|622
+Grandate|CO|8|2862
+Grandola ed Uniti|CO|8|1313
+Graniti|ME|14|1522
+Granozzo con Monticello|NO|11|1432
+Grantola|VA|8|1271
+Grantorto|PD|19|4661
+Granze|PD|19|2022
+Grassano|MT|1|5395
+Grassobbio|BG|8|6345
+Gratteri|PA|14|1019
+Gravedona ed Uniti|CO|8|4209
+Gravellona Lomellina|PV|8|2688
+Gravellona Toce|VB|11|7751
+Gravere|TO|11|715
+Gravina di Catania|CT|14|26543
+Gravina in Puglia|BA|12|43614
+Grazzanise|CE|3|7085
+Grazzano Badoglio|AT|11|618
+Greccio|RI|6|1520
+Greci|AV|3|736
+Greggio|VC|11|382
+Gremiasco|AL|11|344
+Gressan|AO|18|3306
+Gressoney-La-Trinité|AO|18|311
+Gressoney-Saint-Jean|AO|18|814
+Greve in Chianti|FI|15|13886
+Grezzago|MI|8|2842
+Grezzana|VR|19|10827
+Griante|CO|8|623
+Gricignano di Aversa|CE|3|10559
+Grignasco|NO|11|4691
+Grigno|TN|16|2271
+Grimacco|UD|5|374
+Grimaldi|CS|2|1739
+Grinzane Cavour|CN|11|1938
+Grisignano di Zocco|VI|19|4292
+Grisolia|CS|2|2310
+Grizzana Morandi|BO|4|3982
+Grognardo|AL|11|296
+Gromo|BG|8|1239
+Grondona|AL|11|545
+Grone|BG|8|913
+Grontardo|CR|8|1469
+Gropello Cairoli|PV|8|4592
+Gropparello|PC|4|2324
+Groscavallo|TO|11|191
+Grosio|SO|8|4619
+Grosotto|SO|8|1615
+Grosseto|GR|15|78630
+Grosso|TO|11|1040
+Grottaferrata|RM|6|19156
+Grottaglie|TA|12|32503
+Grottaminarda|AV|3|8297
+Grottammare|AP|9|15615
+Grottazzolina|FM|9|3287
+Grotte di Castro|VT|6|2795
+Grotteria|RC|2|3274
+Grotte|AG|14|5839
+Grottolella|AV|3|1955
+Grottole|MT|1|2371
+Gruaro|VE|19|2802
+Grugliasco|TO|11|37194
+Grumello Cremonese ed Uniti|CR|8|1873
+Grumello del Monte|BG|8|7228
+Grumento Nova|PZ|1|1704
+Grumo Appula|BA|12|12940
+Grumo Nevano|NA|3|18017
+Grumolo delle Abbadesse|VI|19|3741
+Guagnano|LE|12|5900
+Gualdo Cattaneo|PG|17|6278
+Gualdo Tadino|PG|17|15453
+Gualdo|MC|9|868
+Gualtieri Sicaminò|ME|14|1834
+Gualtieri|RE|4|6639
+Guamaggiore|SU|13|1050
+Guanzate|CO|8|5705
+Guarcino|FR|6|1658
+Guarda Veneta|RO|19|1185
+Guardabosone|VC|11|340
+Guardamiglio|LO|8|2687
+Guardavalle|CZ|2|4752
+Guardea|TR|17|1863
+Guardia Lombardi|AV|3|1803
+Guardia Perticara|PZ|1|580
+Guardia Piemontese|CS|2|1895
+Guardia Sanframondi|BN|3|5246
+Guardiagrele|CH|0|9367
+Guardialfiera|CB|10|1120
+Guardiaregia|CB|10|787
+Guardistallo|PI|15|1254
+Guarene|CN|11|3435
+Guasila|SU|13|2775
+Guastalla|RE|4|14786
+Guazzora|AL|11|313
+Gubbio|PG|17|32432
+Gudo Visconti|MI|8|1711
+Guglionesi|CB|10|5449
+Guidizzolo|MN|8|6147
+Guidonia Montecelio|RM|6|81447
+Guiglia|MO|4|3999
+Guilmi|CH|0|432
+Gurro|VB|11|247
+Guspini|SU|13|12272
+Gussago|BS|8|16403
+Gussola|CR|8|2873
+Hône|AO|18|1175
+Idro|BS|8|1892
+Iglesias|SU|13|27674
+Igliano|CN|11|84
+Ilbono|NU|13|2207
+Illasi|VR|19|5302
+Illorai|SS|13|953
+Imbersago|LC|8|2408
+Imer|TN|16|1183
+Imola|BO|4|67892
+Imperia|IM|7|42322
+Impruneta|FI|15|14667
+Inarzo|VA|8|1073
+Incisa Scapaccino|AT|11|2276
+Incudine|BS|8|403
+Induno Olona|VA|8|10336
+Ingria|TO|11|49
+Intragna|VB|11|107
+Introbio|LC|8|2003
+Introdacqua|AQ|0|2129
+Introd|AO|18|632
+Inverigo|CO|8|8926
+Inverno e Monteleone|PV|8|1390
+Inverso Pinasca|TO|11|741
+Inveruno|MI|8|8609
+Invorio|NO|11|4464
+Inzago|MI|8|10540
+Ionadi|VV|2|3822
+Irgoli|NU|13|2345
+Irma|BS|8|147
+Irsina|MT|1|5100
+Isasca|CN|11|78
+Isca sullo Ionio|CZ|2|1614
+Ischia di Castro|VT|6|2377
+Ischia|NA|3|18688
+Ischitella|FG|12|4316
+Iseo|BS|8|9100
+Isera|TN|16|2625
+Isernia|IS|10|22025
+Isili|SU|13|2842
+Isnello|PA|14|1598
+Isola Dovarese|CR|8|1231
+Isola Rizza|VR|19|3255
+Isola Sant'Antonio|AL|11|734
+Isola Vicentina|VI|19|9639
+Isola d'Asti|AT|11|2121
+Isola del Cantone|GE|7|1535
+Isola del Giglio|GR|15|1418
+Isola del Gran Sasso d'Italia|TE|0|4840
+Isola del Liri|FR|6|11963
+Isola del Piano|PU|9|635
+Isola della Scala|VR|19|11457
+Isola delle Femmine|PA|14|7100
+Isola di Capo Rizzuto|KR|2|15827
+Isola di Fondra|BG|8|192
+Isolabella|TO|11|393
+Isolabona|IM|7|678
+Isole Tremiti|FG|12|455
+Isorella|BS|8|4091
+Ispani|SA|3|1020
+Ispica|RG|14|15122
+Ispra|VA|8|5178
+Issiglio|TO|11|425
+Issime|AO|18|422
+Issogne|AO|18|1396
+Isso|BG|8|660
+Istrana|TV|19|9041
+Itala|ME|14|1663
+Itri|LT|6|10460
+Ittireddu|SS|13|580
+Ittiri|SS|13|8868
+Ivrea|TO|11|23592
+Izano|CR|8|2068
+Jacurso|CZ|2|623
+Jelsi|CB|10|1797
+Jenne|RM|6|398
+Jerago con Orago|VA|8|5084
+Jerzu|NU|13|3228
+Jesi|AN|9|40303
+Jesolo|VE|19|24479
+Jolanda di Savoia|FE|4|3003
+Joppolo Giancaxio|AG|14|1210
+Joppolo|VV|2|2090
+Jovençan|AO|18|758
+L'Aquila|AQ|0|66964
+La Cassa|TO|11|1781
+La Loggia|TO|11|8631
+La Maddalena|SS|13|10936
+La Magdeleine|AO|18|111
+La Morra|CN|11|2718
+La Salle|AO|18|2071
+La Spezia|SP|7|92659
+La Thuile|AO|18|776
+La Valle Agordina|BL|19|1150
+La Valletta Brianza|LC|8|4676
+La Valle|BZ|16|1299
+Labico|RM|6|5979
+Labro|RI|6|344
+Lacchiarella|MI|8|8390
+Lacco Ameno|NA|3|4675
+Lacedonia|AV|3|2465
+Laces|BZ|16|5126
+Laconi|OR|13|2008
+Ladispoli|RM|6|37293
+Laerru|SS|13|945
+Laganadi|RC|2|412
+Laghi|VI|19|123
+Laglio|CO|8|917
+Lagnasco|CN|11|1405
+Lagonegro|PZ|1|5725
+Lagosanto|FE|4|4952
+Lago|CS|2|2689
+Lagundo|BZ|16|4873
+Laigueglia|SV|7|1800
+Lainate|MI|8|25054
+Laino Borgo|CS|2|2027
+Laino Castello|CS|2|879
+Laino|CO|8|517
+Laion|BZ|16|2619
+Laives|BZ|16|16909
+Lajatico|PI|15|1376
+Lallio|BG|8|4124
+Lama Mocogno|MO|4|2844
+Lama dei Peligni|CH|0|1364
+Lambrugo|CO|8|2469
+Lamezia Terme|CZ|2|70336
+Lamon|BL|19|3046
+Lampedusa e Linosa|AG|14|6105
+Lamporecchio|PT|15|7583
+Lamporo|VC|11|546
+Lana|BZ|16|11251
+Lanciano|CH|0|35921
+Landiona|NO|11|590
+Landriano|PV|8|5917
+Langhirano|PR|4|9784
+Langosco|PV|8|436
+Lanusei|NU|13|5492
+Lanuvio|RM|6|13006
+Lanzada|SO|8|1372
+Lanzo Torinese|TO|11|5150
+Lapedona|FM|9|1175
+Lapio|AV|3|1648
+Lappano|CS|2|986
+Larciano|PT|15|6418
+Lardirago|PV|8|1200
+Lariano|RM|6|12893
+Larino|CB|10|7142
+Las Plassas|SU|13|257
+Lasa|BZ|16|3932
+Lascari|PA|14|3500
+Lasnigo|CO|8|462
+Lastebasse|VI|19|229
+Lastra a Signa|FI|15|18960
+Latera|VT|6|933
+Laterina Pergine Valdarno|AR|15|6759
+Laterza|TA|12|15296
+Latiano|BR|12|15045
+Latina|LT|6|117892
+Latisana|UD|5|13647
+Latronico|PZ|1|4748
+Lattarico|CS|2|4058
+Lauco|UD|5|784
+Laureana Cilento|SA|3|1151
+Laureana di Borrello|RC|2|5289
+Lauregno|BZ|16|344
+Laurenzana|PZ|1|1944
+Lauriano|TO|11|1493
+Lauria|PZ|1|13262
+Laurino|SA|3|1708
+Laurito|SA|3|843
+Lauro|AV|3|3608
+Lavagna|GE|7|12579
+Lavagno|VR|19|8101
+Lavarone|TN|16|1087
+Lavello|PZ|1|13590
+Lavena Ponte Tresa|VA|8|5414
+Laveno-Mombello|VA|8|8905
+Lavenone|BS|8|607
+Laviano|SA|3|1485
+Lavis|TN|16|8636
+Lazise|VR|19|6695
+Lazzate|MB|8|7603
+Lecce nei Marsi|AQ|0|1735
+Lecce|LE|12|89916
+Lecco|LC|8|46705
+Ledro|TN|16|5448
+Leffe|BG|8|4671
+Leggiuno|VA|8|3571
+Legnago|VR|19|24992
+Legnano|MI|8|57647
+Legnaro|PD|19|8544
+Leini|TO|11|15320
+Leivi|GE|7|2349
+Lei|NU|13|566
+Lemie|TO|11|189
+Lendinara|RO|19|12024
+Leni|ME|14|702
+Lenna|BG|8|641
+Lenola|LT|6|4155
+Leno|BS|8|14364
+Lentate sul Seveso|MB|8|15486
+Lenta|VC|11|878
+Lentella|CH|0|725
+Lentini|SR|14|24484
+Leonessa|RI|6|2480
+Leonforte|EN|14|13878
+Leporano|TA|12|7802
+Lequile|LE|12|8624
+Lequio Berria|CN|11|494
+Lequio Tanaro|CN|11|819
+Lercara Friddi|PA|14|6935
+Lerici|SP|7|10090
+Lerma|AL|11|873
+Lesa|NO|11|2236
+Lesegno|CN|11|854
+Lesignano de' Bagni|PR|4|4759
+Lesina|FG|12|6319
+Lesmo|MB|8|8094
+Lessolo|TO|11|1982
+Lessona|BI|11|2835
+Lestizza|UD|5|3885
+Letino|CE|3|715
+Letojanni|ME|14|2699
+Lettere|NA|3|6153
+Lettomanoppello|PE|0|3019
+Lettopalena|CH|0|365
+Levanto|SP|7|5509
+Levate|BG|8|3802
+Leverano|LE|12|14069
+Levice|CN|11|246
+Levico Terme|TN|16|7516
+Levone|TO|11|439
+Lezzeno|CO|8|2052
+Liberi|CE|3|1157
+Librizzi|ME|14|1771
+Licata|AG|14|38125
+Licciana Nardi|MS|15|4955
+Licenza|RM|6|1012
+Licodia Eubea|CT|14|3047
+Lierna|LC|8|2232
+Lignana|VC|11|579
+Lignano Sabbiadoro|UD|5|6447
+Lillianes|AO|18|465
+Limana|BL|19|5061
+Limatola|BN|3|4077
+Limbadi|VV|2|3498
+Limbiate|MB|8|33903
+Limena|PD|19|7699
+Limido Comasco|CO|8|3793
+Limina|ME|14|900
+Limone Piemonte|CN|11|1490
+Limone sul Garda|BS|8|1151
+Limosano|CB|10|826
+Linarolo|PV|8|2754
+Linguaglossa|CT|14|5416
+Lioni|AV|3|6335
+Lipari|ME|14|11642
+Lipomo|CO|8|5800
+Lirio|PV|8|136
+Liscate|MI|8|4050
+Lisciano Niccone|PG|17|624
+Liscia|CH|0|712
+Lisio|CN|11|214
+Lissone|MB|8|42220
+Liveri|NA|3|1679
+Livigno|SO|8|5976
+Livinallongo del Col di Lana|BL|19|1384
+Livorno Ferraris|VC|11|4450
+Livorno|LI|15|157052
+Livo|CO|8|190
+Livo|TN|16|887
+Livraga|LO|8|2602
+Lizzanello|LE|12|11549
+Lizzano in Belvedere|BO|4|2309
+Lizzano|TA|12|10238
+Loano|SV|7|11563
+Loazzolo|AT|11|337
+Locana|TO|11|1601
+Locate Varesino|CO|8|4216
+Locate di Triulzi|MI|8|9655
+Locatello|BG|8|819
+Loceri|NU|13|1278
+Locorotondo|BA|12|14161
+Locri|RC|2|12459
+Loculi|NU|13|515
+Lodi Vecchio|LO|8|7356
+Lodine|NU|13|358
+Lodi|LO|8|43332
+Lodrino|BS|8|1750
+Lodè|NU|13|1894
+Lograto|BS|8|3793
+Loiano|BO|4|4434
+Loiri Porto San Paolo|SS|13|3234
+Lomagna|LC|8|4899
+Lomazzo|CO|8|9194
+Lombardore|TO|11|1706
+Lombriasco|TO|11|1056
+Lomello|PV|8|2295
+Lona-Lases|TN|16|876
+Lonate Ceppino|VA|8|4860
+Lonate Pozzolo|VA|8|11748
+Lonato del Garda|BS|8|15559
+Londa|FI|15|1827
+Longano|IS|10|697
+Longare|VI|19|5654
+Longarone|BL|19|5555
+Longhena|BS|8|607
+Longiano|FC|4|6837
+Longi|ME|14|1562
+Longobardi|CS|2|2256
+Longobucco|CS|2|3479
+Longone Sabino|RI|6|583
+Longone al Segrino|CO|8|1780
+Lonigo|VI|19|15581
+Loranzè|TO|11|1126
+Loreggia|PD|19|7297
+Loreglia|VB|11|262
+Lorenzago di Cadore|BL|19|567
+Loreo|RO|19|3568
+Loreto Aprutino|PE|0|7619
+Loreto|AN|9|12533
+Loria|TV|19|9097
+Loro Ciuffenna|AR|15|5892
+Loro Piceno|MC|9|2481
+Lorsica|GE|7|519
+Losine|BS|8|591
+Lotzorai|NU|13|2151
+Lovere|BG|8|5318
+Lovero|SO|8|667
+Lozio|BS|8|418
+Lozza|VA|8|1237
+Lozzo Atestino|PD|19|3179
+Lozzo di Cadore|BL|19|1497
+Lozzolo|VC|11|819
+Lu e Cuccaro Monferrato|AL|11|1520
+Lubriano|VT|6|919
+Lucca Sicula|AG|14|1917
+Lucca|LU|15|87200
+Lucera|FG|12|34333
+Lucignano|AR|15|3615
+Lucinasco|IM|7|280
+Lucito|CB|10|734
+Luco dei Marsi|AQ|0|5868
+Lucoli|AQ|0|1019
+Lugagnano Val d'Arda|PC|4|4155
+Lugnano in Teverina|TR|17|1539
+Lugo di Vicenza|VI|19|3739
+Lugo|RA|4|32062
+Luino|VA|8|14276
+Luisago|CO|8|2686
+Lula|NU|13|1495
+Lumarzo|GE|7|1594
+Lumezzane|BS|8|23390
+Lunamatrona|SU|13|1783
+Lunano|PU|9|1528
+Lungavilla|PV|8|2412
+Lungro|CS|2|2517
+Luni|SP|7|8405
+Luogosano|AV|3|1238
+Luogosanto|SS|13|1905
+Lupara|CB|10|538
+Lurago Marinone|CO|8|2456
+Lurago d'Erba|CO|8|5335
+Lurano|BG|8|2580
+Luras|SS|13|2651
+Lurate Caccivio|CO|8|9922
+Lusciano|CE|3|14539
+Luserna San Giovanni|TO|11|7531
+Luserna|TN|16|279
+Lusernetta|TO|11|524
+Lusevera|UD|5|700
+Lusiana Conco|VI|19|4946
+Lusia|RO|19|3595
+Lusigliè|TO|11|556
+Luson|BZ|16|1527
+Lustra|SA|3|1100
+Luvinate|VA|8|1309
+Luzzana|BG|8|891
+Luzzara|RE|4|9169
+Luzzi|CS|2|9568
+Maccagno con Pino e Veddasca|VA|8|2444
+Maccastorna|LO|8|60
+Macchia Valfortore|CB|10|621
+Macchia d'Isernia|IS|10|979
+Macchiagodena|IS|10|1844
+Macello|TO|11|1238
+Macerata Campania|CE|3|10558
+Macerata Feltria|PU|9|2072
+Macerata|MC|9|42019
+Macherio|MB|8|7130
+Maclodio|BS|8|1501
+Macomer|NU|13|10511
+Macra|CN|11|52
+Macugnaga|VB|11|601
+Maddaloni|CE|3|39409
+Madesimo|SO|8|540
+Madignano|CR|8|2931
+Madone|BG|8|3943
+Madonna del Sasso|VB|11|396
+Madruzzo|TN|16|2783
+Maenza|LT|6|3078
+Mafalda|CB|10|1231
+Magasa|BS|8|145
+Magenta|MI|8|22877
+Maggiora|NO|11|1742
+Magherno|PV|8|1690
+Magione|PG|17|14589
+Magisano|CZ|2|1272
+Magliano Alfieri|CN|11|2026
+Magliano Alpi|CN|11|2231
+Magliano Romano|RM|6|1470
+Magliano Sabina|RI|6|3799
+Magliano Vetere|SA|3|739
+Magliano de' Marsi|AQ|0|3753
+Magliano di Tenna|FM|9|1426
+Magliano in Toscana|GR|15|3633
+Maglie|LE|12|14819
+Magliolo|SV|7|917
+Maglione|TO|11|468
+Magnacavallo|MN|8|1669
+Magnago|MI|8|9085
+Magnano in Riviera|UD|5|2366
+Magnano|BI|11|378
+Magomadas|OR|13|643
+Magreglio|CO|8|645
+Magrè sulla strada del vino|BZ|16|1281
+Maida|CZ|2|4457
+Maierato|VV|2|2198
+Maierà|CS|2|1231
+Maiolati Spontini|AN|9|6175
+Maiolo|RN|4|848
+Maiori|SA|3|5575
+Mairago|LO|8|1397
+Mairano|BS|8|3329
+Maissana|SP|7|659
+Majano|UD|5|6051
+Malagnino|CR|8|1525
+Malalbergo|BO|4|8771
+Malborghetto Valbruna|UD|5|969
+Malcesine|VR|19|3685
+Malegno|BS|8|2078
+Maleo|LO|8|3249
+Malesco|VB|11|1465
+Maletto|CT|14|4015
+Malfa|ME|14|988
+Malgesso|VA|8|1298
+Malgrate|LC|8|4216
+Malito|CS|2|812
+Mallare|SV|7|1200
+Malles Venosta|BZ|16|5086
+Malnate|VA|8|16604
+Malonno|BS|8|3320
+Malo|VI|19|14641
+Maltignano|AP|9|2483
+Malvagna|ME|14|794
+Malvicino|AL|11|84
+Malvito|CS|2|1867
+Malé|TN|16|2135
+Mammola|RC|2|2971
+Mamoiada|NU|13|2559
+Manciano|GR|15|7259
+Mandanici|ME|14|629
+Mandas|SU|13|2238
+Mandatoriccio|CS|2|2900
+Mandela|RM|6|897
+Mandello Vitta|NO|11|244
+Mandello del Lario|LC|8|10578
+Manduria|TA|12|30921
+Manerba del Garda|BS|8|4902
+Manerbio|BS|8|12869
+Manfredonia|FG|12|56257
+Mangone|CS|2|1823
+Mango|CN|11|1334
+Maniace|CT|14|3671
+Maniago|PN|5|11818
+Manocalzati|AV|3|3234
+Manoppello|PE|0|7008
+Mansuè|TV|19|4974
+Manta|CN|11|3735
+Mantello|SO|8|732
+Mantova|MN|8|46649
+Manzano|UD|5|6581
+Manziana|RM|6|7082
+Mapello|BG|8|6453
+Mappano|TO|11|7012
+Maracalagonis|CA|13|7523
+Maranello|MO|4|16622
+Marano Equo|RM|6|786
+Marano Lagunare|UD|5|1963
+Marano Marchesato|CS|2|3474
+Marano Principato|CS|2|3119
+Marano Ticino|NO|11|1554
+Marano Vicentino|VI|19|9662
+Marano di Napoli|NA|3|57204
+Marano di Valpolicella|VR|19|3083
+Marano sul Panaro|MO|4|4787
+Maranzana|AT|11|307
+Maratea|PZ|1|5150
+Mara|SS|13|682
+Marcallo con Casone|MI|8|6032
+Marcaria|MN|8|6913
+Marcedusa|CZ|2|425
+Marcellinara|CZ|2|2253
+Marcellina|RM|6|6901
+Marcetelli|RI|6|97
+Marcheno|BS|8|4359
+Marchirolo|VA|8|3381
+Marciana Marina|LI|15|1946
+Marciana|LI|15|2208
+Marcianise|CE|3|40297
+Marciano della Chiana|AR|15|3422
+Marcignago|PV|8|2440
+Marcon|VE|19|16215
+Marebbe|BZ|16|2907
+Marene|CN|11|3055
+Mareno di Piave|TV|19|9667
+Marentino|TO|11|1383
+Maretto|AT|11|405
+Margarita|CN|11|1432
+Margherita di Savoia|BT|12|12193
+Margno|LC|8|375
+Mariana Mantovana|MN|8|729
+Mariano Comense|CO|8|23500
+Mariano del Friuli|GO|5|1600
+Marianopoli|CL|14|2006
+Mariglianella|NA|3|7572
+Marigliano|NA|3|30247
+Marina di Gioiosa Ionica|RC|2|6515
+Marineo|PA|14|6779
+Marino|RM|6|38245
+Marlengo|BZ|16|2533
+Marliana|PT|15|3201
+Marmentino|BS|8|676
+Marmirolo|MN|8|7759
+Marmora|CN|11|74
+Marnate|VA|8|7299
+Marone|BS|8|3293
+Maropati|RC|2|1583
+Marostica|VI|19|13783
+Marradi|FI|15|3257
+Marrubiu|OR|13|4921
+Marsaglia|CN|11|261
+Marsala|TP|14|80218
+Marsciano|PG|17|18701
+Marsico Nuovo|PZ|1|4358
+Marsicovetere|PZ|1|5341
+Martano|LE|12|9320
+Marta|VT|6|3520
+Martellago|VE|19|21171
+Martello|BZ|16|879
+Martignacco|UD|5|6796
+Martignana di Po|CR|8|1893
+Martignano|LE|12|1730
+Martina Franca|TA|12|49009
+Martinengo|BG|8|10088
+Martiniana Po|CN|11|781
+Martinsicuro|TE|0|15484
+Martirano Lombardo|CZ|2|1167
+Martirano|CZ|2|937
+Martis|SS|13|553
+Martone|RC|2|554
+Marudo|LO|8|1568
+Maruggio|TA|12|5411
+Marzabotto|BO|4|6684
+Marzano Appio|CE|3|2345
+Marzano di Nola|AV|3|1680
+Marzano|PV|8|1559
+Marzio|VA|8|303
+Marzi|CS|2|996
+Masainas|SU|13|1350
+Masate|MI|8|3312
+Mascali|CT|14|13792
+Mascalucia|CT|14|29984
+Maschito|PZ|1|1730
+Masciago Primo|VA|8|290
+Maserada sul Piave|TV|19|9293
+Masera|VB|11|1527
+Maser|TV|19|4962
+Maserà di Padova|PD|19|9045
+Masi Torello|FE|4|2368
+Masio|AL|11|1465
+Masi|PD|19|1782
+Maslianico|CO|8|3305
+Masone|GE|7|3758
+Massa Fermana|FM|9|1002
+Massa Lombarda|RA|4|10449
+Massa Lubrense|NA|3|14020
+Massa Marittima|GR|15|8614
+Massa Martana|PG|17|3822
+Massa d'Albe|AQ|0|1509
+Massa di Somma|NA|3|5587
+Massa e Cozzile|PT|15|7786
+Massafra|TA|12|32381
+Massalengo|LO|8|4192
+Massanzago|PD|19|5872
+Massarosa|LU|15|22330
+Massazza|BI|11|542
+Massa|MS|15|68856
+Massello|TO|11|58
+Masserano|BI|11|2202
+Massignano|AP|9|1655
+Massimeno|TN|16|124
+Massimino|SV|7|121
+Massino Visconti|NO|11|1111
+Massiola|VB|11|137
+Masullas|OR|13|1129
+Matelica|MC|9|10178
+Matera|MT|1|59796
+Mathi|TO|11|3985
+Matino|LE|12|11704
+Matrice|CB|10|1110
+Mattie|TO|11|707
+Mattinata|FG|12|6360
+Mazara del Vallo|TP|14|49995
+Mazzano Romano|RM|6|3056
+Mazzano|BS|8|11487
+Mazzarino|CL|14|12333
+Mazzarrone|CT|14|3989
+Mazzarrà Sant'Andrea|ME|14|1567
+Mazzin|TN|16|494
+Mazzo di Valtellina|SO|8|1041
+Mazzè|TO|11|4152
+Meana Sardo|NU|13|1913
+Meana di Susa|TO|11|880
+Meda|MB|8|23073
+Medea|GO|5|970
+Medesano|PR|4|10663
+Mede|PV|8|6912
+Medicina|BO|4|16526
+Mediglia|MI|8|12080
+Medolago|BG|8|2340
+Medole|MN|8|4038
+Medolla|MO|4|6322
+Meduna di Livenza|TV|19|2947
+Meduno|PN|5|1674
+Megliadino San Vitale|PD|19|1977
+Meina|NO|11|2556
+Melara|RO|19|1870
+Melazzo|AL|11|1315
+Meldola|FC|4|10000
+Melegnano|MI|8|16774
+Melendugno|LE|12|9646
+Meleti|LO|8|466
+Mele|GE|7|2687
+Melfi|PZ|1|17425
+Melicucco|RC|2|5045
+Melicuccà|RC|2|1001
+Melilli|SR|14|13076
+Melissano|LE|12|7307
+Melissa|KR|2|3529
+Melito Irpino|AV|3|1936
+Melito di Napoli|NA|3|36933
+Melito di Porto Salvo|RC|2|11115
+Melizzano|BN|3|1892
+Melle|CN|11|326
+Mello|SO|8|1001
+Melpignano|LE|12|2209
+Meltina|BZ|16|1648
+Melzo|MI|8|18203
+Menaggio|CO|8|3182
+Menconico|PV|8|378
+Mendatica|IM|7|205
+Mendicino|CS|2|9238
+Menfi|AG|14|12711
+Mentana|RM|6|20772
+Meolo|VE|19|6465
+Merana|AL|11|185
+Merano|BZ|16|37368
+Merate|LC|8|14583
+Mercallo|VA|8|1827
+Mercatello sul Metauro|PU|9|1437
+Mercatino Conca|PU|9|1108
+Mercato San Severino|SA|3|22036
+Mercato Saraceno|FC|4|6997
+Mercenasco|TO|11|1267
+Mercogliano|AV|3|12403
+Mereto di Tomba|UD|5|2709
+Mergozzo|VB|11|2196
+Mergo|AN|9|1083
+Merlara|PD|19|2831
+Merlino|LO|8|1772
+Merone|CO|8|4155
+Merì|ME|14|2396
+Mesagne|BR|12|27753
+Mesenzana|VA|8|1486
+Mesero|MI|8|3909
+Mese|SO|8|1747
+Mesola|FE|4|7140
+Mesoraca|KR|2|6718
+Messina|ME|14|243262
+Mestrino|PD|19|10961
+Meta|NA|3|7969
+Mezzago|MB|8|4106
+Mezzana Bigli|PV|8|1108
+Mezzana Mortigliengo|BI|11|561
+Mezzana Rabattone|PV|8|502
+Mezzana|TN|16|884
+Mezzane di Sotto|VR|19|2463
+Mezzanego|GE|7|1624
+Mezzanino|PV|8|1494
+Mezzano|TN|16|1615
+Mezzenile|TO|11|834
+Mezzocorona|TN|16|5161
+Mezzojuso|PA|14|3020
+Mezzoldo|BG|8|193
+Mezzolombardo|TN|16|6817
+Mezzomerico|NO|11|1176
+Miagliano|BI|11|638
+Miane|TV|19|3436
+Miasino|NO|11|887
+Miazzina|VB|11|414
+Micigliano|RI|6|131
+Miggiano|LE|12|3684
+Miglianico|CH|0|4844
+Miglierina|CZ|2|799
+Miglionico|MT|1|2543
+Mignanego|GE|7|3756
+Mignano Monte Lungo|CE|3|3258
+Milano|MI|8|1242123
+Milazzo|ME|14|32146
+Milena|CL|14|3178
+Mileto|VV|2|6894
+Milis|OR|13|1591
+Militello Rosmarino|ME|14|1334
+Militello in Val di Catania|CT|14|7807
+Millesimo|SV|7|3426
+Milo|CT|14|1065
+Milzano|BS|8|1799
+Mineo|CT|14|5216
+Minerbe|VR|19|4667
+Minerbio|BO|4|8674
+Minervino Murge|BT|12|9333
+Minervino di Lecce|LE|12|3729
+Minori|SA|3|2822
+Minturno|LT|6|19472
+Minucciano|LU|15|2221
+Mioglia|SV|7|539
+Mirabella Eclano|AV|3|7904
+Mirabella Imbaccari|CT|14|5191
+Mirabello Monferrato|AL|11|1401
+Mirabello Sannitico|CB|10|2157
+Miradolo Terme|PV|8|3792
+Miranda|IS|10|1064
+Mirandola|MO|4|23960
+Mirano|VE|19|26456
+Mira|VE|19|38552
+Mirto|ME|14|1000
+Misano Adriatico|RN|4|12252
+Misano di Gera d'Adda|BG|8|2927
+Misilmeri|PA|14|27570
+Misinto|MB|8|5195
+Missaglia|LC|8|8579
+Missanello|PZ|1|548
+Misterbianco|CT|14|47356
+Mistretta|ME|14|5014
+Moasca|AT|11|470
+Moconesi|GE|7|2695
+Modena|MO|4|179149
+Modica|RG|14|53959
+Modigliana|FC|4|4726
+Modolo|OR|13|165
+Modugno|BA|12|37532
+Moena|TN|16|2690
+Moggio Udinese|UD|5|1814
+Moggio|LC|8|503
+Mogliano Veneto|TV|19|27608
+Mogliano|MC|9|4773
+Moglia|MN|8|5923
+Mogorella|OR|13|463
+Mogoro|OR|13|4354
+Moiano|BN|3|4121
+Moimacco|UD|5|1648
+Moio Alcantara|ME|14|756
+Moio de' Calvi|BG|8|213
+Moio della Civitella|SA|3|1856
+Moiola|CN|11|252
+Mola di Bari|BA|12|25567
+Molare|AL|11|2269
+Molazzana|LU|15|1127
+Molfetta|BA|12|60433
+Molina Aterno|AQ|0|419
+Molinara|BN|3|1662
+Molinella|BO|4|15651
+Molini di Triora|IM|7|626
+Molino dei Torti|AL|11|653
+Molise|CB|10|162
+Moliterno|PZ|1|4182
+Mollia|VC|11|104
+Molochio|RC|2|2643
+Molteno|LC|8|3587
+Moltrasio|CO|8|1640
+Molveno|TN|16|1110
+Mombaldone|AT|11|221
+Mombarcaro|CN|11|274
+Mombaroccio|PU|9|2134
+Mombaruzzo|AT|11|1153
+Mombasiglio|CN|11|616
+Mombello Monferrato|AL|11|1087
+Mombello di Torino|TO|11|411
+Mombercelli|AT|11|2343
+Momo|NO|11|2673
+Mompantero|TO|11|651
+Mompeo|RI|6|534
+Momperone|AL|11|219
+Monacilioni|CB|10|553
+Monale|AT|11|1026
+Monasterace|RC|2|3369
+Monastero Bormida|AT|11|1006
+Monastero di Lanzo|TO|11|381
+Monastero di Vasco|CN|11|1319
+Monasterolo Casotto|CN|11|101
+Monasterolo del Castello|BG|8|1190
+Monasterolo di Savigliano|CN|11|1357
+Monastier di Treviso|TV|19|4087
+Monastir|SU|13|4505
+Moncalieri|TO|11|55875
+Moncalvo|AT|11|3184
+Moncenisio|TO|11|42
+Moncestino|AL|11|228
+Monchiero|CN|11|558
+Monchio delle Corti|PR|4|985
+Moncrivello|VC|11|1465
+Moncucco Torinese|AT|11|878
+Mondaino|RN|4|1441
+Mondavio|PU|9|3929
+Mondolfo|PU|9|11735
+Mondovì|CN|11|22253
+Mondragone|CE|3|27070
+Moneglia|GE|7|2890
+Monesiglio|CN|11|712
+Monfalcone|GO|5|27041
+Monforte San Giorgio|ME|14|2880
+Monforte d'Alba|CN|11|2042
+Monfumo|TV|19|1442
+Mongardino|AT|11|951
+Monghidoro|BO|4|3806
+Mongiana|VV|2|796
+Mongiardino Ligure|AL|11|177
+Mongiuffi Melia|ME|14|653
+Mongrando|BI|11|3977
+Mongrassano|CS|2|1661
+Monguelfo-Tesido|BZ|16|2797
+Monguzzo|CO|8|2230
+Moniga del Garda|BS|8|2436
+Monleale|AL|11|593
+Monno|BS|8|564
+Monopoli|BA|12|48529
+Monreale|PA|14|38018
+Monrupino|TS|5|881
+Monsampietro Morico|FM|9|682
+Monsampolo del Tronto|AP|9|4563
+Monsano|AN|9|3353
+Monselice|PD|19|17451
+Monserrato|CA|13|20449
+Monsummano Terme|PT|15|20767
+Montabone|AT|11|347
+Montacuto|AL|11|306
+Montafia|AT|11|904
+Montagano|CB|10|1150
+Montagna in Valtellina|SO|8|3031
+Montagnana|PD|19|9421
+Montagnareale|ME|14|1631
+Montagna|BZ|16|1627
+Montaguto|AV|3|451
+Montaione|FI|15|3776
+Montalbano Elicona|ME|14|2420
+Montalbano Jonico|MT|1|7427
+Montalcino|SI|15|6043
+Montaldeo|AL|11|291
+Montaldo Bormida|AL|11|708
+Montaldo Roero|CN|11|872
+Montaldo Scarampi|AT|11|788
+Montaldo Torinese|TO|11|749
+Montaldo di Mondovì|CN|11|571
+Montalenghe|TO|11|1030
+Montale|PT|15|10682
+Montallegro|AG|14|2543
+Montalto Carpasio|IM|7|517
+Montalto Dora|TO|11|3450
+Montalto Pavese|PV|8|924
+Montalto Uffugo|CS|2|18168
+Montalto delle Marche|AP|9|2260
+Montalto di Castro|VT|6|8770
+Montanaro|TO|11|5375
+Montanaso Lombardo|LO|8|2231
+Montanera|CN|11|733
+Montano Antilia|SA|3|2233
+Montano Lucino|CO|8|4775
+Montappone|FM|9|1749
+Montaquila|IS|10|2451
+Montasola|RI|6|403
+Montauro|CZ|2|1583
+Montazzoli|CH|0|1032
+Monte Argentario|GR|15|12556
+Monte Castello di Vibio|PG|17|1620
+Monte Cavallo|MC|9|149
+Monte Cerignone|PU|9|678
+Monte Compatri|RM|6|11234
+Monte Cremasco|CR|8|2356
+Monte Giberto|FM|9|815
+Monte Grimano Terme|PU|9|1166
+Monte Isola|BS|8|1804
+Monte Marenzo|LC|8|1971
+Monte Porzio Catone|RM|6|8617
+Monte Porzio|PU|9|2802
+Monte Rinaldo|FM|9|397
+Monte Roberto|AN|9|3026
+Monte Romano|VT|6|2007
+Monte San Biagio|LT|6|6144
+Monte San Giacomo|SA|3|1630
+Monte San Giovanni Campano|FR|6|12882
+Monte San Giovanni in Sabina|RI|6|752
+Monte San Giusto|MC|9|8071
+Monte San Martino|MC|9|792
+Monte San Pietrangeli|FM|9|2547
+Monte San Pietro|BO|4|10820
+Monte San Savino|AR|15|8743
+Monte San Vito|AN|9|6706
+Monte Sant'Angelo|FG|12|13098
+Monte Santa Maria Tiberina|PG|17|1216
+Monte Urano|FM|9|8283
+Monte Vidon Combatte|FM|9|459
+Monte Vidon Corrado|FM|9|777
+Monte di Malo|VI|19|2887
+Monte di Procida|NA|3|12975
+Montebello Jonico|RC|2|6242
+Montebello Vicentino|VI|19|6531
+Montebello della Battaglia|PV|8|1689
+Montebello di Bertona|PE|0|1023
+Montebello sul Sangro|CH|0|99
+Montebelluna|TV|19|30765
+Montebruno|GE|7|217
+Montebuono|RI|6|917
+Montecalvo Irpino|AV|3|3907
+Montecalvo Versiggia|PV|8|561
+Montecalvo in Foglia|PU|9|2700
+Montecarlo|LU|15|4454
+Montecarotto|AN|9|2080
+Montecassiano|MC|9|7185
+Montecastello|AL|11|324
+Montecastrilli|TR|17|5190
+Montecatini Val di Cecina|PI|15|1820
+Montecatini-Terme|PT|15|19674
+Montecchia di Crosara|VR|19|4462
+Montecchio Emilia|RE|4|10201
+Montecchio Maggiore|VI|19|23315
+Montecchio Precalcino|VI|19|4988
+Montecchio|TR|17|1723
+Montechiaro d'Acqui|AL|11|568
+Montechiaro d'Asti|AT|11|1380
+Montechiarugolo|PR|4|10482
+Monteciccardo|PU|9|1686
+Montecilfone|CB|10|1423
+Montecopiolo|PU|9|1175
+Montecorice|SA|3|2545
+Montecorvino Pugliano|SA|3|10019
+Montecorvino Rovella|SA|3|12553
+Montecosaro|MC|9|6918
+Montecrestese|VB|11|1255
+Montecreto|MO|4|1000
+Montedinove|AP|9|505
+Montedoro|CL|14|1643
+Montefalcione|AV|3|3442
+Montefalcone Appennino|FM|9|445
+Montefalcone di Val Fortore|BN|3|1650
+Montefalcone nel Sannio|CB|10|1650
+Montefalco|PG|17|5691
+Montefano|MC|9|3555
+Montefelcino|PU|9|2726
+Monteferrante|CH|0|141
+Montefiascone|VT|6|13388
+Montefino|TE|0|1091
+Montefiore Conca|RN|4|2195
+Montefiore dell'Aso|AP|9|2180
+Montefiorino|MO|4|2253
+Monteflavio|RM|6|1399
+Monteforte Cilento|SA|3|565
+Monteforte Irpino|AV|3|10878
+Monteforte d'Alpone|VR|19|8410
+Montefortino|FM|9|1214
+Montefranco|TR|17|1289
+Montefredane|AV|3|2308
+Montefusco|AV|3|1393
+Montegabbione|TR|17|1235
+Montegalda|VI|19|3343
+Montegaldella|VI|19|1788
+Montegallo|AP|9|573
+Montegioco|AL|11|326
+Montegiordano|CS|2|1988
+Montegiorgio|FM|9|6965
+Montegranaro|FM|9|13153
+Montegridolfo|RN|4|1029
+Montegrino Valtravaglia|VA|8|1414
+Montegrosso Pian Latte|IM|7|121
+Montegrosso d'Asti|AT|11|2264
+Montegrotto Terme|PD|19|11074
+Monteiasi|TA|12|5522
+Montelabbate|PU|9|6719
+Montelanico|RM|6|2152
+Montelapiano|CH|0|80
+Monteleone Rocca Doria|SS|13|117
+Monteleone Sabino|RI|6|1232
+Monteleone d'Orvieto|TR|17|1559
+Monteleone di Fermo|FM|9|436
+Monteleone di Puglia|FG|12|1067
+Monteleone di Spoleto|PG|17|626
+Montelepre|PA|14|6421
+Montelibretti|RM|6|5213
+Montella|AV|3|7877
+Montello|BG|8|3173
+Montelongo|CB|10|384
+Montelparo|FM|9|861
+Montelupo Albese|CN|11|531
+Montelupo Fiorentino|FI|15|13653
+Montelupone|MC|9|3658
+Montemaggiore Belsito|PA|14|3566
+Montemagno|AT|11|1162
+Montemale di Cuneo|CN|11|218
+Montemarano|AV|3|3005
+Montemarciano|AN|9|10110
+Montemarzino|AL|11|341
+Montemesola|TA|12|4088
+Montemezzo|CO|8|261
+Montemignaio|AR|15|576
+Montemiletto|AV|3|5361
+Montemilone|PZ|1|1725
+Montemitro|CB|10|454
+Montemonaco|AP|9|635
+Montemurlo|PO|15|17908
+Montemurro|PZ|1|1312
+Montenars|UD|5|558
+Montenero Sabino|RI|6|295
+Montenero Val Cocchiara|IS|10|558
+Montenero di Bisaccia|CB|10|6649
+Montenerodomo|CH|0|736
+Monteodorisio|CH|0|2564
+Montepaone|CZ|2|4681
+Monteparano|TA|12|2395
+Monteprandone|AP|9|12211
+Montepulciano|SI|15|14237
+Monterchi|AR|15|1822
+Montereale Valcellina|PN|5|4517
+Montereale|AQ|0|2812
+Monterenzio|BO|4|5853
+Monteriggioni|SI|15|9264
+Monteroduni|IS|10|2267
+Monteroni d'Arbia|SI|15|8744
+Monteroni di Lecce|LE|12|13881
+Monterosi|VT|6|3868
+Monterosso Almo|RG|14|3183
+Monterosso Calabro|VV|2|1796
+Monterosso Grana|CN|11|536
+Monterosso al Mare|SP|7|1481
+Monterotondo Marittimo|GR|15|1414
+Monterotondo|RM|6|39502
+Monterubbiano|FM|9|2351
+Montesano Salentino|LE|12|2677
+Montesano sulla Marcellana|SA|3|6781
+Montesarchio|BN|3|13198
+Montescaglioso|MT|1|10102
+Montescano|PV|8|383
+Montescheno|VB|11|414
+Montescudaio|PI|15|1958
+Montescudo-Monte Colombo|RN|4|6606
+Montesegale|PV|8|307
+Montese|MO|4|3357
+Montesilvano|PE|0|50413
+Montespertoli|FI|15|13195
+Monteu Roero|CN|11|1667
+Monteu da Po|TO|11|901
+Montevago|AG|14|3015
+Montevarchi|AR|15|23971
+Montevecchia|LC|8|2480
+Monteverde|AV|3|831
+Monteverdi Marittimo|PI|15|778
+Monteviale|VI|19|2600
+Montezemolo|CN|11|270
+Montiano|FC|4|1701
+Monticelli Brusati|BS|8|4401
+Monticelli Pavese|PV|8|711
+Monticelli d'Ongina|PC|4|5428
+Monticello Brianza|LC|8|4217
+Monticello Conte Otto|VI|19|9156
+Monticello d'Alba|CN|11|2216
+Montichiari|BS|8|23734
+Monticiano|SI|15|1505
+Montieri|GR|15|1147
+Montiglio Monferrato|AT|11|1687
+Montignoso|MS|15|10226
+Montirone|BS|8|5044
+Monti|SS|13|2488
+Montjovet|AO|18|1831
+Montodine|CR|8|2606
+Montoggio|GE|7|2062
+Montone|PG|17|1663
+Montopoli di Sabina|RI|6|4222
+Montopoli in Val d'Arno|PI|15|11167
+Montorfano|CO|8|2619
+Montorio Romano|RM|6|2035
+Montorio al Vomano|TE|0|8201
+Montorio nei Frentani|CB|10|466
+Montoro|AV|3|19456
+Montorso Vicentino|VI|19|3179
+Montottone|FM|9|1011
+Montresta|OR|13|535
+Montà|CN|11|4715
+Montù Beccaria|PV|8|1722
+Monvalle|VA|8|1944
+Monzambano|MN|8|4837
+Monza|MB|8|119856
+Monzuno|BO|4|6133
+Morano Calabro|CS|2|4615
+Morano sul Po|AL|11|1511
+Moransengo|AT|11|212
+Moraro|GO|5|767
+Morazzone|VA|8|4303
+Morbegno|SO|8|11786
+Morbello|AL|11|408
+Morciano di Leuca|LE|12|3416
+Morciano di Romagna|RN|4|6892
+Morcone|BN|3|5042
+Mordano|BO|4|4644
+Morengo|BG|8|2581
+Moresco|FM|9|605
+Mores|SS|13|1945
+Moretta|CN|11|4237
+Morfasso|PC|4|1105
+Morgano|TV|19|4362
+Morgex|AO|18|2069
+Morgongiori|OR|13|777
+Moriago della Battaglia|TV|19|2785
+Moricone|RM|6|2683
+Morigerati|SA|3|699
+Morimondo|MI|8|1183
+Morino|AQ|0|1505
+Moriondo Torinese|TO|11|820
+Mori|TN|16|9456
+Morlupo|RM|6|8122
+Mormanno|CS|2|3264
+Mornago|VA|8|4834
+Mornese|AL|11|726
+Mornico Losana|PV|8|721
+Mornico al Serio|BG|8|2890
+Morolo|FR|6|3267
+Morozzo|CN|11|2115
+Morra De Sanctis|AV|3|1309
+Morro Reatino|RI|6|356
+Morro d'Alba|AN|9|1977
+Morro d'Oro|TE|0|3628
+Morrone del Sannio|CB|10|648
+Morrovalle|MC|9|10287
+Morsano al Tagliamento|PN|5|2865
+Morsasco|AL|11|712
+Mortara|PV|8|15156
+Mortegliano|UD|5|5045
+Morterone|LC|8|34
+Moruzzo|UD|5|2391
+Moscazzano|CR|8|822
+Moschiano|AV|3|1667
+Mosciano Sant'Angelo|TE|0|9251
+Moscufo|PE|0|3264
+Moso in Passiria|BZ|16|2171
+Mossa|GO|5|1659
+Motta Baluffi|CR|8|980
+Motta Camastra|ME|14|882
+Motta Montecorvino|FG|12|768
+Motta San Giovanni|RC|2|6122
+Motta Sant'Anastasia|CT|14|11394
+Motta Santa Lucia|CZ|2|871
+Motta Visconti|MI|8|7601
+Motta d'Affermo|ME|14|828
+Motta de' Conti|VC|11|804
+Motta di Livenza|TV|19|10681
+Mottafollone|CS|2|1274
+Mottalciata|BI|11|1431
+Motteggiana|MN|8|2516
+Mottola|TA|12|16241
+Mozzagrogna|CH|0|2291
+Mozzanica|BG|8|4574
+Mozzate|CO|8|8208
+Mozzecane|VR|19|7005
+Mozzo|BG|8|7460
+Muccia|MC|9|929
+Muggia|TS|5|13022
+Muggiò|MB|8|23208
+Mugnano del Cardinale|AV|3|5312
+Mugnano di Napoli|NA|3|34504
+Mulazzano|LO|8|5733
+Mulazzo|MS|15|2566
+Muravera|SU|13|5162
+Murazzano|CN|11|840
+Mura|BS|8|790
+Murello|CN|11|962
+Murialdo|SV|7|838
+Murisengo|AL|11|1450
+Murlo|SI|15|2388
+Muro Leccese|LE|12|5091
+Muro Lucano|PZ|1|5568
+Muros|SS|13|837
+Muscoline|BS|8|2547
+Musei|SU|13|1522
+Musile di Piave|VE|19|11518
+Mussolente|VI|19|7653
+Mussomeli|CL|14|11010
+Musso|CO|8|1019
+Muzzana del Turgnano|UD|5|2641
+Muzzano|BI|11|614
+Nago-Torbole|TN|16|2728
+Nalles|BZ|16|1831
+Nanto|VI|19|3082
+Napoli|NA|3|962003
+Narbolia|OR|13|1801
+Narcao|SU|13|3373
+Nardodipace|VV|2|1384
+Nardò|LE|12|31688
+Narni|TR|17|20054
+Naro|AG|14|8103
+Narzole|CN|11|3532
+Nasino|SV|7|222
+Naso|ME|14|4015
+Naturno|BZ|16|5554
+Navelli|AQ|0|550
+Nave|BS|8|10957
+Naz-Sciaves|BZ|16|2886
+Nazzano|RM|6|1361
+Nebbiuno|NO|11|1856
+Negrar di Valpolicella|VR|19|16935
+Neirone|GE|7|984
+Neive|CN|11|3341
+Nembro|BG|8|11542
+Nemi|RM|6|1925
+Nemoli|PZ|1|1512
+Neoneli|OR|13|713
+Nepi|VT|6|9353
+Nereto|TE|0|5075
+Nerola|RM|6|1821
+Nervesa della Battaglia|TV|19|6854
+Nerviano|MI|8|17089
+Nespolo|RI|6|274
+Nesso|CO|8|1241
+Netro|BI|11|1015
+Nettuno|RM|6|45460
+Neviano degli Arduini|PR|4|3691
+Neviano|LE|12|5514
+Neviglie|CN|11|425
+Ne|GE|7|2361
+Niardo|BS|8|1950
+Nibbiola|NO|11|792
+Nibionno|LC|8|3630
+Nichelino|TO|11|47851
+Nicolosi|CT|14|7156
+Nicorvo|PV|8|364
+Nicosia|EN|14|14272
+Nicotera|VV|2|6490
+Niella Belbo|CN|11|401
+Niella Tanaro|CN|11|1035
+Nimis|UD|5|2778
+Niscemi|CL|14|27975
+Nissoria|EN|14|2969
+Nizza Monferrato|AT|11|10372
+Nizza di Sicilia|ME|14|3723
+Noale|VE|19|15708
+Noasca|TO|11|169
+Nocara|CS|2|422
+Nocciano|PE|0|1800
+Nocera Inferiore|SA|3|46563
+Nocera Superiore|SA|3|24151
+Nocera Terinese|CZ|2|4725
+Nocera Umbra|PG|17|5953
+Noceto|PR|4|12705
+Nociglia|LE|12|2456
+Noci|BA|12|19285
+Noepoli|PZ|1|974
+Nogara|VR|19|8574
+Nogaredo|TN|16|1917
+Nogarole Rocca|VR|19|3455
+Nogarole Vicentino|VI|19|1136
+Noicattaro|BA|12|25710
+Nola|NA|3|33979
+Nole|TO|11|6910
+Noli|SV|7|2801
+Nomaglio|TO|11|312
+Nomi|TN|16|1403
+Nonantola|MO|4|15179
+None|TO|11|7998
+Nonio|VB|11|878
+Noragugume|NU|13|338
+Norbello|OR|13|1178
+Norcia|PG|17|4915
+Norma|LT|6|4035
+Nosate|MI|8|689
+Notaresco|TE|0|6863
+Noto|SR|14|23704
+Nova Levante|BZ|16|1903
+Nova Milanese|MB|8|22315
+Nova Ponente|BZ|16|3898
+Nova Siri|MT|1|6596
+Novafeltria|RN|4|7282
+Novaledo|TN|16|1018
+Novalesa|TO|11|560
+Novara di Sicilia|ME|14|1413
+Novara|NO|11|101952
+Novate Mezzola|SO|8|1814
+Novate Milanese|MI|8|19938
+Novedrate|CO|8|2873
+Novellara|RE|4|13455
+Novella|TN|16|3664
+Novello|CN|11|1023
+Noventa Padovana|PD|19|10881
+Noventa Vicentina|VI|19|8810
+Noventa di Piave|VE|19|6843
+Nove|VI|19|5069
+Novi Ligure|AL|11|27682
+Novi Velia|SA|3|2298
+Novi di Modena|MO|4|10972
+Noviglio|MI|8|4237
+Novoli|LE|12|8211
+Nucetto|CN|11|432
+Nughedu San Nicolò|SS|13|874
+Nughedu Santa Vittoria|OR|13|508
+Nule|SS|13|1427
+Nulvi|SS|13|2851
+Numana|AN|9|3716
+Nuoro|NU|13|36674
+Nurachi|OR|13|1790
+Nuragus|SU|13|942
+Nurallao|SU|13|1357
+Nuraminis|SU|13|2606
+Nureci|OR|13|348
+Nurri|SU|13|2233
+Nusco|AV|3|4258
+Nus|AO|18|2943
+Nuvolento|BS|8|4011
+Nuvolera|BS|8|4535
+Nuxis|SU|13|1631
+Occhieppo Inferiore|BI|11|3980
+Occhieppo Superiore|BI|11|2821
+Occhiobello|RO|19|11351
+Occimiano|AL|11|1367
+Ocre|AQ|0|1110
+Odalengo Grande|AL|11|487
+Odalengo Piccolo|AL|11|270
+Oderzo|TV|19|20068
+Odolo|BS|8|2086
+Ofena|AQ|0|527
+Offagna|AN|9|1880
+Offanengo|CR|8|5869
+Offida|AP|9|5215
+Offlaga|BS|8|4269
+Oggebbio|VB|11|881
+Oggiona con Santo Stefano|VA|8|4295
+Oggiono|LC|8|8750
+Oglianico|TO|11|1426
+Ogliastro Cilento|SA|3|2241
+Olbia|SS|13|53307
+Olcenengo|VC|11|754
+Oldenico|VC|11|252
+Oleggio Castello|NO|11|1968
+Oleggio|NO|11|13650
+Olevano Romano|RM|6|6742
+Olevano di Lomellina|PV|8|783
+Olevano sul Tusciano|SA|3|6883
+Olgiate Comasco|CO|8|11401
+Olgiate Molgora|LC|8|6190
+Olgiate Olona|VA|8|12215
+Olginate|LC|8|7102
+Oliena|NU|13|7355
+Oliva Gessi|PV|8|173
+Olivadi|CZ|2|587
+Oliveri|ME|14|2157
+Oliveto Citra|SA|3|3832
+Oliveto Lario|LC|8|1192
+Oliveto Lucano|MT|1|494
+Olivetta San Michele|IM|7|225
+Olivola|AL|11|123
+Ollastra|OR|13|1255
+Ollolai|NU|13|1373
+Ollomont|AO|18|158
+Olmedo|SS|13|4001
+Olmeneta|CR|8|967
+Olmo Gentile|AT|11|90
+Olmo al Brembo|BG|8|518
+Oltre il Colle|BG|8|1058
+Oltressenda Alta|BG|8|174
+Oltrona di San Mamette|CO|8|2289
+Olzai|NU|13|903
+Omegna|VB|11|15744
+Ome|BS|8|3238
+Omignano|SA|3|1579
+Onano|VT|6|1017
+Onanì|NU|13|430
+Oncino|CN|11|82
+Oneta|BG|8|652
+Onifai|NU|13|742
+Oniferi|NU|13|925
+Ono San Pietro|BS|8|1002
+Onore|BG|8|846
+Onzo|SV|7|234
+Opera|MI|8|13226
+Opi|AQ|0|428
+Oppeano|VR|19|9427
+Oppido Lucano|PZ|1|3860
+Oppido Mamertina|RC|2|5406
+Orani|NU|13|3007
+Oratino|CB|10|1560
+Ora|BZ|16|3554
+Orbassano|TO|11|22537
+Orbetello|GR|15|14705
+Orciano Pisano|PI|15|635
+Orco Feglino|SV|7|895
+Ordona|FG|12|2654
+Orero|GE|7|604
+Orgiano|VI|19|3151
+Orgosolo|NU|13|4347
+Oria|BR|12|15228
+Oricola|AQ|0|1155
+Origgio|VA|8|7416
+Orino|VA|8|840
+Orio Canavese|TO|11|829
+Orio Litta|LO|8|2023
+Orio al Serio|BG|8|1733
+Oriolo Romano|VT|6|3648
+Oriolo|CS|2|2386
+Oristano|OR|13|31155
+Ormea|CN|11|1723
+Ormelle|TV|19|4464
+Ornago|MB|8|4702
+Ornavasso|VB|11|3407
+Ornica|BG|8|172
+Orosei|NU|13|6794
+Orotelli|NU|13|2152
+Orria|SA|3|1161
+Orroli|SU|13|2397
+Orsago|TV|19|3917
+Orsara Bormida|AL|11|406
+Orsara di Puglia|FG|12|2914
+Orsenigo|CO|8|2757
+Orsogna|CH|0|4008
+Orsomarso|CS|2|1338
+Orta Nova|FG|12|16999
+Orta San Giulio|NO|11|1163
+Orta di Atella|CE|3|24796
+Ortacesus|SU|13|933
+Ortelle|LE|12|2359
+Ortezzano|FM|9|791
+Orte|VT|6|8665
+Ortignano Raggiolo|AR|15|878
+Ortisei|BZ|16|4653
+Ortona dei Marsi|AQ|0|592
+Ortona|CH|0|23425
+Ortovero|SV|7|1583
+Ortucchio|AQ|0|1863
+Ortueri|NU|13|1262
+Orune|NU|13|2561
+Orvieto|TR|17|21064
+Orvinio|RI|6|448
+Orzinuovi|BS|8|12343
+Orzivecchi|BS|8|2485
+Osasco|TO|11|1124
+Osasio|TO|11|913
+Oschiri|SS|13|3436
+Osidda|NU|13|230
+Osiglia|SV|7|469
+Osilo|SS|13|3204
+Osimo|AN|9|33991
+Osini|NU|13|811
+Osio Sopra|BG|8|5079
+Osio Sotto|BG|8|12080
+Osnago|LC|8|4807
+Osoppo|UD|5|3006
+Ospedaletti|IM|7|3386
+Ospedaletto Euganeo|PD|19|5876
+Ospedaletto Lodigiano|LO|8|1853
+Ospedaletto d'Alpinolo|AV|3|1970
+Ospedaletto|TN|16|820
+Ospitale di Cadore|BL|19|326
+Ospitaletto|BS|8|13579
+Ossago Lodigiano|LO|8|1412
+Ossana|TN|16|844
+Ossimo|BS|8|1442
+Ossi|SS|13|5876
+Ossona|MI|8|4134
+Ostana|CN|11|81
+Ostellato|FE|4|6453
+Ostiano|CR|8|3020
+Ostiglia|MN|8|6940
+Ostra Vetere|AN|9|3471
+Ostra|AN|9|6743
+Ostuni|BR|12|31860
+Otranto|LE|12|5622
+Otricoli|TR|17|1915
+Ottana|NU|13|2384
+Ottati|SA|3|680
+Ottaviano|NA|3|23543
+Ottiglio|AL|11|672
+Ottobiano|PV|8|1181
+Ottone|PC|4|570
+Oulx|TO|11|3160
+Ovada|AL|11|11685
+Ovaro|UD|5|2010
+Oviglio|AL|11|1319
+Ovindoli|AQ|0|1190
+Ovodda|NU|13|1627
+Oyace|AO|18|225
+Ozegna|TO|11|1235
+Ozieri|SS|13|10881
+Ozzano Monferrato|AL|11|1506
+Ozzano dell'Emilia|BO|4|12870
+Ozzero|MI|8|1467
+Pabillonis|SU|13|2948
+Pace del Mela|ME|14|6388
+Paceco|TP|14|11487
+Pacentro|AQ|0|1211
+Pachino|SR|14|22068
+Paciano|PG|17|982
+Padenghe sul Garda|BS|8|4276
+Paderna|AL|11|231
+Paderno Dugnano|MI|8|46562
+Paderno Franciacorta|BS|8|3699
+Paderno Ponchielli|CR|8|1480
+Paderno d'Adda|LC|8|3881
+Padova|PD|19|206192
+Padria|SS|13|695
+Padru|SS|13|2130
+Padula|SA|3|5279
+Paduli|BN|3|4085
+Paesana|CN|11|2868
+Paese|TV|19|21432
+Paganico Sabino|RI|6|172
+Pagani|SA|3|34671
+Pagazzano|BG|8|2082
+Pagliara|ME|14|1230
+Paglieta|CH|0|4466
+Pagnacco|UD|5|5044
+Pagnona|LC|8|402
+Pagno|CN|11|572
+Pago Veiano|BN|3|2545
+Pago del Vallo di Lauro|AV|3|1851
+Paisco Loveno|BS|8|198
+Paitone|BS|8|2091
+Paladina|BG|8|3996
+Palagano|MO|4|2354
+Palagianello|TA|12|7854
+Palagiano|TA|12|16052
+Palagonia|CT|14|16540
+Palaia|PI|15|4572
+Palanzano|PR|4|1165
+Palata|CB|10|1769
+Palau|SS|13|3772
+Palazzago|BG|8|4293
+Palazzo Adriano|PA|14|2227
+Palazzo Canavese|TO|11|843
+Palazzo Pignano|CR|8|3848
+Palazzo San Gervasio|PZ|1|5027
+Palazzolo Acreide|SR|14|9091
+Palazzolo Vercellese|VC|11|1292
+Palazzolo dello Stella|UD|5|3008
+Palazzolo sull'Oglio|BS|8|19472
+Palazzuolo sul Senio|FI|15|1188
+Palena|CH|0|1412
+Palermiti|CZ|2|1275
+Palermo|PA|14|657561
+Palestrina|RM|6|20498
+Palestro|PV|8|1885
+Paliano|FR|6|8146
+Palizzi|RC|2|2297
+Pallagorio|KR|2|1337
+Pallanzeno|VB|11|1176
+Pallare|SV|7|957
+Palma Campania|NA|3|14905
+Palma di Montechiaro|AG|14|23643
+Palmanova|UD|5|5409
+Palmariggi|LE|12|1554
+Palmas Arborea|OR|13|1482
+Palmiano|AP|9|214
+Palmi|RC|2|18721
+Palmoli|CH|0|980
+Palo del Colle|BA|12|21555
+Palombara Sabina|RM|6|12167
+Palombaro|CH|0|1108
+Palomonte|SA|3|4049
+Palosco|BG|8|5773
+Paludi|CS|2|1134
+Paluzza|UD|5|2372
+Palù del Fersina|TN|16|169
+Palù|VR|19|1284
+Pamparato|CN|11|329
+Pancalieri|TO|11|1985
+Pancarana|PV|8|316
+Panchià|TN|16|771
+Pandino|CR|8|8885
+Panettieri|CS|2|345
+Panicale|PG|17|5734
+Pannarano|BN|3|2082
+Panni|FG|12|858
+Pantelleria|TP|14|7493
+Pantigliate|MI|8|5841
+Paola|CS|2|16416
+Paolisi|BN|3|1983
+Papasidero|CS|2|808
+Papozze|RO|19|1645
+Parabiago|MI|8|26617
+Parabita|LE|12|9323
+Paratico|BS|8|4464
+Parcines|BZ|16|3536
+Parella|TO|11|468
+Parenti|CS|2|2249
+Parete|CE|3|11012
+Pareto|AL|11|602
+Parghelia|VV|2|1303
+Parlasco|LC|8|141
+Parma|PR|4|175895
+Parodi Ligure|AL|11|710
+Paroldo|CN|11|228
+Parolise|AV|3|686
+Parona|PV|8|1987
+Parrano|TR|17|590
+Parre|BG|8|2807
+Partanna|TP|14|10854
+Partinico|PA|14|31401
+Paruzzaro|NO|11|2088
+Parzanica|BG|8|373
+Pasian di Prato|UD|5|9375
+Pasiano di Pordenone|PN|5|7843
+Paspardo|BS|8|646
+Passerano Marmorito|AT|11|443
+Passignano sul Trasimeno|PG|17|5522
+Passirano|BS|8|7114
+Pastena|FR|6|1528
+Pastorano|CE|3|2920
+Pastrengo|VR|19|2893
+Pasturana|AL|11|1256
+Pasturo|LC|8|1961
+Paterno Calabro|CS|2|1366
+Paternopoli|AV|3|2489
+Paterno|PZ|1|3423
+Paternò|CT|14|47870
+Patrica|FR|6|3084
+Pattada|SS|13|3253
+Patti|ME|14|13325
+Patù|LE|12|1721
+Paularo|UD|5|2737
+Pauli Arbarei|SU|13|651
+Paulilatino|OR|13|2347
+Paullo|MI|8|11014
+Paupisi|BN|3|1560
+Pau|OR|13|300
+Pavarolo|TO|11|1119
+Pavia di Udine|UD|5|5698
+Pavia|PV|8|68280
+Pavone Canavese|TO|11|3890
+Pavone del Mella|BS|8|2838
+Pavullo nel Frignano|MO|4|17198
+Pazzano|RC|2|640
+Peccioli|PI|15|4939
+Pecetto Torinese|TO|11|3877
+Pecetto di Valenza|AL|11|1233
+Pedara|CT|14|12896
+Pedaso|FM|9|2771
+Pedavena|BL|19|4429
+Pedemonte|VI|19|768
+Pederobba|TV|19|7573
+Pedesina|SO|8|30
+Pedivigliano|CS|2|878
+Pedrengo|BG|8|5799
+Peglio|CO|8|185
+Peglio|PU|9|735
+Pegognaga|MN|8|7244
+Peia|BG|8|1864
+Peio|TN|16|1891
+Pelago|FI|15|7509
+Pella|NO|11|1038
+Pellegrino Parmense|PR|4|1066
+Pellezzano|SA|3|10580
+Pellizzano|TN|16|811
+Pelugo|TN|16|379
+Penango|AT|11|516
+Penna San Giovanni|MC|9|1154
+Penna Sant'Andrea|TE|0|1728
+Penna in Teverina|TR|17|1056
+Pennabilli|RN|4|3017
+Pennadomo|CH|0|311
+Pennapiedimonte|CH|0|515
+Penne|PE|0|12717
+Pentone|CZ|2|2215
+Perano|CH|0|1664
+Perarolo di Cadore|BL|19|383
+Perca|BZ|16|1460
+Percile|RM|6|277
+Perdasdefogu|NU|13|2042
+Perdaxius|SU|13|1475
+Perdifumo|SA|3|1768
+Pereto|AQ|0|739
+Perfugas|SS|13|2415
+Pergine Valsugana|TN|16|20446
+Pergola|PU|9|6555
+Perinaldo|IM|7|912
+Perito|SA|3|1007
+Perledo|LC|8|1025
+Perletto|CN|11|305
+Perloz|AO|18|453
+Perlo|CN|11|126
+Pernumia|PD|19|3915
+Perosa Argentina|TO|11|3405
+Perosa Canavese|TO|11|556
+Pero|MI|8|10291
+Perrero|TO|11|723
+Persico Dosimo|CR|8|3372
+Pertengo|VC|11|321
+Pertica Alta|BS|8|599
+Pertica Bassa|BS|8|686
+Pertosa|SA|3|705
+Pertusio|TO|11|773
+Perugia|PG|17|162449
+Pesaro|PU|9|94237
+Pescaglia|LU|15|3645
+Pescantina|VR|19|16326
+Pescara|PE|0|117166
+Pescarolo ed Uniti|CR|8|1608
+Pescasseroli|AQ|0|2227
+Pescate|LC|8|2188
+Pesche|IS|10|1577
+Peschici|FG|12|4197
+Peschiera Borromeo|MI|8|22254
+Peschiera del Garda|VR|19|9598
+Pescia|PT|15|19435
+Pescina|AQ|0|4264
+Pesco Sannita|BN|3|2081
+Pescocostanzo|AQ|0|1161
+Pescolanciano|IS|10|878
+Pescopagano|PZ|1|2022
+Pescopennataro|IS|10|300
+Pescorocchiano|RI|6|2211
+Pescosansonesco|PE|0|517
+Pescosolido|FR|6|1552
+Pessano con Bornago|MI|8|9064
+Pessina Cremonese|CR|8|673
+Pessinetto|TO|11|607
+Petacciato|CB|10|3638
+Petilia Policastro|KR|2|9267
+Petina|SA|3|1214
+Petralia Soprana|PA|14|3443
+Petralia Sottana|PA|14|2975
+Petrella Salto|RI|6|1212
+Petrella Tifernina|CB|10|1206
+Petriano|PU|9|2814
+Petriolo|MC|9|1977
+Petritoli|FM|9|2440
+Petrizzi|CZ|2|1167
+Petronà|CZ|2|2685
+Petrosino|TP|14|7760
+Petruro Irpino|AV|3|341
+Pettenasco|NO|11|1368
+Pettinengo|BI|11|1624
+Pettineo|ME|14|1433
+Pettoranello del Molise|IS|10|459
+Pettorano sul Gizio|AQ|0|1363
+Pettorazza Grimani|RO|19|1669
+Peveragno|CN|11|5481
+Pezzana|VC|11|1346
+Pezzaze|BS|8|1586
+Pezzolo Valle Uzzone|CN|11|354
+Piacenza d'Adige|PD|19|1379
+Piacenza|PC|4|100311
+Piadena Drizzona|CR|8|4132
+Piaggine|SA|3|1447
+Pian Camuno|BS|8|4400
+Piana Crixia|SV|7|857
+Piana degli Albanesi|PA|14|6010
+Piana di Monte Verna|CE|3|2382
+Piancastagnaio|SI|15|4176
+Piancogno|BS|8|4679
+Piandimeleto|PU|9|2146
+Piane Crati|CS|2|1414
+Pianella|PE|0|8437
+Pianello Val Tidone|PC|4|2290
+Pianello del Lario|CO|8|1041
+Pianengo|CR|8|2561
+Pianezza|TO|11|14169
+Pianezze|VI|19|2060
+Pianfei|CN|11|2222
+Pianico|BG|8|1512
+Pianiga|VE|19|11968
+Piano di Sorrento|NA|3|12991
+Pianopoli|CZ|2|2559
+Pianoro|BO|4|16890
+Piansano|VT|6|2147
+Piantedo|SO|8|1321
+Piario|BG|8|1109
+Piasco|CN|11|2821
+Piateda|SO|8|2309
+Piatto|BI|11|547
+Piazza Armerina|EN|14|22196
+Piazza Brembana|BG|8|1235
+Piazza al Serchio|LU|15|2458
+Piazzatorre|BG|8|437
+Piazzola sul Brenta|PD|19|11130
+Piazzolo|BG|8|84
+Picciano|PE|0|1338
+Picerno|PZ|1|6080
+Picinisco|FR|6|1255
+Pico|FR|6|3004
+Piea|AT|11|612
+Piedicavallo|BI|11|203
+Piedimonte Etneo|CT|14|4079
+Piedimonte Matese|CE|3|11504
+Piedimonte San Germano|FR|6|6036
+Piedimulera|VB|11|1559
+Piegaro|PG|17|3799
+Pienza|SI|15|2141
+Pieranica|CR|8|1152
+Pietra Ligure|SV|7|8880
+Pietra Marazzi|AL|11|900
+Pietra de' Giorgi|PV|8|915
+Pietrabbondante|IS|10|826
+Pietrabruna|IM|7|541
+Pietracamela|TE|0|304
+Pietracatella|CB|10|1433
+Pietracupa|CB|10|228
+Pietradefusi|AV|3|2375
+Pietraferrazzana|CH|0|128
+Pietrafitta|CS|2|1377
+Pietragalla|PZ|1|4267
+Pietralunga|PG|17|2182
+Pietramelara|CE|3|4657
+Pietramontecorvino|FG|12|2745
+Pietranico|PE|0|509
+Pietrapaola|CS|2|1173
+Pietrapertosa|PZ|1|1108
+Pietraperzia|EN|14|7227
+Pietraporzio|CN|11|91
+Pietraroja|BN|3|587
+Pietrarubbia|PU|9|689
+Pietrasanta|LU|15|24179
+Pietrastornina|AV|3|1568
+Pietravairano|CE|3|3018
+Pietrelcina|BN|3|3081
+Pieve Albignola|PV|8|916
+Pieve Emanuele|MI|8|14868
+Pieve Fissiraga|LO|8|1604
+Pieve Fosciana|LU|15|2418
+Pieve Ligure|GE|7|2582
+Pieve Porto Morone|PV|8|2788
+Pieve San Giacomo|CR|8|1624
+Pieve Santo Stefano|AR|15|3190
+Pieve Tesino|TN|16|681
+Pieve Torina|MC|9|1483
+Pieve Vergonte|VB|11|2644
+Pieve a Nievole|PT|15|9460
+Pieve d'Olmi|CR|8|1295
+Pieve del Cairo|PV|8|2108
+Pieve del Grappa|TV|19|6882
+Pieve di Bono-Prezzo|TN|16|1541
+Pieve di Cadore|BL|19|3956
+Pieve di Cento|BO|4|6895
+Pieve di Soligo|TV|19|12057
+Pieve di Teco|IM|7|1400
+Pievepelago|MO|4|2241
+Piglio|FR|6|4657
+Pignataro Interamna|FR|6|2558
+Pignataro Maggiore|CE|3|6230
+Pigna|IM|7|894
+Pignola|PZ|1|6699
+Pignone|SP|7|599
+Pigra|CO|8|266
+Pila|VC|11|137
+Pimentel|SU|13|1193
+Pimonte|NA|3|6000
+Pinarolo Po|PV|8|1702
+Pinasca|TO|11|3049
+Pincara|RO|19|1262
+Pinerolo|TO|11|34854
+Pineto|TE|0|14631
+Pino Torinese|TO|11|8481
+Pino d'Asti|AT|11|221
+Pinzano al Tagliamento|PN|5|1567
+Pinzolo|TN|16|3117
+Piobbico|PU|9|2109
+Piobesi Torinese|TO|11|3713
+Piobesi d'Alba|CN|11|1248
+Piode|VC|11|193
+Pioltello|MI|8|35066
+Piombino Dese|PD|19|9276
+Piombino|LI|15|34419
+Pioraco|MC|9|1250
+Piossasco|TO|11|18186
+Piove di Sacco|PD|19|19067
+Piovene Rocchette|VI|19|8295
+Piovà Massaia|AT|11|680
+Piozzano|PC|4|642
+Piozzo|CN|11|1007
+Piraino|ME|14|3964
+Pisano|NO|11|770
+Pisa|PI|15|85858
+Piscinas|SU|13|872
+Piscina|TO|11|3450
+Pisciotta|SA|3|2748
+Pisogne|BS|8|8112
+Pisoniano|RM|6|803
+Pisticci|MT|1|17361
+Pistoia|PT|15|89101
+Pitigliano|GR|15|3870
+Piubega|MN|8|1768
+Piuro|SO|8|1950
+Piverone|TO|11|1378
+Pizzale|PV|8|722
+Pizzighettone|CR|8|6703
+Pizzoferrato|CH|0|1127
+Pizzoli|AQ|0|3773
+Pizzone|IS|10|335
+Pizzoni|VV|2|1233
+Pizzo|VV|2|8885
+Placanica|RC|2|1250
+Plataci|CS|2|830
+Platania|CZ|2|2232
+Platì|RC|2|3711
+Plaus|BZ|16|692
+Plesio|CO|8|842
+Ploaghe|SS|13|4653
+Plodio|SV|7|648
+Pocapaglia|CN|11|3330
+Pocenia|UD|5|2595
+Podenzana|MS|15|2142
+Podenzano|PC|4|8990
+Pofi|FR|6|4303
+Poggiardo|LE|12|6119
+Poggibonsi|SI|15|28952
+Poggio Bustone|RI|6|2130
+Poggio Catino|RI|6|1335
+Poggio Imperiale|FG|12|2819
+Poggio Mirteto|RI|6|5995
+Poggio Moiano|RI|6|2798
+Poggio Nativo|RI|6|2456
+Poggio Picenze|AQ|0|1068
+Poggio Renatico|FE|4|9674
+Poggio Rusco|MN|8|6521
+Poggio San Lorenzo|RI|6|580
+Poggio San Marcello|AN|9|731
+Poggio San Vicino|MC|9|297
+Poggio Sannita|IS|10|764
+Poggio Torriana|RN|4|4960
+Poggio a Caiano|PO|15|9626
+Poggiodomo|PG|17|135
+Poggiofiorito|CH|0|943
+Poggiomarino|NA|3|21206
+Poggioreale|TP|14|1534
+Poggiorsini|BA|12|1418
+Poggiridenti|SO|8|1865
+Pogliano Milanese|MI|8|8141
+Pognana Lario|CO|8|764
+Pognano|BG|8|1581
+Pogno|NO|11|1538
+Poirino|TO|11|10220
+Pojana Maggiore|VI|19|4459
+Polaveno|BS|8|2661
+Polcenigo|PN|5|3176
+Polesella|RO|19|4079
+Polesine Zibello|PR|4|3348
+Polia|VV|2|1048
+Policoro|MT|1|15976
+Polignano a Mare|BA|12|17567
+Polinago|MO|4|1742
+Polino|TR|17|246
+Polistena|RC|2|10742
+Polizzi Generosa|PA|14|3607
+Poli|RM|6|2433
+Polla|SA|3|5327
+Pollein|AO|18|1531
+Pollena Trocchia|NA|3|13514
+Pollenza|MC|9|6583
+Pollica|SA|3|2393
+Pollina|PA|14|2998
+Pollone|BI|11|2153
+Pollutri|CH|0|2306
+Polonghera|CN|11|1193
+Polpenazze del Garda|BS|8|2468
+Polverara|PD|19|3104
+Polverigi|AN|9|4327
+Pomarance|PI|15|5845
+Pomaretto|TO|11|1068
+Pomarico|MT|1|4238
+Pomaro Monferrato|AL|11|390
+Pomarolo|TN|16|2355
+Pombia|NO|11|2182
+Pomezia|RM|6|56372
+Pomigliano d'Arco|NA|3|40083
+Pompeiana|IM|7|809
+Pompei|NA|3|25440
+Pompiano|BS|8|3893
+Pomponesco|MN|8|1763
+Pompu|OR|13|278
+Poncarale|BS|8|5219
+Ponderano|BI|11|3927
+Ponna|CO|8|267
+Ponsacco|PI|15|15237
+Ponso|PD|19|2449
+Pont-Canavese|TO|11|3676
+Pont-Saint-Martin|AO|18|4005
+Pontassieve|FI|15|20529
+Pontboset|AO|18|195
+Ponte Buggianese|PT|15|8771
+Ponte Gardena|BZ|16|195
+Ponte Lambro|CO|8|4345
+Ponte Nizza|PV|8|811
+Ponte Nossa|BG|8|1913
+Ponte San Nicolò|PD|19|13237
+Ponte San Pietro|BG|8|11273
+Ponte dell'Olio|PC|4|4936
+Ponte di Legno|BS|8|1754
+Ponte di Piave|TV|19|8312
+Ponte in Valtellina|SO|8|2304
+Ponte nelle Alpi|BL|19|8387
+Pontebba|UD|5|1503
+Pontecagnano Faiano|SA|3|25096
+Pontecchio Polesine|RO|19|2078
+Pontechianale|CN|11|182
+Pontecorvo|FR|6|13223
+Pontecurone|AL|11|3850
+Pontedassio|IM|7|2356
+Pontedera|PI|15|28061
+Pontelandolfo|BN|3|2288
+Pontelatone|CE|3|1758
+Pontelongo|PD|19|3902
+Pontenure|PC|4|6373
+Ponteranica|BG|8|6788
+Pontestura|AL|11|1508
+Pontevico|BS|8|7121
+Pontey|AO|18|818
+Ponte|BN|3|2661
+Ponti sul Mincio|MN|8|2272
+Pontida|BG|8|3210
+Pontinia|LT|6|13812
+Pontinvrea|SV|7|846
+Pontirolo Nuovo|BG|8|4993
+Ponti|AL|11|618
+Pontoglio|BS|8|6894
+Pontremoli|MS|15|7633
+Ponzano Monferrato|AL|11|380
+Ponzano Romano|RM|6|1158
+Ponzano Veneto|TV|19|12194
+Ponzano di Fermo|FM|9|1708
+Ponza|LT|6|3255
+Ponzone|AL|11|1071
+Popoli|PE|0|5450
+Poppi|AR|15|6196
+Porano|TR|17|1989
+Porcari|LU|15|8604
+Porcia|PN|5|15251
+Pordenone|PN|5|50583
+Porlezza|CO|8|4661
+Pornassio|IM|7|584
+Porpetto|UD|5|2650
+Portacomaro|AT|11|1976
+Portalbera|PV|8|1551
+Porte di Rendena|TN|16|1757
+Porte|TO|11|1113
+Portici|NA|3|55765
+Portico di Caserta|CE|3|7719
+Portico e San Benedetto|FC|4|769
+Portigliola|RC|2|1205
+Porto Azzurro|LI|15|3826
+Porto Ceresio|VA|8|3001
+Porto Cesareo|LE|12|5448
+Porto Empedocle|AG|14|16841
+Porto Mantovano|MN|8|15918
+Porto Recanati|MC|9|11495
+Porto San Giorgio|FM|9|15957
+Porto Sant'Elpidio|FM|9|25324
+Porto Tolle|RO|19|10058
+Porto Torres|SS|13|22391
+Porto Valtravaglia|VA|8|2348
+Porto Viro|RO|19|14645
+Portobuffolè|TV|19|790
+Portocannone|CB|10|2549
+Portoferraio|LI|15|11641
+Portofino|GE|7|453
+Portogruaro|VE|19|25140
+Portomaggiore|FE|4|12185
+Portopalo di Capo Passero|SR|14|3749
+Portoscuso|SU|13|5236
+Portovenere|SP|7|3702
+Portula|BI|11|1365
+Posada|NU|13|2737
+Posina|VI|19|577
+Positano|SA|3|3858
+Possagno|TV|19|2195
+Posta Fibreno|FR|6|1217
+Postalesio|SO|8|659
+Postal|BZ|16|1763
+Posta|RI|6|686
+Postiglione|SA|3|2198
+Postua|VC|11|594
+Potenza Picena|MC|9|15843
+Potenza|PZ|1|66777
+Pove del Grappa|VI|19|3093
+Povegliano Veronese|VR|19|7064
+Povegliano|TV|19|5052
+Poviglio|RE|4|7045
+Povoletto|UD|5|5572
+Pozzaglia Sabina|RI|6|361
+Pozzaglio ed Uniti|CR|8|1471
+Pozzallo|RG|14|18929
+Pozzilli|IS|10|2275
+Pozzo d'Adda|MI|8|5667
+Pozzol Groppo|AL|11|365
+Pozzolengo|BS|8|3438
+Pozzoleone|VI|19|2793
+Pozzolo Formigaro|AL|11|4910
+Pozzomaggiore|SS|13|2717
+Pozzonovo|PD|19|3653
+Pozzuoli|NA|3|80357
+Pozzuolo Martesana|MI|8|7983
+Pozzuolo del Friuli|UD|5|6880
+Pradalunga|BG|8|4636
+Pradamano|UD|5|3536
+Pradleves|CN|11|272
+Pragelato|TO|11|724
+Praia a Mare|CS|2|6496
+Praiano|SA|3|2087
+Pralboino|BS|8|2912
+Prali|TO|11|272
+Pralormo|TO|11|1945
+Pralungo|BI|11|2639
+Pramaggiore|VE|19|4640
+Pramollo|TO|11|242
+Prarolo|VC|11|672
+Prarostino|TO|11|1289
+Prascorsano|TO|11|781
+Prasco|AL|11|552
+Prata Camportaccio|SO|8|2921
+Prata Sannita|CE|3|1571
+Prata d'Ansidonia|AQ|0|501
+Prata di Pordenone|PN|5|8451
+Prata di Principato Ultra|AV|3|2978
+Pratella|CE|3|1615
+Pratiglione|TO|11|548
+Prato Carnico|UD|5|927
+Prato Sesia|NO|11|1993
+Prato allo Stelvio|BZ|16|3356
+Pratola Peligna|AQ|0|7840
+Pratola Serra|AV|3|3708
+Pratovecchio Stia|AR|15|6011
+Prato|PO|15|185456
+Pravisdomini|PN|5|3471
+Pray|BI|11|2307
+Prazzo|CN|11|175
+Precenicco|UD|5|1484
+Preci|PG|17|757
+Predaia|TN|16|6522
+Predappio|FC|4|6519
+Predazzo|TN|16|4531
+Predoi|BZ|16|604
+Predore|BG|8|1859
+Predosa|AL|11|2092
+Preganziol|TV|19|16772
+Pregnana Milanese|MI|8|6867
+Prelà|IM|7|500
+Premana|LC|8|2288
+Premariacco|UD|5|4187
+Premeno|VB|11|746
+Premia|VB|11|577
+Premilcuore|FC|4|803
+Premolo|BG|8|1171
+Premosello-Chiovenda|VB|11|2034
+Preone|UD|5|266
+Prepotto|UD|5|809
+Preseglie|BS|8|1577
+Presenzano|CE|3|1747
+Presezzo|BG|8|4934
+Presicce-Acquarica|LE|12|10487
+Pressana|VR|19|2564
+Pretoro|CH|0|989
+Prevalle|BS|8|6816
+Prezza|AQ|0|1015
+Priero|CN|11|487
+Prignano Cilento|SA|3|997
+Prignano sulla Secchia|MO|4|3773
+Primaluna|LC|8|2187
+Primiero San Martino di Castrozza|TN|16|5406
+Priocca|CN|11|2001
+Priola|CN|11|719
+Priolo Gargallo|SR|14|12167
+Priverno|LT|6|13891
+Prizzi|PA|14|5055
+Proceno|VT|6|605
+Procida|NA|3|10228
+Propata|GE|7|161
+Proserpio|CO|8|892
+Prossedi|LT|6|1233
+Provaglio Val Sabbia|BS|8|966
+Provaglio d'Iseo|BS|8|7136
+Proves|BZ|16|267
+Provvidenti|CB|10|122
+Prunetto|CN|11|471
+Pré-Saint-Didier|AO|18|1012
+Puegnago del Garda|BS|8|3263
+Puglianello|BN|3|1380
+Pula|CA|13|7141
+Pulfero|UD|5|1033
+Pulsano|TA|12|11062
+Pumenengo|BG|8|1695
+Pusiano|CO|8|1327
+Putifigari|SS|13|757
+Putignano|BA|12|27083
+Quadrelle|AV|3|1893
+Quadri|CH|0|863
+Quagliuzzo|TO|11|331
+Qualiano|NA|3|24744
+Quaranti|AT|11|184
+Quaregna Cerreto|BI|11|2018
+Quargnento|AL|11|1397
+Quarna Sopra|VB|11|289
+Quarna Sotto|VB|11|420
+Quarona|VC|11|4246
+Quarrata|PT|15|25378
+Quarto d'Altino|VE|19|8199
+Quarto|NA|3|39221
+Quartu Sant'Elena|CA|13|69296
+Quartucciu|CA|13|12825
+Quart|AO|18|3872
+Quassolo|TO|11|359
+Quattordio|AL|11|1668
+Quattro Castella|RE|4|12909
+Quero Vas|BL|19|3338
+Quiliano|SV|7|7336
+Quincinetto|TO|11|1048
+Quindici|AV|3|1785
+Quingentole|MN|8|1194
+Quintano|CR|8|910
+Quinto Vercellese|VC|11|400
+Quinto Vicentino|VI|19|5694
+Quinto di Treviso|TV|19|9745
+Quinzano d'Oglio|BS|8|6390
+Quistello|MN|8|5722
+Rabbi|TN|16|1400
+Racale|LE|12|10734
+Racalmuto|AG|14|8345
+Racconigi|CN|11|10028
+Raccuja|ME|14|1139
+Racines|BZ|16|4389
+Radda in Chianti|SI|15|1693
+Raddusa|CT|14|3280
+Radicofani|SI|15|1151
+Radicondoli|SI|15|931
+Raffadali|AG|14|12837
+Ragalna|CT|14|3676
+Ragogna|UD|5|3023
+Ragusa|RG|14|69794
+Raiano|AQ|0|2812
+Ramacca|CT|14|10775
+Rancio Valcuvia|VA|8|935
+Ranco|VA|8|1326
+Randazzo|CT|14|11108
+Ranica|BG|8|5986
+Ranzanico|BG|8|1261
+Ranzo|IM|7|556
+Rapagnano|FM|9|2044
+Rapallo|GE|7|29226
+Rapino|CH|0|1356
+Rapolano Terme|SI|15|5129
+Rapolla|PZ|1|4430
+Rapone|PZ|1|1013
+Rassa|VC|11|66
+Rasun-Anterselva|BZ|16|2869
+Rasura|SO|8|292
+Ravanusa|AG|14|12128
+Ravarino|MO|4|6165
+Ravascletto|UD|5|560
+Ravello|SA|3|2462
+Ravenna|RA|4|153740
+Raveo|UD|5|508
+Raviscanina|CE|3|1376
+Realmonte|AG|14|4487
+Reana del Rojale|UD|5|5032
+Reano|TO|11|1689
+Rea|PV|8|432
+Recale|CE|3|7611
+Recanati|MC|9|21416
+Recco|GE|7|10106
+Recetto|NO|11|916
+Recoaro Terme|VI|19|6764
+Redavalle|PV|8|1056
+Redondesco|MN|8|1335
+Refrancore|AT|11|1669
+Refrontolo|TV|19|1824
+Regalbuto|EN|14|7388
+Reggello|FI|15|16076
+Reggio di Calabria|RC|2|180817
+Reggio nell'Emilia|RE|4|162082
+Reggiolo|RE|4|9217
+Reino|BN|3|1262
+Reitano|ME|14|829
+Remanzacco|UD|5|6066
+Remedello|BS|8|3387
+Renate|MB|8|4177
+Rende|CS|2|33555
+Renon|BZ|16|7642
+Resana|TV|19|9290
+Rescaldina|MI|8|13920
+Resia|UD|5|1091
+Resiutta|UD|5|315
+Resuttano|CL|14|2139
+Retorbido|PV|8|1506
+Revello|CN|11|4203
+Revigliasco d'Asti|AT|11|833
+Revine Lago|TV|19|2241
+Rezzago|CO|8|317
+Rezzato|BS|8|12933
+Rezzoaglio|GE|7|1080
+Rezzo|IM|7|371
+Re|VB|11|757
+Rho|MI|8|50052
+Rhêmes-Notre-Dame|AO|18|114
+Rhêmes-Saint-Georges|AO|18|196
+Riace|RC|2|1793
+Rialto|SV|7|564
+Riano|RM|6|9536
+Riardo|CE|3|2412
+Ribera|AG|14|19302
+Ribordone|TO|11|67
+Ricadi|VV|2|4750
+Ricaldone|AL|11|675
+Riccia|CB|10|5403
+Riccione|RN|4|34536
+Riccò del Golfo di Spezia|SP|7|3537
+Ricengo|CR|8|1770
+Ricigliano|SA|3|1207
+Riese Pio X|TV|19|10858
+Riesi|CL|14|11814
+Rieti|RI|6|46187
+Rifiano|BZ|16|1333
+Rifreddo|CN|11|1072
+Rignano Flaminio|RM|6|9573
+Rignano Garganico|FG|12|2200
+Rignano sull'Arno|FI|15|8600
+Rigolato|UD|5|502
+Rimella|VC|11|137
+Rimini|RN|4|139601
+Rio Saliceto|RE|4|6092
+Rio di Pusteria|BZ|16|2912
+Riofreddo|RM|6|762
+Riola Sardo|OR|13|2146
+Riolo Terme|RA|4|5777
+Riolunato|MO|4|759
+Riomaggiore|SP|7|1669
+Rionero Sannitico|IS|10|1129
+Rionero in Vulture|PZ|1|13444
+Rio|LI|15|3405
+Ripa Teatina|CH|0|4188
+Ripabottoni|CB|10|544
+Ripacandida|PZ|1|1733
+Ripalimosani|CB|10|2972
+Ripalta Arpina|CR|8|1055
+Ripalta Cremasca|CR|8|3394
+Ripalta Guerina|CR|8|535
+Riparbella|PI|15|1631
+Ripatransone|AP|9|4341
+Ripe San Ginesio|MC|9|860
+Ripi|FR|6|5346
+Riposto|CT|14|14181
+Rittana|CN|11|135
+Riva Ligure|IM|7|2861
+Riva del Garda|TN|16|15838
+Riva del Po|FE|4|8508
+Riva di Solto|BG|8|862
+Riva presso Chieri|TO|11|4207
+Rivalba|TO|11|1159
+Rivalta Bormida|AL|11|1417
+Rivalta di Torino|TO|11|19245
+Rivamonte Agordino|BL|19|666
+Rivanazzano Terme|PV|8|5186
+Rivara|TO|11|2666
+Rivarolo Canavese|TO|11|12356
+Rivarolo Mantovano|MN|8|2608
+Rivarolo del Re ed Uniti|CR|8|2077
+Rivarone|AL|11|363
+Rivarossa|TO|11|1626
+Rive d'Arcano|UD|5|2479
+Rivello|PZ|1|2843
+Rivergaro|PC|4|6853
+Rive|VC|11|469
+Rivignano Teor|UD|5|6403
+Rivisondoli|AQ|0|663
+Rivodutri|RI|6|1297
+Rivoli Veronese|VR|19|2127
+Rivoli|TO|11|48632
+Rivolta d'Adda|CR|8|7918
+Rizziconi|RC|2|7806
+Roana|VI|19|4317
+Roaschia|CN|11|138
+Roascio|CN|11|83
+Roasio|VC|11|2465
+Roatto|AT|11|374
+Robassomero|TO|11|2976
+Robbiate|LC|8|6101
+Robbio|PV|8|6164
+Robecchetto con Induno|MI|8|4869
+Robecco Pavese|PV|8|569
+Robecco d'Oglio|CR|8|2438
+Robecco sul Naviglio|MI|8|6842
+Robella|AT|11|504
+Robilante|CN|11|2424
+Roburent|CN|11|513
+Rocca Canavese|TO|11|1754
+Rocca Canterano|RM|6|207
+Rocca Cigliè|CN|11|154
+Rocca Grimalda|AL|11|1495
+Rocca Imperiale|CS|2|3292
+Rocca Massima|LT|6|1094
+Rocca Pia|AQ|0|167
+Rocca Pietore|BL|19|1322
+Rocca Priora|RM|6|10819
+Rocca San Casciano|FC|4|2000
+Rocca San Felice|AV|3|869
+Rocca San Giovanni|CH|0|2348
+Rocca Santa Maria|TE|0|569
+Rocca Santo Stefano|RM|6|1028
+Rocca Sinibalda|RI|6|853
+Rocca Susella|PV|8|234
+Rocca d'Arazzo|AT|11|944
+Rocca d'Arce|FR|6|971
+Rocca d'Evandro|CE|3|3366
+Rocca de' Baldi|CN|11|1698
+Rocca de' Giorgi|PV|8|79
+Rocca di Botte|AQ|0|830
+Rocca di Cambio|AQ|0|504
+Rocca di Cave|RM|6|396
+Rocca di Mezzo|AQ|0|1468
+Rocca di Neto|KR|2|5594
+Rocca di Papa|RM|6|15576
+Roccabascerana|AV|3|2366
+Roccabernarda|KR|2|3467
+Roccabianca|PR|4|3069
+Roccabruna|CN|11|1589
+Roccacasale|AQ|0|724
+Roccadaspide|SA|3|7354
+Roccafiorita|ME|14|228
+Roccafluvione|AP|9|2061
+Roccaforte Ligure|AL|11|154
+Roccaforte Mondovì|CN|11|2148
+Roccaforte del Greco|RC|2|550
+Roccaforzata|TA|12|1823
+Roccafranca|BS|8|4767
+Roccagiovine|RM|6|280
+Roccagloriosa|SA|3|1716
+Roccagorga|LT|6|4552
+Roccalbegna|GR|15|1099
+Roccalumera|ME|14|4105
+Roccamandolfi|IS|10|987
+Roccamena|PA|14|1562
+Roccamonfina|CE|3|3626
+Roccamontepiano|CH|0|1792
+Roccamorice|PE|0|989
+Roccanova|PZ|1|1644
+Roccantica|RI|6|605
+Roccapalumba|PA|14|2634
+Roccapiemonte|SA|3|9124
+Roccarainola|NA|3|7164
+Roccaraso|AQ|0|1636
+Roccaromana|CE|3|878
+Roccascalegna|CH|0|1285
+Roccasecca dei Volsci|LT|6|1126
+Roccasecca|FR|6|7536
+Roccasicura|IS|10|559
+Roccasparvera|CN|11|737
+Roccaspinalveti|CH|0|1434
+Roccastrada|GR|15|9378
+Roccavaldina|ME|14|1149
+Roccaverano|AT|11|447
+Roccavignale|SV|7|746
+Roccavione|CN|11|2876
+Roccavivara|CB|10|840
+Roccella Ionica|RC|2|6434
+Roccella Valdemone|ME|14|711
+Rocchetta Belbo|CN|11|181
+Rocchetta Ligure|AL|11|210
+Rocchetta Nervina|IM|7|272
+Rocchetta Palafea|AT|11|347
+Rocchetta Sant'Antonio|FG|12|1954
+Rocchetta Tanaro|AT|11|1437
+Rocchetta a Volturno|IS|10|1064
+Rocchetta di Vara|SP|7|785
+Rocchetta e Croce|CE|3|463
+Rodano|MI|8|4526
+Roddino|CN|11|377
+Roddi|CN|11|1546
+Rodello|CN|11|1004
+Rodengo Saiano|BS|8|8795
+Rodengo|BZ|16|1195
+Rodero|CO|8|1210
+Rodi Garganico|FG|12|3663
+Rodigo|MN|8|5360
+Rodì Milici|ME|14|2130
+Rofrano|SA|3|1655
+Rogeno|LC|8|3197
+Roggiano Gravina|CS|2|7228
+Roghudi|RC|2|1172
+Rogliano|CS|2|5697
+Rognano|PV|8|619
+Rogno|BG|8|3888
+Rogolo|SO|8|564
+Roiate|RM|6|749
+Roio del Sangro|CH|0|103
+Roisan|AO|18|1042
+Roletto|TO|11|1989
+Rolo|RE|4|4038
+Romagnano Sesia|NO|11|4049
+Romagnano al Monte|SA|3|391
+Romagnese|PV|8|744
+Romana|SS|13|578
+Romanengo|CR|8|3021
+Romano Canavese|TO|11|2937
+Romano d'Ezzelino|VI|19|14484
+Romano di Lombardia|BG|8|18784
+Romans d'Isonzo|GO|5|3702
+Roma|RM|6|2617175
+Rombiolo|VV|2|4649
+Romeno|TN|16|1374
+Romentino|NO|11|5379
+Rometta|ME|14|6541
+Ronago|CO|8|1754
+Roncadelle|BS|8|9265
+Roncade|TV|19|14037
+Roncaro|PV|8|1385
+Roncegno Terme|TN|16|2814
+Roncello|MB|8|3925
+Ronchi Valsugana|TN|16|421
+Ronchi dei Legionari|GO|5|11960
+Ronchis|UD|5|2054
+Ronciglione|VT|6|8308
+Ronco Biellese|BI|11|1514
+Ronco Briantino|MB|8|3389
+Ronco Canavese|TO|11|313
+Ronco Scrivia|GE|7|4558
+Ronco all'Adige|VR|19|6179
+Roncobello|BG|8|429
+Roncoferraro|MN|8|7201
+Roncofreddo|FC|4|3395
+Roncola|BG|8|739
+Roncà|VR|19|3726
+Rondanina|GE|7|69
+Rondissone|TO|11|1834
+Ronsecco|VC|11|580
+Ronzo-Chienis|TN|16|1001
+Ronzone|TN|16|391
+Roppolo|BI|11|921
+Rorà|TO|11|255
+Rosarno|RC|2|14380
+Rosasco|PV|8|638
+Rosate|MI|8|5395
+Rosazza|BI|11|87
+Rosciano|PE|0|3663
+Roscigno|SA|3|827
+Rosello|CH|0|253
+Roseto Capo Spulico|CS|2|1873
+Roseto Valfortore|FG|12|1149
+Roseto degli Abruzzi|TE|0|24940
+Rose|CS|2|4316
+Rosignano Marittimo|LI|15|31752
+Rosignano Monferrato|AL|11|1641
+Rosolina|RO|19|6481
+Rosolini|SR|14|21526
+Rosora|AN|9|1988
+Rossana|CN|11|909
+Rossano Veneto|VI|19|7922
+Rossa|VC|11|194
+Rossiglione|GE|7|2932
+Rosta|TO|11|4621
+Rosà|VI|19|14071
+Rota Greca|CS|2|1178
+Rota d'Imagna|BG|8|926
+Rotella|AP|9|936
+Rotello|CB|10|1219
+Rotonda|PZ|1|3519
+Rotondella|MT|1|2707
+Rotondi|AV|3|3580
+Rottofreno|PC|4|11641
+Rotzo|VI|19|638
+Roure|TO|11|888
+Rovasenda|VC|11|979
+Rovato|BS|8|17562
+Rovegno|GE|7|568
+Rovellasca|CO|8|7565
+Rovello Porro|CO|8|6035
+Roverbella|MN|8|8500
+Roverchiara|VR|19|2740
+Roveredo di Guà|VR|19|1541
+Roveredo in Piano|PN|5|5779
+Rovereto|TN|16|37754
+Roverè Veronese|VR|19|2127
+Roverè della Luna|TN|16|1573
+Rovescala|PV|8|917
+Rovetta|BG|8|3953
+Roviano|RM|6|1392
+Rovigo|RO|19|50164
+Rovito|CS|2|3078
+Rovolon|PD|19|4777
+Rozzano|MI|8|39983
+Roè Volciano|BS|8|4465
+Rubano|PD|19|15669
+Rubiana|TO|11|2417
+Rubiera|RE|4|14421
+Ruda|UD|5|2995
+Rudiano|BS|8|5699
+Rueglio|TO|11|773
+Ruffano|LE|12|9854
+Ruffia|CN|11|350
+Ruffrè-Mendola|TN|16|416
+Rufina|FI|15|7382
+Ruinas|OR|13|728
+Rumo|TN|16|822
+Ruoti|PZ|1|3542
+Russi|RA|4|12083
+Rutigliano|BA|12|18418
+Rutino|SA|3|889
+Ruviano|CE|3|1822
+Ruvo del Monte|PZ|1|1099
+Ruvo di Puglia|BA|12|25662
+Sabaudia|LT|6|18812
+Sabbio Chiese|BS|8|3831
+Sabbioneta|MN|8|4313
+Saccolongo|PD|19|4934
+Sacco|SA|3|559
+Sacile|PN|5|19897
+Sacrofano|RM|6|6668
+Sadali|SU|13|918
+Sagama|OR|13|193
+Sagliano Micca|BI|11|1654
+Sagrado|GO|5|2236
+Sagron Mis|TN|16|183
+Saint-Christophe|AO|18|3356
+Saint-Denis|AO|18|382
+Saint-Marcel|AO|18|1275
+Saint-Nicolas|AO|18|315
+Saint-Oyen|AO|18|217
+Saint-Pierre|AO|18|3112
+Saint-Rhémy-en-Bosses|AO|18|367
+Saint-Vincent|AO|18|4654
+Sala Baganza|PR|4|5392
+Sala Biellese|BI|11|627
+Sala Bolognese|BO|4|8245
+Sala Comacina|CO|8|614
+Sala Consilina|SA|3|12258
+Sala Monferrato|AL|11|377
+Salandra|MT|1|2934
+Salaparuta|TP|14|1721
+Salara|RO|19|1214
+Salasco|VC|11|237
+Salassa|TO|11|1795
+Salbertrand|TO|11|579
+Salcedo|VI|19|1038
+Salcito|CB|10|695
+Sale Marasino|BS|8|3370
+Sale San Giovanni|CN|11|178
+Sale delle Langhe|CN|11|525
+Salemi|TP|14|10871
+Salento|SA|3|2005
+Salerano Canavese|TO|11|522
+Salerano sul Lambro|LO|8|2653
+Salerno|SA|3|132608
+Sale|AL|11|4218
+Salgareda|TV|19|6599
+Sali Vercellese|VC|11|114
+Salice Salentino|LE|12|8642
+Saliceto|CN|11|1382
+Salisano|RI|6|558
+Salizzole|VR|19|3745
+Salle|PE|0|317
+Salmour|CN|11|706
+Salorno|BZ|16|3533
+Salsomaggiore Terme|PR|4|19505
+Saltrio|VA|8|3013
+Saludecio|RN|4|3028
+Saluggia|VC|11|4170
+Salussola|BI|11|2015
+Saluzzo|CN|11|17224
+Salve|LE|12|4737
+Salvirola|CR|8|1169
+Salvitelle|SA|3|582
+Salza Irpina|AV|3|767
+Salza di Pinerolo|TO|11|78
+Salzano|VE|19|12678
+Salò|BS|8|10350
+Samarate|VA|8|16168
+Samassi|SU|13|5321
+Samatzai|SU|13|1720
+Sambuca Pistoiese|PT|15|1680
+Sambuca di Sicilia|AG|14|6114
+Sambuci|RM|6|936
+Sambuco|CN|11|100
+Sammichele di Bari|BA|12|6715
+Samolaco|SO|8|2884
+Samone|TN|16|544
+Samone|TO|11|1614
+Samo|RC|2|871
+Sampeyre|CN|11|1069
+Samugheo|OR|13|3183
+San Bartolomeo Val Cavargna|CO|8|1041
+San Bartolomeo al Mare|IM|7|3127
+San Bartolomeo in Galdo|BN|3|5090
+San Basile|CS|2|1065
+San Basilio|SU|13|1281
+San Bassano|CR|8|2207
+San Bellino|RO|19|1156
+San Benedetto Belbo|CN|11|191
+San Benedetto Po|MN|8|7724
+San Benedetto Ullano|CS|2|1598
+San Benedetto Val di Sambro|BO|4|4393
+San Benedetto dei Marsi|AQ|0|3910
+San Benedetto del Tronto|AP|9|46963
+San Benedetto in Perillis|AQ|0|127
+San Benigno Canavese|TO|11|5615
+San Bernardino Verbano|VB|11|1384
+San Biagio Platani|AG|14|3501
+San Biagio Saracinisco|FR|6|361
+San Biagio della Cima|IM|7|1278
+San Biagio di Callalta|TV|19|13039
+San Biase|CB|10|209
+San Bonifacio|VR|19|20275
+San Buono|CH|0|1020
+San Calogero|VV|2|4460
+San Candido|BZ|16|3204
+San Canzian d'Isonzo|GO|5|6309
+San Carlo Canavese|TO|11|3874
+San Casciano dei Bagni|SI|15|1637
+San Casciano in Val di Pesa|FI|15|16883
+San Cassiano|LE|12|2105
+San Cataldo|CL|14|23424
+San Cesareo|RM|6|13806
+San Cesario di Lecce|LE|12|8297
+San Cesario sul Panaro|MO|4|6117
+San Chirico Nuovo|PZ|1|1475
+San Chirico Raparo|PZ|1|1161
+San Cipirello|PA|14|5478
+San Cipriano Picentino|SA|3|6643
+San Cipriano Po|PV|8|516
+San Cipriano d'Aversa|CE|3|13416
+San Clemente|RN|4|5234
+San Colombano Belmonte|TO|11|376
+San Colombano Certenoli|GE|7|2687
+San Colombano al Lambro|MI|8|7336
+San Cono|CT|14|2790
+San Cosmo Albanese|CS|2|629
+San Costantino Albanese|PZ|1|778
+San Costantino Calabro|VV|2|2238
+San Costanzo|PU|9|4841
+San Cristoforo|AL|11|607
+San Damiano Macra|CN|11|439
+San Damiano al Colle|PV|8|719
+San Damiano d'Asti|AT|11|8373
+San Daniele Po|CR|8|1419
+San Daniele del Friuli|UD|5|8072
+San Demetrio Corone|CS|2|3665
+San Demetrio ne' Vestini|AQ|0|1836
+San Didero|TO|11|566
+San Donaci|BR|12|6869
+San Donato Milanese|MI|8|30992
+San Donato Val di Comino|FR|6|2122
+San Donato di Lecce|LE|12|5792
+San Donato di Ninea|CS|2|1491
+San Donà di Piave|VE|19|40646
+San Dorligo della Valle|TS|5|5912
+San Fele|PZ|1|3168
+San Felice Circeo|LT|6|8709
+San Felice a Cancello|CE|3|17110
+San Felice del Benaco|BS|8|3403
+San Felice del Molise|CB|10|694
+San Felice sul Panaro|MO|4|11026
+San Ferdinando di Puglia|BT|12|13916
+San Ferdinando|RC|2|4299
+San Fermo della Battaglia|CO|8|7380
+San Filippo del Mela|ME|14|7065
+San Fili|CS|2|2715
+San Fiorano|LO|8|1804
+San Fior|TV|19|6813
+San Floriano del Collio|GO|5|798
+San Floro|CZ|2|700
+San Francesco al Campo|TO|11|4825
+San Fratello|ME|14|3942
+San Gavino Monreale|SU|13|8894
+San Gemini|TR|17|4921
+San Genesio Atesino|BZ|16|2937
+San Genesio ed Uniti|PV|8|3788
+San Gennaro Vesuviano|NA|3|11073
+San Germano Chisone|TO|11|1874
+San Germano Vercellese|VC|11|1768
+San Gervasio Bresciano|BS|8|2469
+San Giacomo Filippo|SO|8|395
+San Giacomo Vercellese|VC|11|329
+San Giacomo degli Schiavoni|CB|10|1410
+San Giacomo delle Segnate|MN|8|1779
+San Gillio|TO|11|3023
+San Gimignano|SI|15|7677
+San Ginesio|MC|9|3644
+San Giorgio Albanese|CS|2|1555
+San Giorgio Bigarello|MN|8|11481
+San Giorgio Canavese|TO|11|2705
+San Giorgio Ionico|TA|12|15676
+San Giorgio La Molara|BN|3|3050
+San Giorgio Lucano|MT|1|1290
+San Giorgio Monferrato|AL|11|1279
+San Giorgio Morgeto|RC|2|3158
+San Giorgio Piacentino|PC|4|5818
+San Giorgio Scarampi|AT|11|131
+San Giorgio a Cremano|NA|3|45523
+San Giorgio a Liri|FR|6|3166
+San Giorgio del Sannio|BN|3|9809
+San Giorgio della Richinvelda|PN|5|4530
+San Giorgio delle Pertiche|PD|19|9979
+San Giorgio di Lomellina|PV|8|1155
+San Giorgio di Nogaro|UD|5|7681
+San Giorgio di Piano|BO|4|8201
+San Giorgio in Bosco|PD|19|6244
+San Giorgio su Legnano|MI|8|6730
+San Giorio di Susa|TO|11|1040
+San Giovanni Bianco|BG|8|5071
+San Giovanni Gemini|AG|14|8127
+San Giovanni Ilarione|VR|19|5111
+San Giovanni Incarico|FR|6|3410
+San Giovanni Lipioni|CH|0|210
+San Giovanni Lupatoto|VR|19|24148
+San Giovanni Rotondo|FG|12|27329
+San Giovanni Suergiu|SU|13|6020
+San Giovanni Teatino|CH|0|12733
+San Giovanni Valdarno|AR|15|16890
+San Giovanni a Piro|SA|3|3818
+San Giovanni al Natisone|UD|5|6117
+San Giovanni del Dosso|MN|8|1298
+San Giovanni di Fassa|TN|16|3345
+San Giovanni di Gerace|RC|2|537
+San Giovanni in Croce|CR|8|1875
+San Giovanni in Fiore|CS|2|17912
+San Giovanni in Galdo|CB|10|624
+San Giovanni in Marignano|RN|4|8973
+San Giovanni in Persiceto|BO|4|26992
+San Giovanni la Punta|CT|14|22049
+San Giuliano Milanese|MI|8|35971
+San Giuliano Terme|PI|15|31103
+San Giuliano del Sannio|CB|10|1050
+San Giuliano di Puglia|CB|10|1057
+San Giuseppe Jato|PA|14|8511
+San Giuseppe Vesuviano|NA|3|27467
+San Giustino|PG|17|11337
+San Giusto Canavese|TO|11|3397
+San Godenzo|FI|15|1231
+San Gregorio Magno|SA|3|4417
+San Gregorio Matese|CE|3|1022
+San Gregorio d'Ippona|VV|2|2422
+San Gregorio da Sassola|RM|6|1553
+San Gregorio di Catania|CT|14|11497
+San Gregorio nelle Alpi|BL|19|1607
+San Lazzaro di Savena|BO|4|31091
+San Leonardo in Passiria|BZ|16|3508
+San Leonardo|UD|5|1161
+San Leo|RN|4|2970
+San Leucio del Sannio|BN|3|3238
+San Lorenzello|BN|3|2320
+San Lorenzo Bellizzi|CS|2|746
+San Lorenzo Dorsino|TN|16|1607
+San Lorenzo Isontino|GO|5|1548
+San Lorenzo Maggiore|BN|3|2165
+San Lorenzo Nuovo|VT|6|2166
+San Lorenzo al Mare|IM|7|1373
+San Lorenzo del Vallo|CS|2|3465
+San Lorenzo di Sebato|BZ|16|3767
+San Lorenzo in Campo|PU|9|3496
+San Lorenzo|RC|2|2685
+San Luca|RC|2|4044
+San Lucido|CS|2|5940
+San Lupo|BN|3|863
+San Mango Piemonte|SA|3|2587
+San Mango d'Aquino|CZ|2|1639
+San Mango sul Calore|AV|3|1192
+San Marcellino|CE|3|12643
+San Marcello Piteglio|PT|15|8469
+San Marcello|AN|9|2069
+San Marco Argentano|CS|2|7282
+San Marco Evangelista|CE|3|6306
+San Marco d'Alunzio|ME|14|2083
+San Marco dei Cavoti|BN|3|3544
+San Marco in Lamis|FG|12|14218
+San Marco la Catola|FG|12|1082
+San Martino Alfieri|AT|11|712
+San Martino Buon Albergo|VR|19|14283
+San Martino Canavese|TO|11|851
+San Martino Sannita|BN|3|1277
+San Martino Siccomario|PV|8|5738
+San Martino Valle Caudina|AV|3|4745
+San Martino al Tagliamento|PN|5|1496
+San Martino d'Agri|PZ|1|825
+San Martino dall'Argine|MN|8|1811
+San Martino del Lago|CR|8|473
+San Martino di Finita|CS|2|1207
+San Martino di Lupari|PD|19|13052
+San Martino di Venezze|RO|19|4035
+San Martino in Badia|BZ|16|1729
+San Martino in Passiria|BZ|16|3136
+San Martino in Pensilis|CB|10|4797
+San Martino in Rio|RE|4|7773
+San Martino in Strada|LO|8|3624
+San Martino sulla Marrucina|CH|0|960
+San Marzano Oliveto|AT|11|1067
+San Marzano di San Giuseppe|TA|12|9269
+San Marzano sul Sarno|SA|3|10225
+San Massimo|CB|10|836
+San Maurizio Canavese|TO|11|9646
+San Maurizio d'Opaglio|NO|11|3104
+San Mauro Castelverde|PA|14|1847
+San Mauro Cilento|SA|3|985
+San Mauro Forte|MT|1|1710
+San Mauro Marchesato|KR|2|2192
+San Mauro Pascoli|FC|4|11090
+San Mauro Torinese|TO|11|18925
+San Mauro di Saline|VR|19|553
+San Mauro la Bruca|SA|3|653
+San Michele Mondovì|CN|11|2034
+San Michele Salentino|BR|12|6371
+San Michele al Tagliamento|VE|19|12028
+San Michele all'Adige|TN|16|3521
+San Michele di Ganzaria|CT|14|3463
+San Michele di Serino|AV|3|2591
+San Miniato|PI|15|27585
+San Nazzaro Sesia|NO|11|690
+San Nazzaro Val Cavargna|CO|8|338
+San Nazzaro|BN|3|914
+San Nicandro Garganico|FG|12|15927
+San Nicola Arcella|CS|2|1751
+San Nicola Baronia|AV|3|784
+San Nicola Manfredi|BN|3|3624
+San Nicola da Crissa|VV|2|1416
+San Nicola dell'Alto|KR|2|898
+San Nicola la Strada|CE|3|21157
+San Nicolò Gerrei|SU|13|846
+San Nicolò d'Arcidano|OR|13|2811
+San Nicolò di Comelico|BL|19|405
+San Pancrazio Salentino|BR|12|10289
+San Pancrazio|BZ|16|1584
+San Paolo Albanese|PZ|1|306
+San Paolo Bel Sito|NA|3|3422
+San Paolo Solbrito|AT|11|1197
+San Paolo d'Argon|BG|8|5386
+San Paolo di Civitate|FG|12|5935
+San Paolo di Jesi|AN|9|902
+San Paolo|BS|8|4504
+San Pellegrino Terme|BG|8|4950
+San Pier Niceto|ME|14|2911
+San Pier d'Isonzo|GO|5|2019
+San Piero Patti|ME|14|3082
+San Pietro Apostolo|CZ|2|1778
+San Pietro Avellana|IS|10|537
+San Pietro Clarenza|CT|14|7102
+San Pietro Infine|CE|3|949
+San Pietro Mosezzo|NO|11|1996
+San Pietro Mussolino|VI|19|1613
+San Pietro Val Lemina|TO|11|1430
+San Pietro Vernotico|BR|12|13974
+San Pietro Viminario|PD|19|3003
+San Pietro a Maida|CZ|2|4298
+San Pietro al Natisone|UD|5|2223
+San Pietro al Tanagro|SA|3|1737
+San Pietro di Cadore|BL|19|1690
+San Pietro di Caridà|RC|2|1265
+San Pietro di Feletto|TV|19|5355
+San Pietro di Morubio|VR|19|3024
+San Pietro in Amantea|CS|2|534
+San Pietro in Cariano|VR|19|12930
+San Pietro in Casale|BO|4|11736
+San Pietro in Cerro|PC|4|926
+San Pietro in Guarano|CS|2|3649
+San Pietro in Gu|PD|19|4576
+San Pietro in Lama|LE|12|3600
+San Pio delle Camere|AQ|0|631
+San Polo Matese|CB|10|458
+San Polo d'Enza|RE|4|5949
+San Polo dei Cavalieri|RM|6|2984
+San Polo di Piave|TV|19|4929
+San Ponso|TO|11|279
+San Possidonio|MO|4|3621
+San Potito Sannitico|CE|3|2000
+San Potito Ultra|AV|3|1598
+San Prisco|CE|3|11903
+San Procopio|RC|2|539
+San Prospero|MO|4|5841
+San Quirico d'Orcia|SI|15|2680
+San Quirino|PN|5|4274
+San Raffaele Cimena|TO|11|3107
+San Roberto|RC|2|1833
+San Rocco al Porto|LO|8|3464
+San Romano in Garfagnana|LU|15|1459
+San Rufo|SA|3|1729
+San Salvatore Monferrato|AL|11|4449
+San Salvatore Telesino|BN|3|4038
+San Salvatore di Fitalia|ME|14|1378
+San Salvo|CH|0|18848
+San Sebastiano Curone|AL|11|591
+San Sebastiano al Vesuvio|NA|3|9167
+San Sebastiano da Po|TO|11|1909
+San Secondo Parmense|PR|4|5519
+San Secondo di Pinerolo|TO|11|3608
+San Severino Lucano|PZ|1|1667
+San Severino Marche|MC|9|13018
+San Severo|FG|12|54906
+San Siro|CO|8|1758
+San Sossio Baronia|AV|3|1697
+San Sostene|CZ|2|1311
+San Sosti|CS|2|2200
+San Sperate|SU|13|7972
+San Stino di Livenza|VE|19|13042
+San Tammaro|CE|3|5064
+San Teodoro|ME|14|1421
+San Teodoro|SS|13|4540
+San Tomaso Agordino|BL|19|683
+San Valentino Torio|SA|3|10439
+San Valentino in Abruzzo Citeriore|PE|0|1930
+San Venanzo|TR|17|2311
+San Vendemiano|TV|19|10080
+San Vero Milis|OR|13|2526
+San Vincenzo La Costa|CS|2|2158
+San Vincenzo Valle Roveto|AQ|0|2433
+San Vincenzo|LI|15|7023
+San Vitaliano|NA|3|6220
+San Vito Chietino|CH|0|5226
+San Vito Lo Capo|TP|14|4415
+San Vito Romano|RM|6|3366
+San Vito al Tagliamento|PN|5|15011
+San Vito al Torre|UD|5|1333
+San Vito dei Normanni|BR|12|19620
+San Vito di Cadore|BL|19|1813
+San Vito di Fagagna|UD|5|1682
+San Vito di Leguzzano|VI|19|3584
+San Vito sullo Ionio|CZ|2|1830
+San Vito|SU|13|3822
+San Vittore Olona|MI|8|8254
+San Vittore del Lazio|FR|6|2679
+San Zeno Naviglio|BS|8|4601
+San Zeno di Montagna|VR|19|1367
+San Zenone al Lambro|MI|8|4186
+San Zenone al Po|PV|8|598
+San Zenone degli Ezzelini|TV|19|7391
+Sanarica|LE|12|1503
+Sandigliano|BI|11|2762
+Sandrigo|VI|19|8392
+Sanfront|CN|11|2530
+Sanfrè|CN|11|2901
+Sangano|TO|11|3807
+Sangiano|VA|8|1536
+Sangineto|CS|2|1337
+Sanguinetto|VR|19|4140
+Sanluri|SU|13|8460
+Sannazzaro de' Burgondi|PV|8|5644
+Sannicandro di Bari|BA|12|9713
+Sannicola|LE|12|5902
+Sanremo|IM|7|54137
+Sansepolcro|AR|15|16108
+Sant'Agapito|IS|10|1387
+Sant'Agata Bolognese|BO|4|7140
+Sant'Agata Feltria|RN|4|2280
+Sant'Agata Fossili|AL|11|441
+Sant'Agata de' Goti|BN|3|11310
+Sant'Agata del Bianco|RC|2|679
+Sant'Agata di Esaro|CS|2|1990
+Sant'Agata di Militello|ME|14|12803
+Sant'Agata di Puglia|FG|12|2096
+Sant'Agata li Battiati|CT|14|9829
+Sant'Agata sul Santerno|RA|4|2822
+Sant'Agnello|NA|3|9029
+Sant'Albano Stura|CN|11|2380
+Sant'Alessio Siculo|ME|14|1497
+Sant'Alessio con Vialone|PV|8|840
+Sant'Alessio in Aspromonte|RC|2|323
+Sant'Alfio|CT|14|1631
+Sant'Ambrogio di Torino|TO|11|4753
+Sant'Ambrogio di Valpolicella|VR|19|11422
+Sant'Ambrogio sul Garigliano|FR|6|994
+Sant'Anastasia|NA|3|27296
+Sant'Anatolia di Narco|PG|17|558
+Sant'Andrea Apostolo dello Ionio|CZ|2|2072
+Sant'Andrea Frius|SU|13|1834
+Sant'Andrea del Garigliano|FR|6|1566
+Sant'Andrea di Conza|AV|3|1662
+Sant'Angelo Le Fratte|PZ|1|1457
+Sant'Angelo Limosano|CB|10|348
+Sant'Angelo Lodigiano|LO|8|12665
+Sant'Angelo Lomellina|PV|8|864
+Sant'Angelo Muxaro|AG|14|1471
+Sant'Angelo Romano|RM|6|4488
+Sant'Angelo a Cupolo|BN|3|4264
+Sant'Angelo a Fasanella|SA|3|718
+Sant'Angelo a Scala|AV|3|755
+Sant'Angelo all'Esca|AV|3|836
+Sant'Angelo d'Alife|CE|3|2276
+Sant'Angelo dei Lombardi|AV|3|4304
+Sant'Angelo del Pesco|IS|10|368
+Sant'Angelo di Brolo|ME|14|3297
+Sant'Angelo di Piove di Sacco|PD|19|7211
+Sant'Angelo in Pontano|MC|9|1483
+Sant'Angelo in Vado|PU|9|4107
+Sant'Anna Arresi|SU|13|2712
+Sant'Anna d'Alfaedo|VR|19|2564
+Sant'Antimo|NA|3|34107
+Sant'Antioco|SU|13|11496
+Sant'Antonino di Susa|TO|11|4333
+Sant'Antonio Abate|NA|3|19546
+Sant'Antonio di Gallura|SS|13|1619
+Sant'Apollinare|FR|6|1931
+Sant'Arcangelo Trimonte|BN|3|641
+Sant'Arcangelo|PZ|1|6506
+Sant'Arpino|CE|3|14076
+Sant'Arsenio|SA|3|2747
+Sant'Egidio alla Vibrata|TE|0|9668
+Sant'Egidio del Monte Albino|SA|3|8715
+Sant'Elena Sannita|IS|10|260
+Sant'Elena|PD|19|2430
+Sant'Elia Fiumerapido|FR|6|6227
+Sant'Elia a Pianisi|CB|10|1910
+Sant'Elpidio a Mare|FM|9|16968
+Sant'Eufemia a Maiella|PE|0|299
+Sant'Eufemia d'Aspromonte|RC|2|4053
+Sant'Eusanio Forconese|AQ|0|418
+Sant'Eusanio del Sangro|CH|0|2453
+Sant'Ilario d'Enza|RE|4|10939
+Sant'Ilario dello Ionio|RC|2|1332
+Sant'Ippolito|PU|9|1574
+Sant'Olcese|GE|7|5911
+Sant'Omero|TE|0|5313
+Sant'Omobono Terme|BG|8|3893
+Sant'Onofrio|VV|2|3148
+Sant'Oreste|RM|6|3702
+Sant'Orsola Terme|TN|16|1073
+Sant'Urbano|PD|19|2162
+Santa Brigida|BG|8|597
+Santa Caterina Albanese|CS|2|1244
+Santa Caterina Villarmosa|CL|14|5727
+Santa Caterina dello Ionio|CZ|2|2142
+Santa Cesarea Terme|LE|12|3032
+Santa Cristina Gela|PA|14|925
+Santa Cristina Valgardena|BZ|16|1871
+Santa Cristina d'Aspromonte|RC|2|1017
+Santa Cristina e Bissone|PV|8|2028
+Santa Croce Camerina|RG|14|9452
+Santa Croce del Sannio|BN|3|985
+Santa Croce di Magliano|CB|10|4692
+Santa Croce sull'Arno|PI|15|14061
+Santa Domenica Talao|CS|2|1272
+Santa Domenica Vittoria|ME|14|1067
+Santa Elisabetta|AG|14|2608
+Santa Fiora|GR|15|2702
+Santa Flavia|PA|14|10751
+Santa Giuletta|PV|8|1685
+Santa Giusta|OR|13|4811
+Santa Giustina in Colle|PD|19|7131
+Santa Giustina|BL|19|6767
+Santa Luce|PI|15|1737
+Santa Lucia del Mela|ME|14|4744
+Santa Lucia di Piave|TV|19|9081
+Santa Lucia di Serino|AV|3|1446
+Santa Margherita Ligure|GE|7|9709
+Santa Margherita di Belice|AG|14|6544
+Santa Margherita di Staffora|PV|8|513
+Santa Maria Capua Vetere|CE|3|32503
+Santa Maria Coghinas|SS|13|1430
+Santa Maria Hoè|LC|8|2207
+Santa Maria Imbaro|CH|0|1830
+Santa Maria Maggiore|VB|11|1264
+Santa Maria Nuova|AN|9|4199
+Santa Maria a Monte|PI|15|12847
+Santa Maria a Vico|CE|3|14134
+Santa Maria del Cedro|CS|2|4897
+Santa Maria del Molise|IS|10|635
+Santa Maria della Versa|PV|8|2476
+Santa Maria di Licodia|CT|14|7322
+Santa Maria di Sala|VE|19|17295
+Santa Maria la Carità|NA|3|11726
+Santa Maria la Fossa|CE|3|2682
+Santa Maria la Longa|UD|5|2417
+Santa Marina Salina|ME|14|892
+Santa Marina|SA|3|3166
+Santa Marinella|RM|6|17403
+Santa Ninfa|TP|14|5095
+Santa Paolina|AV|3|1366
+Santa Severina|KR|2|2262
+Santa Sofia d'Epiro|CS|2|2748
+Santa Sofia|FC|4|4193
+Santa Teresa Gallura|SS|13|5018
+Santa Teresa di Riva|ME|14|9240
+Santa Venerina|CT|14|8351
+Santa Vittoria d'Alba|CN|11|2748
+Santa Vittoria in Matenano|FM|9|1422
+Santadi|SU|13|3570
+Santarcangelo di Romagna|RN|4|20839
+Sante Marie|AQ|0|1208
+Santena|TO|11|10738
+Santeramo in Colle|BA|12|26770
+Santhià|VC|11|8825
+Santi Cosma e Damiano|LT|6|6882
+Santo Stefano Belbo|CN|11|4255
+Santo Stefano Lodigiano|LO|8|1902
+Santo Stefano Quisquina|AG|14|4897
+Santo Stefano Roero|CN|11|1407
+Santo Stefano Ticino|MI|8|4801
+Santo Stefano al Mare|IM|7|2239
+Santo Stefano d'Aveto|GE|7|1217
+Santo Stefano del Sole|AV|3|2189
+Santo Stefano di Cadore|BL|19|2663
+Santo Stefano di Camastra|ME|14|4674
+Santo Stefano di Magra|SP|7|8790
+Santo Stefano di Rogliano|CS|2|1640
+Santo Stefano di Sessanio|AQ|0|111
+Santo Stefano in Aspromonte|RC|2|1247
+Santomenna|SA|3|473
+Santopadre|FR|6|1410
+Santorso|VI|19|5746
+Santu Lussurgiu|OR|13|2440
+Sanza|SA|3|2697
+Sanzeno|TN|16|928
+Saonara|PD|19|10043
+Saponara|ME|14|4078
+Sappada|UD|5|1306
+Sapri|SA|3|6809
+Saracena|CS|2|3964
+Saracinesco|RM|6|184
+Sarcedo|VI|19|5303
+Sarconi|PZ|1|1362
+Sardara|SU|13|4168
+Sardigliano|AL|11|452
+Sarego|VI|19|6641
+Sarentino|BZ|16|6890
+Sarezzano|AL|11|1193
+Sarezzo|BS|8|13469
+Sarmato|PC|4|2919
+Sarmede|TV|19|3174
+Sarnano|MC|9|3367
+Sarnico|BG|8|6390
+Sarnonico|TN|16|749
+Sarno|SA|3|31030
+Saronno|VA|8|38598
+Sarre|AO|18|4857
+Sarroch|CA|13|5198
+Sarsina|FC|4|3602
+Sarteano|SI|15|4741
+Sartirana Lomellina|PV|8|1760
+Sarule|NU|13|1770
+Sarzana|SP|7|21829
+Sassano|SA|3|4995
+Sassari|SS|13|123782
+Sassello|SV|7|1882
+Sassetta|LI|15|533
+Sassinoro|BN|3|659
+Sasso Marconi|BO|4|14545
+Sasso di Castalda|PZ|1|831
+Sassocorvaro Auditore|PU|9|5080
+Sassofeltrio|PU|9|1445
+Sassoferrato|AN|9|7532
+Sassuolo|MO|4|39885
+Satriano di Lucania|PZ|1|2406
+Satriano|CZ|2|3314
+Sauris|UD|5|419
+Sauze d'Oulx|TO|11|1111
+Sauze di Cesana|TO|11|219
+Sava|TA|12|16501
+Savelli|KR|2|1321
+Saviano|NA|3|15488
+Savigliano|CN|11|20935
+Savignano Irpino|AV|3|1163
+Savignano sul Panaro|MO|4|9276
+Savignano sul Rubicone|FC|4|17521
+Savignone|GE|7|3226
+Saviore dell'Adamello|BS|8|992
+Savoca|ME|14|1766
+Savogna d'Isonzo|GO|5|1727
+Savogna|UD|5|482
+Savoia di Lucania|PZ|1|1148
+Savona|SV|7|60661
+Scafati|SA|3|50013
+Scafa|PE|0|3836
+Scagnello|CN|11|207
+Scala Coeli|CS|2|1141
+Scala|SA|3|1518
+Scaldasole|PV|8|967
+Scalea|CS|2|10152
+Scalenghe|TO|11|3303
+Scaletta Zanclea|ME|14|2249
+Scampitella|AV|3|1344
+Scandale|KR|2|3326
+Scandiano|RE|4|24792
+Scandicci|FI|15|49765
+Scandolara Ravara|CR|8|1466
+Scandolara Ripa d'Oglio|CR|8|623
+Scandriglia|RI|6|2934
+Scanno|AQ|0|1948
+Scano di Montiferro|OR|13|1580
+Scansano|GR|15|4534
+Scanzano Jonico|MT|1|7171
+Scanzorosciate|BG|8|9835
+Scapoli|IS|10|758
+Scarlino|GR|15|3699
+Scarmagno|TO|11|812
+Scarnafigi|CN|11|2094
+Scarperia e San Piero|FI|15|11968
+Scena|BZ|16|2838
+Scerni|CH|0|3399
+Scheggia e Pascelupo|PG|17|1442
+Scheggino|PG|17|481
+Schiavi di Abruzzo|CH|0|931
+Schiavon|VI|19|2600
+Schignano|CO|8|874
+Schilpario|BG|8|1250
+Schio|VI|19|39131
+Schivenoglia|MN|8|1240
+Sciacca|AG|14|40899
+Sciara|PA|14|2787
+Scicli|RG|14|25922
+Scido|RC|2|976
+Scigliano|CS|2|1308
+Scillato|PA|14|627
+Scilla|RC|2|5115
+Sciolze|TO|11|1513
+Scisciano|NA|3|5775
+Sclafani Bagni|PA|14|450
+Scontrone|AQ|0|590
+Scopa|VC|11|391
+Scopello|VC|11|402
+Scoppito|AQ|0|3285
+Scordia|CT|14|17185
+Scorrano|LE|12|6975
+Scorzè|VE|19|18904
+Scurcola Marsicana|AQ|0|2762
+Scurelle|TN|16|1401
+Scurzolengo|AT|11|596
+Seborga|IM|7|323
+Secinaro|AQ|0|383
+Seclì|LE|12|1923
+Secugnago|LO|8|1984
+Sedegliano|UD|5|3937
+Sedico|BL|19|9906
+Sedilo|OR|13|2216
+Sedini|SS|13|1378
+Sedriano|MI|8|11270
+Sedrina|BG|8|2507
+Sefro|MC|9|431
+Segariu|SU|13|1277
+Seggiano|GR|15|1004
+Segni|RM|6|9101
+Segonzano|TN|16|1531
+Segrate|MI|8|33519
+Segusino|TV|19|1941
+Selargius|CA|13|28684
+Selci|RI|6|1106
+Selegas|SU|13|1433
+Sella Giudicarie|TN|16|2918
+Sellano|PG|17|1140
+Sellero|BS|8|1506
+Sellia Marina|CZ|2|6987
+Sellia|CZ|2|511
+Selva dei Molini|BZ|16|1473
+Selva di Cadore|BL|19|517
+Selva di Progno|VR|19|934
+Selva di Val Gardena|BZ|16|2660
+Selvazzano Dentro|PD|19|22145
+Selvino|BG|8|1991
+Semestene|SS|13|171
+Semiana|PV|8|257
+Seminara|RC|2|2820
+Semproniano|GR|15|1144
+Senago|MI|8|20914
+Senale-San Felice|BZ|16|782
+Senales|BZ|16|1314
+Seneghe|OR|13|1847
+Senerchia|AV|3|1014
+Senigallia|AN|9|44361
+Seniga|BS|8|1581
+Senise|PZ|1|7127
+Senis|OR|13|479
+Senna Comasco|CO|8|3171
+Senna Lodigiana|LO|8|1997
+Sennariolo|OR|13|183
+Sennori|SS|13|7375
+Senorbì|SU|13|4781
+Sepino|CB|10|1985
+Sequals|PN|5|2221
+Seravezza|LU|15|13238
+Serdiana|SU|13|2620
+Seregno|MB|8|43001
+Seren del Grappa|BL|19|2557
+Sergnano|CR|8|3631
+Seriate|BG|8|24336
+Serina|BG|8|2165
+Serino|AV|3|7129
+Serle|BS|8|3092
+Sermide e Felonica|MN|8|7726
+Sermoneta|LT|6|9129
+Sernaglia della Battaglia|TV|19|6325
+Sernio|SO|8|500
+Serole|AT|11|142
+Serra Riccò|GE|7|7931
+Serra San Bruno|VV|2|6850
+Serra San Quirico|AN|9|2967
+Serra Sant'Abbondio|PU|9|1099
+Serra d'Aiello|CS|2|549
+Serra de' Conti|AN|9|3722
+Serracapriola|FG|12|4069
+Serradifalco|CL|14|6265
+Serralunga d'Alba|CN|11|524
+Serralunga di Crea|AL|11|579
+Serramanna|SU|13|9259
+Serramazzoni|MO|4|8014
+Serramezzana|SA|3|347
+Serramonacesca|PE|0|582
+Serrapetrona|MC|9|1008
+Serrara Fontana|NA|3|3164
+Serrastretta|CZ|2|3249
+Serrata|RC|2|914
+Serravalle Langhe|CN|11|323
+Serravalle Pistoiese|PT|15|11517
+Serravalle Scrivia|AL|11|6322
+Serravalle Sesia|VC|11|5141
+Serravalle a Po|MN|8|1593
+Serravalle di Chienti|MC|9|1085
+Serrenti|SU|13|5028
+Serre|SA|3|3956
+Serri|SU|13|676
+Serrone|FR|6|3069
+Sersale|CZ|2|4767
+Servigliano|FM|9|2347
+Sessa Aurunca|CE|3|22216
+Sessa Cilento|SA|3|1366
+Sessame|AT|11|284
+Sessano del Molise|IS|10|744
+Sesta Godano|SP|7|1452
+Sestino|AR|15|1421
+Sesto Calende|VA|8|10819
+Sesto Campano|IS|10|2331
+Sesto Fiorentino|FI|15|47742
+Sesto San Giovanni|MI|8|76514
+Sesto al Reghena|PN|5|6319
+Sesto ed Uniti|CR|8|3075
+Sestola|MO|4|2602
+Sesto|BZ|16|1937
+Sestri Levante|GE|7|18172
+Sestriere|TO|11|838
+Sestu|CA|13|19893
+Settala|MI|8|7328
+Settefrati|FR|6|792
+Settime|AT|11|581
+Settimo Milanese|MI|8|19148
+Settimo Rottaro|TO|11|503
+Settimo San Pietro|CA|13|6532
+Settimo Torinese|TO|11|46873
+Settimo Vittone|TO|11|1543
+Settingiano|CZ|2|2955
+Setzu|SU|13|144
+Seui|SU|13|1361
+Seulo|SU|13|897
+Seveso|MB|8|22733
+Sezzadio|AL|11|1294
+Sezze|LT|6|24114
+Sfruz|TN|16|323
+Sgonico|TS|5|2077
+Sgurgola|FR|6|2623
+Siamaggiore|OR|13|970
+Siamanna|OR|13|824
+Siano|SA|3|10074
+Siapiccia|OR|13|370
+Sicignano degli Alburni|SA|3|3419
+Siculiana|AG|14|4632
+Siddi|SU|13|696
+Siderno|RC|2|16879
+Siena|SI|15|52839
+Sigillo|PG|17|2468
+Signa|FI|15|17451
+Silandro|BZ|16|5947
+Silanus|NU|13|2200
+Silea|TV|19|9923
+Siligo|SS|13|912
+Siliqua|SU|13|3997
+Silius|SU|13|1271
+Sillano Giuncugnano|LU|15|1150
+Sillavengo|NO|11|595
+Silvano Pietra|PV|8|680
+Silvano d'Orba|AL|11|2056
+Silvi|TE|0|15401
+Simala|OR|13|357
+Simaxis|OR|13|2309
+Simbario|VV|2|956
+Simeri Crichi|CZ|2|4475
+Sinagra|ME|14|2760
+Sinalunga|SI|15|12476
+Sindia|NU|13|1811
+Sinio|CN|11|516
+Siniscola|NU|13|11469
+Sini|OR|13|515
+Sinnai|CA|13|16730
+Sinopoli|RC|2|2154
+Siracusa|SR|14|118385
+Sirignano|AV|3|2878
+Siris|OR|13|224
+Sirmione|BS|8|7438
+Sirolo|AN|9|3856
+Sirone|LC|8|2391
+Sirtori|LC|8|2920
+Sissa Trecasali|PR|4|7991
+Siurgus Donigala|SU|13|2080
+Siziano|PV|8|5807
+Sizzano|NO|11|1446
+Sluderno|BZ|16|1832
+Smerillo|FM|9|389
+Soave|VR|19|6908
+Socchieve|UD|5|941
+Soddì|OR|13|116
+Sogliano Cavour|LE|12|4065
+Sogliano al Rubicone|FC|4|3251
+Soglio|AT|11|160
+Soiano del Lago|BS|8|1785
+Solagna|VI|19|1895
+Solarino|SR|14|7853
+Solarolo Rainerio|CR|8|1007
+Solarolo|RA|4|4489
+Solaro|MI|8|13890
+Solarussa|OR|13|2467
+Solbiate Arno|VA|8|4274
+Solbiate Olona|VA|8|5579
+Solbiate con Cagno|CO|8|4588
+Soldano|IM|7|985
+Soleminis|SU|13|1858
+Solero|AL|11|1660
+Solesino|PD|19|7180
+Soleto|LE|12|5542
+Solferino|MN|8|2531
+Soliera|MO|4|15061
+Solignano|PR|4|1809
+Solofra|AV|3|12419
+Solonghello|AL|11|221
+Solopaca|BN|3|3956
+Solto Collina|BG|8|1735
+Solza|BG|8|1961
+Somaglia|LO|8|3661
+Somano|CN|11|361
+Somma Lombardo|VA|8|16905
+Somma Vesuviana|NA|3|34592
+Sommacampagna|VR|19|14615
+Sommariva Perno|CN|11|2828
+Sommariva del Bosco|CN|11|6394
+Sommatino|CL|14|7267
+Sommo|PV|8|1146
+Sona|VR|19|17030
+Soncino|CR|8|7699
+Sondalo|SO|8|4237
+Sondrio|SO|8|21642
+Songavazzo|BG|8|702
+Sonico|BS|8|1270
+Sonnino|LT|6|7279
+Soraga di Fassa|TN|16|736
+Soragna|PR|4|4872
+Sorano|GR|15|3596
+Sora|FR|6|26247
+Sorbo San Basile|CZ|2|827
+Sorbo Serpico|AV|3|594
+Sorbolo Mezzani|PR|4|12984
+Sordevolo|BI|11|1330
+Sordio|LO|8|3149
+Soresina|CR|8|8995
+Sorgono|NU|13|1753
+Sorgà|VR|19|3112
+Sorianello|VV|2|1210
+Soriano Calabro|VV|2|2472
+Soriano nel Cimino|VT|6|8544
+Sorico|CO|8|1234
+Sorisole|BG|8|9097
+Soriso|NO|11|781
+Sori|GE|7|4404
+Sormano|CO|8|633
+Sorradile|OR|13|417
+Sorrento|NA|3|16563
+Sorso|SS|13|14300
+Sortino|SR|14|8907
+Sospirolo|BL|19|3213
+Sospiro|CR|8|3236
+Sossano|VI|19|4401
+Sostegno|BI|11|751
+Sotto il Monte Giovanni XXIII|BG|8|4291
+Soverato|CZ|2|8841
+Sovere|BG|8|5509
+Soveria Mannelli|CZ|2|3137
+Soveria Simeri|CZ|2|1643
+Soverzene|BL|19|418
+Sover|TN|16|882
+Sovicille|SI|15|9935
+Sovico|MB|8|8069
+Sovizzo|VI|19|7034
+Sovramonte|BL|19|1514
+Sozzago|NO|11|1055
+Spadafora|ME|14|5091
+Spadola|VV|2|858
+Sparanise|CE|3|7509
+Sparone|TO|11|1085
+Specchia|LE|12|4807
+Spello|PG|17|8631
+Sperlinga|EN|14|833
+Sperlonga|LT|6|3334
+Sperone|AV|3|3655
+Spessa|PV|8|602
+Spezzano Albanese|CS|2|7157
+Spezzano della Sila|CS|2|4490
+Spiazzo|TN|16|1315
+Spigno Monferrato|AL|11|1126
+Spigno Saturnia|LT|6|2903
+Spilamberto|MO|4|12130
+Spilimbergo|PN|5|11902
+Spilinga|VV|2|1470
+Spinadesco|CR|8|1575
+Spinazzola|BT|12|6755
+Spinea|VE|19|26862
+Spineda|CR|8|633
+Spinete|CB|10|1373
+Spineto Scrivia|AL|11|332
+Spinetoli|AP|9|7108
+Spino d'Adda|CR|8|6851
+Spinone al Lago|BG|8|1038
+Spinoso|PZ|1|1555
+Spirano|BG|8|5639
+Spoleto|PG|17|38429
+Spoltore|PE|0|18566
+Spongano|LE|12|3742
+Spormaggiore|TN|16|1259
+Sporminore|TN|16|714
+Spotorno|SV|7|3886
+Spresiano|TV|19|11659
+Spriana|SO|8|101
+Squillace|CZ|2|3400
+Squinzano|LE|12|14482
+Staffolo|AN|9|2290
+Stagno Lombardo|CR|8|1570
+Staiti|RC|2|279
+Stalettì|CZ|2|2443
+Stanghella|PD|19|4331
+Staranzano|GO|5|7199
+Statte|TA|12|14194
+Stazzano|AL|11|2425
+Stazzema|LU|15|3318
+Stazzona|CO|8|634
+Stefanaconi|VV|2|2526
+Stella Cilento|SA|3|774
+Stellanello|SV|7|858
+Stella|SV|7|3066
+Stelvio|BZ|16|1190
+Stenico|TN|16|1137
+Sternatia|LE|12|2426
+Stezzano|BG|8|12623
+Stienta|RO|19|3329
+Stigliano|MT|1|4685
+Stignano|RC|2|1340
+Stilo|RC|2|2687
+Stimigliano|RI|6|2241
+Stintino|SS|13|1501
+Stio|SA|3|942
+Stornara|FG|12|5306
+Stornarella|FG|12|5022
+Storo|TN|16|4655
+Stradella|PV|8|11639
+Strambinello|TO|11|264
+Strambino|TO|11|6336
+Strangolagalli|FR|6|2501
+Stra|VE|19|7566
+Stregna|UD|5|398
+Strembo|TN|16|531
+Stresa|VB|11|4816
+Strevi|AL|11|2039
+Striano|NA|3|8204
+Strona|BI|11|1157
+Stroncone|TR|17|4924
+Strongoli|KR|2|6486
+Stroppiana|VC|11|1258
+Stroppo|CN|11|107
+Strozza|BG|8|1066
+Sturno|AV|3|3139
+Suardi|PV|8|651
+Subbiano|AR|15|6299
+Subiaco|RM|6|9066
+Succivo|CE|3|8148
+Sueglio|LC|8|147
+Suelli|SU|13|1135
+Suello|LC|8|1686
+Suisio|BG|8|3873
+Sulbiate|MB|8|4067
+Sulmona|AQ|0|24275
+Sulzano|BS|8|1892
+Sumirago|VA|8|6254
+Summonte|AV|3|1613
+Suni|OR|13|1130
+Suno|NO|11|2808
+Supersano|LE|12|4509
+Supino|FR|6|4893
+Surano|LE|12|1698
+Surbo|LE|12|14849
+Susa|TO|11|6629
+Susegana|TV|19|11702
+Sustinente|MN|8|2240
+Sutera|CL|14|1436
+Sutrio|UD|5|1371
+Sutri|VT|6|6552
+Suvereto|LI|15|3142
+Suzzara|MN|8|20545
+Taceno|LC|8|541
+Tadasuni|OR|13|184
+Taggia|IM|7|14032
+Tagliacozzo|AQ|0|6939
+Taglio di Po|RO|19|8495
+Tagliolo Monferrato|AL|11|1606
+Taibon Agordino|BL|19|1788
+Taino|VA|8|3762
+Taipana|UD|5|679
+Talamello|RN|4|1060
+Talamona|SO|8|4768
+Talana|NU|13|1069
+Taleggio|BG|8|603
+Talla|AR|15|1130
+Talmassons|UD|5|4144
+Tambre|BL|19|1425
+Taormina|ME|14|11084
+Tarano|RI|6|1431
+Taranta Peligna|CH|0|399
+Tarantasca|CN|11|2009
+Taranto|TA|12|200154
+Tarcento|UD|5|9095
+Tarquinia|VT|6|16016
+Tarsia|CS|2|2139
+Tartano|SO|8|190
+Tarvisio|UD|5|4577
+Tarzo|TV|19|4583
+Tassarolo|AL|11|636
+Taurano|AV|3|1600
+Taurasi|AV|3|2444
+Taurianova|RC|2|15310
+Taurisano|LE|12|12643
+Tavagnacco|UD|5|14262
+Tavagnasco|TO|11|813
+Tavazzano con Villavesco|LO|8|6099
+Tavenna|CB|10|815
+Taverna|CZ|2|2705
+Tavernerio|CO|8|5705
+Tavernola Bergamasca|BG|8|2140
+Tavernole sul Mella|BS|8|1359
+Taviano|LE|12|12492
+Tavigliano|BI|11|960
+Tavoleto|PU|9|894
+Tavullia|PU|9|7866
+Teana|PZ|1|645
+Teano|CE|3|12587
+Teggiano|SA|3|8182
+Teglio Veneto|VE|19|2325
+Teglio|SO|8|4654
+Telese Terme|BN|3|6964
+Telgate|BG|8|4857
+Telti|SS|13|2222
+Telve di Sopra|TN|16|617
+Telve|TN|16|1995
+Tempio Pausania|SS|13|13946
+Temù|BS|8|1083
+Tenna|TN|16|955
+Tenno|TN|16|1967
+Teolo|PD|19|8866
+Teora|AV|3|1543
+Teramo|TE|0|54294
+Terdobbiate|NO|11|500
+Terelle|FR|6|460
+Terento|BZ|16|1733
+Terenzo|PR|4|1195
+Tergu|SS|13|614
+Terlano|BZ|16|4139
+Terlizzi|BA|12|26986
+Terme Vigliatore|ME|14|7213
+Termeno sulla strada del vino|BZ|16|3305
+Termini Imerese|PA|14|26201
+Termoli|CB|10|32793
+Ternate|VA|8|2474
+Ternengo|BI|11|298
+Terni|TR|17|109193
+Terno d'Isola|BG|8|7665
+Terracina|LT|6|44233
+Terragnolo|TN|16|755
+Terralba|OR|13|10440
+Terranova Sappo Minulio|RC|2|549
+Terranova da Sibari|CS|2|4999
+Terranova dei Passerini|LO|8|906
+Terranova di Pollino|PZ|1|1324
+Terranuova Bracciolini|AR|15|12302
+Terrasini|PA|14|11985
+Terrassa Padovana|PD|19|2625
+Terravecchia|CS|2|1019
+Terrazzo|VR|19|2290
+Terre Roveresche|PU|9|5624
+Terre d'Adige|TN|16|3011
+Terre del Reno|FE|4|10571
+Terricciola|PI|15|4511
+Terruggia|AL|11|901
+Tertenia|NU|13|3815
+Terzigno|NA|3|17367
+Terzo d'Aquileia|UD|5|2881
+Terzolas|TN|16|606
+Terzorio|IM|7|232
+Terzo|AL|11|907
+Tesero|TN|16|2868
+Tesimo|BZ|16|1854
+Tessennano|VT|6|350
+Testico|SV|7|212
+Teti|NU|13|690
+Teulada|SU|13|3773
+Teverola|CE|3|13610
+Tezze sul Brenta|VI|19|12600
+Thiene|VI|19|23254
+Thiesi|SS|13|3005
+Tiana|NU|13|521
+Ticengo|CR|8|448
+Ticineto|AL|11|1424
+Tiggiano|LE|12|2931
+Tiglieto|GE|7|580
+Tigliole|AT|11|1734
+Tignale|BS|8|1298
+Tinnura|OR|13|268
+Tione degli Abruzzi|AQ|0|326
+Tione di Trento|TN|16|3608
+Tirano|SO|8|9073
+Tires|BZ|16|967
+Tiriolo|CZ|2|3897
+Tirolo|BZ|16|2450
+Tissi|SS|13|2289
+Tito|PZ|1|7172
+Tivoli|RM|6|52910
+Tizzano Val Parma|PR|4|2113
+Toano|RE|4|4458
+Tocco Caudio|BN|3|1543
+Tocco da Casauria|PE|0|2721
+Toceno|VB|11|771
+Todi|PG|17|16900
+Toffia|RI|6|1002
+Toirano|SV|7|2669
+Tolentino|MC|9|20336
+Tolfa|RM|6|5147
+Tollegno|BI|11|2645
+Tollo|CH|0|4071
+Tolmezzo|UD|5|10570
+Tolve|PZ|1|3361
+Tombolo|PD|19|8227
+Tonara|NU|13|2116
+Tonco|AT|11|899
+Tonengo|AT|11|197
+Tonezza del Cimone|VI|19|577
+Ton|TN|16|1319
+Tora e Piccilli|CE|3|947
+Torano Castello|CS|2|4573
+Torano Nuovo|TE|0|1658
+Torbole Casaglia|BS|8|6370
+Torcegno|TN|16|697
+Torchiara|SA|3|1803
+Torchiarolo|BR|12|5461
+Torella dei Lombardi|AV|3|2225
+Torella del Sannio|CB|10|794
+Torgiano|PG|17|6520
+Torgnon|AO|18|517
+Torino di Sangro|CH|0|3041
+Torino|TO|11|872367
+Toritto|BA|12|8551
+Torlino Vimercati|CR|8|449
+Tornaco|NO|11|876
+Tornareccio|CH|0|1932
+Tornata|CR|8|491
+Tornimparte|AQ|0|3096
+Tornolo|PR|4|1102
+Torno|CO|8|1203
+Toro|CB|10|1450
+Torpè|NU|13|2891
+Torraca|SA|3|1267
+Torralba|SS|13|998
+Torrazza Coste|PV|8|1693
+Torrazza Piemonte|TO|11|2816
+Torrazzo|BI|11|224
+Torre Annunziata|NA|3|43521
+Torre Beretti e Castellaro|PV|8|588
+Torre Boldone|BG|8|8333
+Torre Bormida|CN|11|211
+Torre Cajetani|FR|6|1388
+Torre Canavese|TO|11|589
+Torre Le Nocelle|AV|3|1360
+Torre Mondovì|CN|11|494
+Torre Orsaia|SA|3|2185
+Torre Pallavicina|BG|8|1114
+Torre Pellice|TO|11|4573
+Torre San Giorgio|CN|11|709
+Torre San Patrizio|FM|9|2078
+Torre Santa Susanna|BR|12|10703
+Torre d'Arese|PV|8|977
+Torre d'Isola|PV|8|2395
+Torre de' Busi|BG|8|2007
+Torre de' Negri|PV|8|347
+Torre de' Passeri|PE|0|3174
+Torre de' Picenardi|CR|8|2249
+Torre de' Roveri|BG|8|2310
+Torre del Greco|NA|3|85922
+Torre di Mosto|VE|19|4739
+Torre di Ruggiero|CZ|2|1131
+Torre di Santa Maria|SO|8|824
+Torreano|UD|5|2213
+Torrebelvicino|VI|19|5989
+Torrebruna|CH|0|924
+Torrecuso|BN|3|3439
+Torreglia|PD|19|6206
+Torregrotta|ME|14|7426
+Torremaggiore|FG|12|17365
+Torrenova|ME|14|4240
+Torresina|CN|11|65
+Torretta|PA|14|4141
+Torrevecchia Pia|PV|8|3427
+Torrevecchia Teatina|CH|0|4092
+Torri del Benaco|VR|19|2802
+Torri di Quartesolo|VI|19|11755
+Torri in Sabina|RI|6|1249
+Torricella Peligna|CH|0|1391
+Torricella Sicura|TE|0|2670
+Torricella Verzate|PV|8|837
+Torricella del Pizzo|CR|8|678
+Torricella in Sabina|RI|6|1405
+Torricella|TA|12|4233
+Torrice|FR|6|4608
+Torriglia|GE|7|2392
+Torrile|PR|4|7458
+Torrioni|AV|3|578
+Torrita Tiberina|RM|6|1071
+Torrita di Siena|SI|15|7357
+Tortolì|NU|13|10743
+Tortona|AL|11|25986
+Tortora|CS|2|5997
+Tortorella|SA|3|563
+Tortoreto|TE|0|10442
+Tortorici|ME|14|6732
+Torviscosa|UD|5|2969
+Toscolano-Maderno|BS|8|7994
+Tossicia|TE|0|1418
+Tovo San Giacomo|SV|7|2489
+Tovo di Sant'Agata|SO|8|624
+Trabia|PA|14|10360
+Tradate|VA|8|17729
+Tramatza|OR|13|997
+Trambileno|TN|16|1355
+Tramonti di Sopra|PN|5|358
+Tramonti di Sotto|PN|5|410
+Tramonti|SA|3|4080
+Tramutola|PZ|1|3155
+Trana|TO|11|3881
+Trani|BT|12|55842
+Traona|SO|8|2536
+Trapani|TP|14|69241
+Trappeto|PA|14|3211
+Trarego Viggiona|VB|11|392
+Trasacco|AQ|0|6144
+Trasaghis|UD|5|2298
+Trasquera|VB|11|211
+Tratalias|SU|13|1107
+Travacò Siccomario|PV|8|4361
+Travagliato|BS|8|13447
+Travedona-Monate|VA|8|4022
+Traversella|TO|11|350
+Traversetolo|PR|4|9275
+Travesio|PN|5|1814
+Traves|TO|11|553
+Travo|PC|4|1993
+Tre Ville|TN|16|1396
+Trebaseleghe|PD|19|12579
+Trebisacce|CS|2|8734
+Trecase|NA|3|9118
+Trecastagni|CT|14|10482
+Trecastelli|AN|9|7577
+Trecate|NO|11|19856
+Trecchina|PZ|1|2322
+Trecenta|RO|19|2956
+Tredozio|FC|4|1259
+Treglio|CH|0|1575
+Tregnago|VR|19|4926
+Treia|MC|9|9745
+Treiso|CN|11|820
+Tremestieri Etneo|CT|14|21032
+Tremezzina|CO|8|5078
+Tremosine sul Garda|BS|8|2125
+Trentinara|SA|3|1683
+Trentola Ducenta|CE|3|17797
+Trento|TN|16|114198
+Trenzano|BS|8|5480
+Treppo Grande|UD|5|1741
+Treppo Ligosullo|UD|5|784
+Trepuzzi|LE|12|14277
+Trequanda|SI|15|1339
+Tresana|MS|15|2085
+Trescore Balneario|BG|8|9427
+Trescore Cremasco|CR|8|2882
+Tresignana|FE|4|7364
+Tresivio|SO|8|2002
+Tresnuraghes|OR|13|1215
+Trevenzuolo|VR|19|2731
+Trevi nel Lazio|FR|6|1853
+Trevico|AV|3|1072
+Treviglio|BG|8|28410
+Trevignano Romano|RM|6|5274
+Trevignano|TV|19|10565
+Treville|AL|11|271
+Treviolo|BG|8|10302
+Treviso Bresciano|BS|8|566
+Treviso|TV|19|81014
+Trevi|PG|17|8335
+Trezzano Rosa|MI|8|4861
+Trezzano sul Naviglio|MI|8|20018
+Trezzo Tinella|CN|11|341
+Trezzo sull'Adda|MI|8|11883
+Trezzone|CO|8|237
+Tribano|PD|19|4431
+Tribiano|MI|8|3312
+Tribogna|GE|7|620
+Tricarico|MT|1|5669
+Tricase|LE|12|17665
+Tricerro|VC|11|709
+Tricesimo|UD|5|7609
+Triei|NU|13|1126
+Trieste|TS|5|202123
+Triggiano|BA|12|27007
+Trigolo|CR|8|1760
+Trinitapoli|BT|12|14293
+Trinità d'Agultu e Vignola|SS|13|2155
+Trinità|CN|11|2188
+Trino|VC|11|7437
+Triora|IM|7|374
+Tripi|ME|14|933
+Trisobbio|AL|11|671
+Trissino|VI|19|8620
+Triuggio|MB|8|8546
+Trivento|CB|10|4812
+Trivigliano|FR|6|1693
+Trivignano Udinese|UD|5|1689
+Trivigno|PZ|1|714
+Trivolzio|PV|8|2036
+Trodena nel parco naturale|BZ|16|1021
+Trofarello|TO|11|10911
+Troia|FG|12|7330
+Troina|EN|14|9628
+Tromello|PV|8|3828
+Trontano|VB|11|1702
+Tronzano Lago Maggiore|VA|8|254
+Tronzano Vercellese|VC|11|3558
+Tropea|VV|2|6555
+Trovo|PV|8|1023
+Truccazzano|MI|8|5968
+Tubre|BZ|16|965
+Tufara|CB|10|978
+Tufillo|CH|0|468
+Tufino|NA|3|3785
+Tufo|AV|3|924
+Tuglie|LE|12|5264
+Tuili|SU|13|1062
+Tula|SS|13|1598
+Tuoro sul Trasimeno|PG|17|3850
+Turania|RI|6|245
+Turano Lodigiano|LO|8|1538
+Turate|CO|8|8973
+Turbigo|MI|8|7389
+Turi|BA|12|12748
+Turriaco|GO|5|2780
+Turrivalignani|PE|0|884
+Turri|SU|13|442
+Tursi|MT|1|5151
+Tusa|ME|14|3051
+Tuscania|VT|6|8145
+Ubiale Clanezzo|BG|8|1399
+Uboldo|VA|8|10446
+Ucria|ME|14|1105
+Udine|UD|5|98287
+Ugento|LE|12|12001
+Uggiano la Chiesa|LE|12|4479
+Uggiate-Trevano|CO|8|4451
+Ulassai|NU|13|1517
+Ultimo|BZ|16|2920
+Ulà Tirso|OR|13|580
+Umbertide|PG|17|16481
+Umbriatico|KR|2|929
+Urago d'Oglio|BS|8|3877
+Uras|OR|13|2960
+Urbana|PD|19|2186
+Urbania|PU|9|7077
+Urbe|SV|7|769
+Urbino|PU|9|15501
+Urbisaglia|MC|9|2712
+Urgnano|BG|8|9549
+Uri|SS|13|3016
+Ururi|CB|10|2793
+Urzulei|NU|13|1295
+Uscio|GE|7|2275
+Usellus|OR|13|854
+Usini|SS|13|4321
+Usmate Velate|MB|8|10033
+Ussana|SU|13|4285
+Ussaramanna|SU|13|556
+Ussassai|NU|13|599
+Usseaux|TO|11|185
+Usseglio|TO|11|219
+Ussita|MC|9|420
+Ustica|PA|14|1287
+Uta|CA|13|7859
+Uzzano|PT|15|5690
+Vaccarizzo Albanese|CS|2|1184
+Vacone|RI|6|264
+Vacri|CH|0|1702
+Vadena|BZ|16|1016
+Vado Ligure|SV|7|8232
+Vagli Sotto|LU|15|991
+Vaglia|FI|15|5065
+Vaglio Basilicata|PZ|1|2074
+Vaglio Serra|AT|11|284
+Vaiano Cremasco|CR|8|3869
+Vaiano|PO|15|9821
+Vaie|TO|11|1455
+Vailate|CR|8|4460
+Vairano Patenora|CE|3|6658
+Vajont|PN|5|1715
+Val Brembilla|BG|8|4522
+Val Liona|VI|19|3047
+Val Masino|SO|8|939
+Val Rezzo|CO|8|179
+Val della Torre|TO|11|3812
+Val di Chy|TO|11|1289
+Val di Nizza|PV|8|655
+Val di Vizze|BZ|16|2736
+Val di Zoldo|BL|19|3464
+Valbondione|BG|8|1085
+Valbrembo|BG|8|3886
+Valbrenta|VI|19|5385
+Valbrevenna|GE|7|812
+Valbrona|CO|8|2656
+Valchiusa|TO|11|1106
+Valdagno|VI|19|26575
+Valdaone|TN|16|1220
+Valdaora|BZ|16|3110
+Valdastico|VI|19|1389
+Valdengo|BI|11|2532
+Valderice|TP|14|11951
+Valdidentro|SO|8|4045
+Valdieri|CN|11|924
+Valdilana|BI|11|12067
+Valdina|ME|14|1352
+Valdisotto|SO|8|3533
+Valdobbiadene|TV|19|10690
+Valduggia|VC|11|2117
+Valeggio sul Mincio|VR|19|14300
+Valeggio|PV|8|236
+Valentano|VT|6|2895
+Valenzano|BA|12|17897
+Valenza|AL|11|19671
+Valera Fratta|LO|8|1669
+Valfabbrica|PG|17|3502
+Valfenera|AT|11|2519
+Valfloriana|TN|16|530
+Valfornace|MC|9|1051
+Valfurva|SO|8|2703
+Valganna|VA|8|1584
+Valgioie|TO|11|948
+Valgoglio|BG|8|607
+Valgrana|CN|11|817
+Valgreghentino|LC|8|3410
+Valgrisenche|AO|18|198
+Valguarnera Caropepe|EN|14|8182
+Vallada Agordina|BL|19|514
+Vallanzengo|BI|11|239
+Vallarsa|TN|16|1343
+Vallata|AV|3|2856
+Valle Agricola|CE|3|975
+Valle Aurina|BZ|16|5910
+Valle Cannobina|VB|11|518
+Valle Castellana|TE|0|1029
+Valle Lomellina|PV|8|2153
+Valle Salimbene|PV|8|1537
+Valle San Nicolao|BI|11|1086
+Valle dell'Angelo|SA|3|280
+Valle di Cadore|BL|19|2052
+Valle di Casies|BZ|16|2262
+Valle di Maddaloni|CE|3|2807
+Vallebona|IM|7|1332
+Vallecorsa|FR|6|2800
+Vallecrosia|IM|7|7032
+Valledolmo|PA|14|3747
+Valledoria|SS|13|4091
+Vallefiorita|CZ|2|1849
+Vallefoglia|PU|9|14814
+Vallelaghi|TN|16|4798
+Vallelonga|VV|2|682
+Vallelunga Pratameno|CL|14|3641
+Vallemaio|FR|6|1002
+Vallepietra|RM|6|306
+Vallerano|VT|6|2613
+Vallermosa|SU|13|1944
+Vallerotonda|FR|6|1671
+Vallesaccarda|AV|3|1418
+Valleve|BG|8|136
+Valli del Pasubio|VI|19|3345
+Vallinfreda|RM|6|317
+Vallio Terme|BS|8|1372
+Vallo Torinese|TO|11|785
+Vallo della Lucania|SA|3|8680
+Vallo di Nera|PG|17|401
+Valloriate|CN|11|121
+Valmacca|AL|11|1055
+Valmadrera|LC|8|11612
+Valmontone|RM|6|14975
+Valmorea|CO|8|2656
+Valmozzola|PR|4|567
+Valnegra|BG|8|207
+Valpelline|AO|18|655
+Valperga|TO|11|3163
+Valprato Soana|TO|11|112
+Valsamoggia|BO|4|29427
+Valsavarenche|AO|18|187
+Valsinni|MT|1|1634
+Valsolda|CO|8|1647
+Valstrona|VB|11|1268
+Valtopina|PG|17|1486
+Valtorta|BG|8|292
+Valtournenche|AO|18|2147
+Valvarrone|LC|8|615
+Valvasone Arzene|PN|5|3967
+Valva|SA|3|1712
+Valverde|CT|14|7714
+Valvestino|BS|8|212
+Vandoies|BZ|16|3251
+Vanzaghello|MI|8|5344
+Vanzago|MI|8|8914
+Vanzone con San Carlo|VB|11|435
+Vaprio d'Adda|MI|8|8126
+Vaprio d'Agogna|NO|11|1015
+Varallo Pombia|NO|11|5004
+Varallo|VC|11|7542
+Varano Borghi|VA|8|2418
+Varano de' Melegari|PR|4|2689
+Varapodio|RC|2|2223
+Varazze|SV|7|13461
+Varco Sabino|RI|6|210
+Varedo|MB|8|12773
+Varenna|LC|8|765
+Varese Ligure|SP|7|2103
+Varese|VA|8|79793
+Varisella|TO|11|830
+Varmo|UD|5|2830
+Varna|BZ|16|4253
+Varsi|PR|4|1281
+Varzi|PV|8|3405
+Varzo|VB|11|2106
+Vasanello|VT|6|4161
+Vasia|IM|7|424
+Vastogirardi|IS|10|728
+Vasto|CH|0|38747
+Vauda Canavese|TO|11|1465
+Vazzano|VV|2|1106
+Vazzola|TV|19|7009
+Vecchiano|PI|15|12366
+Vedano Olona|VA|8|7301
+Vedano al Lambro|MB|8|7426
+Vedelago|TV|19|16434
+Vedeseta|BG|8|210
+Veduggio con Colzano|MB|8|4434
+Veggiano|PD|19|4543
+Veglie|LE|12|14304
+Veglio|BI|11|566
+Vejano|VT|6|2298
+Veleso|CO|8|274
+Velezzo Lomellina|PV|8|101
+Velletri|RM|6|52295
+Vellezzo Bellini|PV|8|3066
+Velo Veronese|VR|19|781
+Velo d'Astico|VI|19|2400
+Velturno|BZ|16|2742
+Venafro|IS|10|11236
+Venaria Reale|TO|11|33741
+Venarotta|AP|9|2146
+Venasca|CN|11|1472
+Venaus|TO|11|959
+Vendone|SV|7|403
+Venegono Inferiore|VA|8|6238
+Venegono Superiore|VA|8|7180
+Venetico|ME|14|3855
+Venezia|VE|19|261362
+Veniano|CO|8|2887
+Venosa|PZ|1|12167
+Ventasso|RE|4|4407
+Venticano|AV|3|2532
+Ventimiglia di Sicilia|PA|14|2080
+Ventimiglia|IM|7|23926
+Ventotene|LT|6|691
+Venzone|UD|5|2230
+Verano Brianza|MB|8|9275
+Verano|BZ|16|929
+Verbania|VB|11|30332
+Verbicaro|CS|2|3212
+Vercana|CO|8|751
+Verceia|SO|8|1093
+Vercelli|VC|11|46308
+Vercurago|LC|8|2833
+Verdellino|BG|8|7654
+Verdello|BG|8|7748
+Verderio|LC|8|5659
+Verduno|CN|11|577
+Vergato|BO|4|7642
+Verghereto|FC|4|1974
+Vergiate|VA|8|8967
+Vermezzo con Zelo|MI|8|5306
+Vermiglio|TN|16|1869
+Vernante|CN|11|1217
+Vernasca|PC|4|2241
+Vernate|MI|8|3181
+Vernazza|SP|7|941
+Vernio|PO|15|6012
+Vernole|LE|12|7296
+Verolanuova|BS|8|8133
+Verolavecchia|BS|8|3875
+Verolengo|TO|11|4962
+Veroli|FR|6|20763
+Verona|VR|19|252520
+Veronella|VR|19|4670
+Verrayes|AO|18|1344
+Verretto|PV|8|386
+Verrone|BI|11|1253
+Verrua Po|PV|8|1319
+Verrua Savoia|TO|11|1459
+Verrès|AO|18|2711
+Vertemate con Minoprio|CO|8|3982
+Vertova|BG|8|4844
+Verucchio|RN|4|9960
+Vervio|SO|8|209
+Verzegnis|UD|5|906
+Verzino|KR|2|1979
+Verzuolo|CN|11|6409
+Vescovana|PD|19|1717
+Vescovato|CR|8|3991
+Vesime|AT|11|661
+Vespolate|NO|11|2067
+Vessalico|IM|7|287
+Vestenanova|VR|19|2618
+Vestignè|TO|11|830
+Vestone|BS|8|4461
+Vetralla|VT|6|13507
+Vetto|RE|4|1956
+Vezza d'Alba|CN|11|2206
+Vezza d'Oglio|BS|8|1476
+Vezzano Ligure|SP|7|7391
+Vezzano sul Crostolo|RE|4|4214
+Vezzi Portio|SV|7|810
+Viadana|MN|8|19157
+Viadanica|BG|8|1084
+Viagrande|CT|14|8155
+Viale|AT|11|261
+Vialfrè|TO|11|254
+Viano|RE|4|3377
+Viareggio|LU|15|61857
+Viarigi|AT|11|955
+Vibo Valentia|VV|2|33357
+Vibonati|SA|3|3237
+Vicalvi|FR|6|806
+Vicari|PA|14|2948
+Vicchio|FI|15|8117
+Vicenza|VI|19|111500
+Vico Equense|NA|3|20839
+Vico del Gargano|FG|12|7861
+Vico nel Lazio|FR|6|2256
+Vicoforte|CN|11|3167
+Vicoli|PE|0|396
+Vicolungo|NO|11|883
+Vicopisano|PI|15|8479
+Vicovaro|RM|6|3937
+Viddalba|SS|13|1694
+Vidigulfo|PV|8|5933
+Vidor|TV|19|3769
+Vidracco|TO|11|500
+Vieste|FG|12|13271
+Vietri di Potenza|PZ|1|2917
+Vietri sul Mare|SA|3|8076
+Vigano San Martino|BG|8|1252
+Viganò|LC|8|2012
+Vigarano Mainarda|FE|4|7431
+Vigasio|VR|19|9438
+Vigevano|PV|8|60109
+Viggianello|PZ|1|3124
+Viggiano|PZ|1|3122
+Viggiù|VA|8|5207
+Vighizzolo d'Este|PD|19|935
+Vigliano Biellese|BI|11|8180
+Vigliano d'Asti|AT|11|887
+Vignale Monferrato|AL|11|1068
+Vignanello|VT|6|4826
+Vignate|MI|8|9053
+Vignola-Falesina|TN|16|162
+Vignola|MO|4|24344
+Vignole Borbera|AL|11|2245
+Vignolo|CN|11|2487
+Vignone|VB|11|1220
+Vigo di Cadore|BL|19|1499
+Vigodarzere|PD|19|12885
+Vigolo|BG|8|607
+Vigolzone|PC|4|4268
+Vigone|TO|11|5217
+Vigonovo|VE|19|9892
+Vigonza|PD|19|21993
+Viguzzolo|AL|11|3209
+Villa Bartolomea|VR|19|5841
+Villa Basilica|LU|15|1700
+Villa Biscossi|PV|8|75
+Villa Carcina|BS|8|10755
+Villa Castelli|BR|12|8958
+Villa Celiera|PE|0|747
+Villa Collemandina|LU|15|1363
+Villa Cortese|MI|8|6150
+Villa Estense|PD|19|2322
+Villa Faraldi|IM|7|437
+Villa Guardia|CO|8|7793
+Villa Lagarina|TN|16|3692
+Villa Latina|FR|6|1286
+Villa Literno|CE|3|10715
+Villa Minozzo|RE|4|3900
+Villa San Giovanni in Tuscia|VT|6|1313
+Villa San Giovanni|RC|2|13395
+Villa San Pietro|CA|13|2009
+Villa San Secondo|AT|11|410
+Villa Sant'Angelo|AQ|0|425
+Villa Sant'Antonio|OR|13|382
+Villa Santa Lucia degli Abruzzi|AQ|0|141
+Villa Santa Lucia|FR|6|2639
+Villa Santa Maria|CH|0|1433
+Villa Santina|UD|5|2222
+Villa Santo Stefano|FR|6|1707
+Villa Verde|OR|13|335
+Villa d'Adda|BG|8|4735
+Villa d'Almè|BG|8|6811
+Villa d'Ogna|BG|8|1971
+Villa del Bosco|BI|11|363
+Villa del Conte|PD|19|5504
+Villa di Briano|CE|3|6066
+Villa di Chiavenna|SO|8|1030
+Villa di Serio|BG|8|6620
+Villa di Tirano|SO|8|2957
+Villabassa|BZ|16|1479
+Villabate|PA|14|19819
+Villachiara|BS|8|1432
+Villacidro|SU|13|14281
+Villadeati|AL|11|523
+Villadose|RO|19|5188
+Villadossola|VB|11|6777
+Villafalletto|CN|11|2899
+Villafranca Padovana|PD|19|9797
+Villafranca Piemonte|TO|11|4825
+Villafranca Sicula|AG|14|1426
+Villafranca Tirrena|ME|14|8748
+Villafranca d'Asti|AT|11|3250
+Villafranca di Verona|VR|19|32747
+Villafranca in Lunigiana|MS|15|4730
+Villafrati|PA|14|3377
+Villaga|VI|19|1963
+Villagrande Strisaili|NU|13|3376
+Villalago|AQ|0|589
+Villalba|CL|14|1731
+Villalfonsina|CH|0|977
+Villalvernia|AL|11|966
+Villamagna|CH|0|2437
+Villamaina|AV|3|1018
+Villamarzana|RO|19|1202
+Villamar|SU|13|2872
+Villamassargia|SU|13|3655
+Villamiroglio|AL|11|332
+Villandro|BZ|16|1893
+Villanova Biellese|BI|11|190
+Villanova Canavese|TO|11|1135
+Villanova Marchesana|RO|19|1000
+Villanova Mondovì|CN|11|5769
+Villanova Monferrato|AL|11|1849
+Villanova Monteleone|SS|13|2375
+Villanova Solaro|CN|11|777
+Villanova Truschedu|OR|13|323
+Villanova Tulo|SU|13|1158
+Villanova d'Albenga|SV|7|2522
+Villanova d'Ardenghi|PV|8|770
+Villanova d'Asti|AT|11|5774
+Villanova del Battista|AV|3|1777
+Villanova del Ghebbo|RO|19|2164
+Villanova del Sillaro|LO|8|1732
+Villanova di Camposampiero|PD|19|5929
+Villanova sull'Arda|PC|4|1936
+Villanovaforru|SU|13|681
+Villanovafranca|SU|13|1433
+Villanterio|PV|8|3153
+Villanuova sul Clisi|BS|8|5661
+Villaperuccio|SU|13|1097
+Villapiana|CS|2|5181
+Villaputzu|SU|13|4836
+Villar Dora|TO|11|2951
+Villar Focchiardo|TO|11|2068
+Villar Pellice|TO|11|1120
+Villar Perosa|TO|11|4149
+Villar San Costanzo|CN|11|1502
+Villarbasse|TO|11|3323
+Villarboit|VC|11|465
+Villareggia|TO|11|1012
+Villaricca|NA|3|30052
+Villaromagnano|AL|11|700
+Villarosa|EN|14|5130
+Villasalto|SU|13|1127
+Villasanta|MB|8|13619
+Villasimius|SU|13|3420
+Villasor|SU|13|6857
+Villaspeciosa|SU|13|2407
+Villastellone|TO|11|4864
+Villata|VC|11|1618
+Villaurbana|OR|13|1731
+Villavallelonga|AQ|0|936
+Villaverla|VI|19|6169
+Ville d'Anaunia|TN|16|4902
+Ville di Fiemme|TN|16|2610
+Villeneuve|AO|18|1236
+Villesse|GO|5|1717
+Villetta Barrea|AQ|0|652
+Villette|VB|11|264
+Villimpenta|MN|8|2205
+Villongo|BG|8|7619
+Villorba|TV|19|17883
+Vilminore di Scalve|BG|8|1491
+Vimercate|MB|8|25309
+Vimodrone|MI|8|16426
+Vinadio|CN|11|684
+Vinchiaturo|CB|10|3238
+Vinchio|AT|11|657
+Vinci|FI|15|14105
+Vinovo|TO|11|14108
+Vinzaglio|NO|11|588
+Viola|CN|11|425
+Vione|BS|8|723
+Vipiteno|BZ|16|6390
+Virle Piemonte|TO|11|1191
+Visano|BS|8|1933
+Vische|TO|11|1314
+Visciano|NA|3|4550
+Visco|UD|5|775
+Visone|AL|11|1257
+Visso|MC|9|1180
+Vistarino|PV|8|1546
+Vistrorio|TO|11|521
+Vita|TP|14|2139
+Viterbo|VT|6|63209
+Viticuso|FR|6|372
+Vito d'Asio|PN|5|818
+Vitorchiano|VT|6|4956
+Vittoria|RG|14|61006
+Vittorio Veneto|TV|19|28656
+Vittorito|AQ|0|898
+Vittuone|MI|8|8949
+Vitulano|BN|3|2930
+Vitulazio|CE|3|7020
+Vivaro Romano|RM|6|177
+Vivaro|PN|5|1399
+Viverone|BI|11|1423
+Vizzini|CT|14|6409
+Vizzola Ticino|VA|8|576
+Vizzolo Predabissi|MI|8|4045
+Viù|TO|11|1118
+Vo'|PD|19|3417
+Vobarno|BS|8|8150
+Vobbia|GE|7|463
+Vocca|VC|11|162
+Vodo Cadore|BL|19|891
+Voghera|PV|8|38174
+Voghiera|FE|4|3847
+Vogogna|VB|11|1751
+Volano|TN|16|3125
+Volla|NA|3|22989
+Volongo|CR|8|578
+Volpago del Montello|TV|19|10045
+Volpara|PV|8|133
+Volpedo|AL|11|1212
+Volpeglino|AL|11|160
+Volpiano|TO|11|14998
+Volta Mantovana|MN|8|7298
+Voltaggio|AL|11|759
+Voltago Agordino|BL|19|914
+Volterra|PI|15|10689
+Voltido|CR|8|405
+Volturara Appula|FG|12|481
+Volturara Irpina|AV|3|3401
+Volturino|FG|12|1781
+Volvera|TO|11|8690
+Vottignasco|CN|11|547
+Zaccanopoli|VV|2|802
+Zafferana Etnea|CT|14|9249
+Zagarise|CZ|2|1733
+Zagarolo|RM|6|16922
+Zambrone|VV|2|1805
+Zandobbio|BG|8|2720
+Zanica|BG|8|8193
+Zanè|VI|19|6642
+Zapponeta|FG|12|3326
+Zavattarello|PV|8|1036
+Zeccone|PV|8|1696
+Zeddiani|OR|13|1158
+Zelbio|CO|8|220
+Zelo Buon Persico|LO|8|6872
+Zeme|PV|8|1082
+Zenevredo|PV|8|478
+Zenson di Piave|TV|19|1783
+Zerba|PC|4|92
+Zerbolò|PV|8|1653
+Zerbo|PV|8|445
+Zerfaliu|OR|13|1172
+Zeri|MS|15|1201
+Zermeghedo|VI|19|1358
+Zero Branco|TV|19|10986
+Zevio|VR|19|14413
+Ziano Piacentino|PC|4|2635
+Ziano di Fiemme|TN|16|1679
+Zibido San Giacomo|MI|8|6552
+Zignago|SP|7|524
+Zimella|VR|19|4834
+Zimone|BI|11|425
+Zinasco|PV|8|3223
+Zoagli|GE|7|2516
+Zocca|MO|4|4883
+Zogno|BG|8|9054
+Zola Predosa|BO|4|18193
+Zollino|LE|12|2058
+Zone|BS|8|1091
+Zoppola|PN|5|8419
+Zoppè di Cadore|BL|19|265
+Zovencedo|VI|19|796
+Zubiena|BI|11|1251
+Zuccarello|SV|7|322
+Zugliano|VI|19|6690
+Zuglio|UD|5|606
+Zumaglia|BI|11|1129
+Zumpano|CS|2|2468
+Zungoli|AV|3|1197
+Zungri|VV|2|1985
